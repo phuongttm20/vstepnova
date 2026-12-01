@@ -1,0 +1,764 @@
+[
+  {
+    "id": "lis-p1-1",
+    "part": 1,
+    "title": "Part 1 · Câu 1: Thông báo tại sân bay",
+    "contextVi": "Nghe một thông báo ngắn tại sân bay và chọn đáp án đúng.",
+    "mode": "single",
+    "voiceName": "Kore",
+    "narratorStyle": "Clear airport terminal public announcement",
+    "scriptText": "Attention please, passengers travelling on Flight VN214 to Da Nang. Due to heavy rain over the central coast, boarding has been moved from Gate 12 to Gate 18 on the second floor, and departure will now take place at 4:45 p.m. instead of 4:15 p.m. Thank you for your patience.",
+    "transcriptDisplay": "Attention please, passengers travelling on Flight VN214 to Da Nang. Due to heavy rain over the central coast, boarding has been moved from Gate 12 to Gate 18 on the second floor, and departure will now take place at 4:45 p.m. instead of 4:15 p.m. Thank you for your patience.",
+    "questions": [
+      {
+        "id": "l-q1",
+        "number": 1,
+        "questionText": "What has changed about Flight VN214 to Da Nang?",
+        "options": [
+          "It has been cancelled due to heavy rain.",
+          "Passengers must board at Gate 18 at a later time.",
+          "It will depart earlier at 4:15 p.m. from Gate 12.",
+          "Passengers need to collect their luggage on the first floor."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Thông báo nêu cổng lên máy bay đổi từ Gate 12 sang Gate 18 và giờ khởi hành dời sang 4:45 p.m. thay vì 4:15 p.m."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-2",
+    "part": 1,
+    "title": "Part 1 · Câu 2: Tin nhắn thoại đặt lịch nha khoa",
+    "contextVi": "Nghe tin nhắn thoại từ phòng khám và chọn đáp án đúng.",
+    "mode": "single",
+    "voiceName": "Puck",
+    "narratorStyle": "Polite dental clinic receptionist voicemail",
+    "scriptText": "Hello Mr. Tuan, this is Sarah calling from Bright Smile Dental Clinic. Unfortunately, Dr. Lan has an urgent family matter on Thursday afternoon, so we need to reschedule your check-up. Could you come in on Friday morning at 9:30 instead? Please call us back before 5 p.m. today to confirm.",
+    "transcriptDisplay": "Hello Mr. Tuan, this is Sarah calling from Bright Smile Dental Clinic. Unfortunately, Dr. Lan has an urgent family matter on Thursday afternoon, so we need to reschedule your check-up. Could you come in on Friday morning at 9:30 instead? Please call us back before 5 p.m. today to confirm.",
+    "questions": [
+      {
+        "id": "l-q2",
+        "number": 2,
+        "questionText": "Why is Sarah calling Mr. Tuan?",
+        "options": [
+          "To remind him to bring his X-ray results today",
+          "To move his Thursday appointment to Friday morning",
+          "To inform him that the clinic closes at 9:30 a.m.",
+          "To ask for payment before Thursday afternoon"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Bác sĩ Lan có việc gia đình đột xuất vào chiều thứ Năm nên phòng khám muốn dời lịch khám sang 9:30 sáng thứ Sáu."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-3",
+    "part": 1,
+    "title": "Part 1 · Câu 3: Dự báo thời tiết cuối tuần",
+    "contextVi": "Nghe bản tin dự báo thời tiết ngắn.",
+    "mode": "single",
+    "voiceName": "Kore",
+    "narratorStyle": "Warm, articulate radio weather presenter",
+    "scriptText": "Here is your weekend weather outlook. Saturday morning will start bright and breezy with temperatures around 26 degrees—ideal for outdoor markets. However, expect scattered showers after 3 p.m., continuing overnight before Sunday clears up completely into crisp sunshine.",
+    "transcriptDisplay": "Here is your weekend weather outlook. Saturday morning will start bright and breezy with temperatures around 26 degrees—ideal for outdoor markets. However, expect scattered showers after 3 p.m., continuing overnight before Sunday clears up completely into crisp sunshine.",
+    "questions": [
+      {
+        "id": "l-q3",
+        "number": 3,
+        "questionText": "When is rain expected over the weekend?",
+        "options": [
+          "All day Saturday from early morning",
+          "Saturday afternoon and overnight",
+          "Sunday morning and afternoon",
+          "Only late Sunday night"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Mưa rào rải rác xuất hiện sau 3 giờ chiều thứ Bảy và kéo dài qua đêm (\"after 3 p.m., continuing overnight\"), Chủ Nhật trời nắng đẹp."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-4",
+    "part": 1,
+    "title": "Part 1 · Câu 4: Hướng dẫn tại bảo tàng",
+    "contextVi": "Nghe lời nhắc dành cho khách tham quan bảo tàng.",
+    "mode": "single",
+    "voiceName": "Puck",
+    "narratorStyle": "Friendly museum audio guide",
+    "scriptText": "Welcome to the National History Exhibition. While photography without flash is permitted in the main gallery, please refrain from bringing large backpacks or bottled drinks inside the exhibition halls. Free lockers are available just beside the ticket desk.",
+    "transcriptDisplay": "Welcome to the National History Exhibition. While photography without flash is permitted in the main gallery, please refrain from bringing large backpacks or bottled drinks inside the exhibition halls. Free lockers are available just beside the ticket desk.",
+    "questions": [
+      {
+        "id": "l-q4",
+        "number": 4,
+        "questionText": "What are visitors allowed to do inside the main gallery?",
+        "options": [
+          "Carry bottled water inside",
+          "Take photos with flash turned on",
+          "Take photos without using a flash",
+          "Keep large backpacks with them if locked"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Hướng dẫn nói rõ: \"photography without flash is permitted in the main gallery\" (được phép chụp ảnh không bật đèn flash)."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-5",
+    "part": 1,
+    "title": "Part 1 · Câu 5: Thông báo giảm giá siêu thị",
+    "contextVi": "Nghe thông báo khuyến mãi tại siêu thị.",
+    "mode": "single",
+    "voiceName": "Kore",
+    "narratorStyle": "Upbeat supermarket store announcer",
+    "scriptText": "Good afternoon shoppers! For the next two hours only, all fresh bakery items on the ground floor are fifty percent off, and organic green apples are buy-one-get-one-free at the produce section. Don’t forget to scan your member card at checkout for double points.",
+    "transcriptDisplay": "Good afternoon shoppers! For the next two hours only, all fresh bakery items on the ground floor are fifty percent off, and organic green apples are buy-one-get-one-free at the produce section. Don’t forget to scan your member card at checkout for double points.",
+    "questions": [
+      {
+        "id": "l-q5",
+        "number": 5,
+        "questionText": "Which items are currently half price?",
+        "options": [
+          "Organic green apples",
+          "Fresh bakery items",
+          "All groceries on the second floor",
+          "Checkout member cards"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Các sản phẩm bánh tươi (\"fresh bakery items\") giảm 50% (fifty percent off); còn táo xanh là mua 1 tặng 1."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-6",
+    "part": 1,
+    "title": "Part 1 · Câu 6: Nhắn tin thay đổi địa điểm học nhóm",
+    "contextVi": "Nghe tin nhắn của một bạn sinh viên.",
+    "mode": "single",
+    "voiceName": "Puck",
+    "narratorStyle": "Casual university student voice message",
+    "scriptText": "Hey Minh, it’s Nam. Room 304 in the library is being repainted today, so our VSTEP study group won’t meet there. Let’s move to the sunny cafe across from the main gate instead. Bring your writing draft—I’ll grab a corner table at two o’clock.",
+    "transcriptDisplay": "Hey Minh, it’s Nam. Room 304 in the library is being repainted today, so our VSTEP study group won’t meet there. Let’s move to the sunny cafe across from the main gate instead. Bring your writing draft—I’ll grab a corner table at two o’clock.",
+    "questions": [
+      {
+        "id": "l-q6",
+        "number": 6,
+        "questionText": "Where will the study group meet today?",
+        "options": [
+          "In Room 304 at the library",
+          "At the university main gate",
+          "At a cafe opposite the main gate",
+          "In Nam’s dormitory room"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Phòng 304 đang sơn lại nên nhóm chuyển sang quán cà phê đối diện cổng chính (\"the sunny cafe across from the main gate\")."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-7",
+    "part": 1,
+    "title": "Part 1 · Câu 7: Thông báo bảo trì xe buýt",
+    "contextVi": "Nghe thông báo giao thông công cộng.",
+    "mode": "single",
+    "voiceName": "Kore",
+    "narratorStyle": "Clear municipal transit announcement",
+    "scriptText": "Passengers using Bus Route 08 please note that due to road construction on Le Loi Street this Sunday, buses will skip the Central Post Office stop and pick up passengers at the City Library stop two hundred metres further east. Normal service resumes Monday morning.",
+    "transcriptDisplay": "Passengers using Bus Route 08 please note that due to road construction on Le Loi Street this Sunday, buses will skip the Central Post Office stop and pick up passengers at the City Library stop two hundred metres further east. Normal service resumes Monday morning.",
+    "questions": [
+      {
+        "id": "l-q7",
+        "number": 7,
+        "questionText": "Where should Route 08 passengers catch the bus this Sunday?",
+        "options": [
+          "At the Central Post Office stop",
+          "At the City Library stop",
+          "On Le Loi Street construction zone",
+          "Only from Monday morning onward"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Tuyến 08 sẽ bỏ qua trạm Bưu điện Trung tâm và đón khách tại trạm Thư viện Thành phố (\"City Library stop\")."
+      }
+    ]
+  },
+  {
+    "id": "lis-p1-8",
+    "part": 1,
+    "title": "Part 1 · Câu 8: Lịch trình hội thảo việc làm",
+    "contextVi": "Nghe giới thiệu chương trình ngày hội việc làm.",
+    "mode": "single",
+    "voiceName": "Puck",
+    "narratorStyle": "Professional university career center host",
+    "scriptText": "Welcome to our Annual Career Fair. Morning CV workshops begin at 9:00 a.m. in Hall A, followed by mock interviews with tech recruiters starting at 1:30 p.m. Remember to upload your resume using the QR code at reception before noon to reserve an interview slot.",
+    "transcriptDisplay": "Welcome to our Annual Career Fair. Morning CV workshops begin at 9:00 a.m. in Hall A, followed by mock interviews with tech recruiters starting at 1:30 p.m. Remember to upload your resume using the QR code at reception before noon to reserve an interview slot.",
+    "questions": [
+      {
+        "id": "l-q8",
+        "number": 8,
+        "questionText": "What must students do before noon to join the afternoon mock interviews?",
+        "options": [
+          "Attend a workshop in Hall B",
+          "Bring printed copies to tech recruiters",
+          "Upload their CV via the reception QR code",
+          "Arrive at Hall A at 1:30 p.m. without registering"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Sinh viên cần tải CV lên qua mã QR ở quầy lễ tân trước 12 giờ trưa (\"upload your resume using the QR code at reception before noon\")."
+      }
+    ]
+  },
+  {
+    "id": "lis-p2-1",
+    "part": 2,
+    "title": "Part 2 · Đoạn 1: Chọn khóa học tiếng Anh mùa hè",
+    "contextVi": "Nghe cuộc hội thoại giữa Mai và Daniel bàn về kế hoạch học tiếng Anh.",
+    "mode": "dialogue",
+    "dialogueLines": [
+      {
+        "speaker": "Mai",
+        "style": "Friendly Vietnamese university student asking for advice",
+        "text": "Hey Daniel, I need to pass my VSTEP B2 exam by September, so I’m thinking about signing up for a summer speaking course. Should I pick the intensive evening class or a weekend conversation club?"
+      },
+      {
+        "speaker": "Daniel",
+        "style": "Thoughtful English teacher giving balanced advice",
+        "text": "Well, Mai, your grammar and reading are already strong—you scored nearly 7.5 on the practice test last week. What holds you back is hesitation when answering Part 2 and Part 3 out loud."
+      },
+      {
+        "speaker": "Mai",
+        "style": "Agreeing enthusiastically",
+        "text": "That’s true! My mind goes blank as soon as the two-minute timer starts. Plus, I work part-time at a bookstore on weekday evenings until 7:30, so evening classes might clash with my shift."
+      },
+      {
+        "speaker": "Daniel",
+        "style": "Supportive and practical",
+        "text": "Then the weekend club makes complete sense, especially if you combine it with fifteen minutes of daily voice-recording at home. That way you keep your job, save tuition money, and practice real exam timers every Saturday."
+      },
+      {
+        "speaker": "Mai",
+        "style": "Relieved and decided",
+        "text": "Great idea! Can you send me a few Part 3 mindmap topics so I can start recording myself tonight?"
+      }
+    ],
+    "transcriptDisplay": "Mai: Hey Daniel, I need to pass my VSTEP B2 exam by September...\nDaniel: Well, Mai, your grammar and reading are already strong—you scored nearly 7.5...\nMai: My mind goes blank as soon as the two-minute timer starts. Plus, I work part-time at a bookstore on weekday evenings until 7:30...\nDaniel: Then the weekend club makes complete sense, especially if you combine it with 15 minutes of daily voice-recording at home...",
+    "questions": [
+      {
+        "id": "l-q9",
+        "number": 9,
+        "questionText": "What is Mai’s main goal by September?",
+        "options": [
+          "To find a full-time bookstore job",
+          "To pass her VSTEP B2 exam",
+          "To teach grammar at a weekend club",
+          "To improve her reading score from 5.0 to 7.5"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Ngay đầu hội thoại, Mai nói cô cần vượt qua kỳ thi VSTEP B2 trước tháng 9."
+      },
+      {
+        "id": "l-q10",
+        "number": 10,
+        "questionText": "According to Daniel, what is Mai’s main weakness right now?",
+        "options": [
+          "Weak grammar rules",
+          "Low reading comprehension",
+          "Hesitating when speaking under timed exam conditions",
+          "Lack of vocabulary in writing essays"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Daniel nhận xét ngữ pháp và đọc hiểu của Mai đã tốt (khoảng 7.5), điểm cản trở là sự ngập ngừng khi trả lời Part 2 và Part 3 (\"hesitation when answering Part 2 and Part 3 out loud\")."
+      },
+      {
+        "id": "l-q11",
+        "number": 11,
+        "questionText": "Why is an intensive weekday evening class inconvenient for Mai?",
+        "options": [
+          "It costs less than the weekend club.",
+          "Her part-time bookstore job runs until 7:30 p.m.",
+          "The classroom is too far from her university.",
+          "Daniel cannot attend weekday evenings."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Mai làm thêm tại hiệu sách vào các buổi tối trong tuần đến 7:30 nên dễ trùng lịch học tối."
+      },
+      {
+        "id": "l-q12",
+        "number": 12,
+        "questionText": "What extra daily habit does Daniel suggest alongside the weekend club?",
+        "options": [
+          "Memorizing 50 grammar formulas daily",
+          "Recording her own voice for 15 minutes each day",
+          "Quitting her part-time job immediately",
+          "Watching three-hour movies every weekend"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Daniel khuyên Mai kết hợp câu lạc bộ cuối tuần với 15 phút tự thu âm giọng nói mỗi ngày tại nhà."
+      }
+    ]
+  },
+  {
+    "id": "lis-p2-2",
+    "part": 2,
+    "title": "Part 2 · Đoạn 2: Lên kế hoạch chuyến dã ngoại cuối tuần",
+    "contextVi": "Nghe cuộc trò chuyện giữa hai đồng nghiệp David và Linh về chuyến đi nghỉ.",
+    "mode": "dialogue",
+    "dialogueLines": [
+      {
+        "speaker": "David",
+        "style": "Energetic colleague excited about planning a trip",
+        "text": "Linh, our whole team has finally finished the quarterly report! Everyone voted for a relaxing Saturday outing, and we’ve narrowed it down to cycling around West Lake or taking a bus to Ba Vi National Park."
+      },
+      {
+        "speaker": "Linh",
+        "style": "Practical colleague checking logistics",
+        "text": "Honestly, both sound refreshing, though remember Hung injured his ankle playing football last week, so long steep mountain trails at Ba Vi might leave him sitting out."
+      },
+      {
+        "speaker": "David",
+        "style": "Thoughtful realization",
+        "text": "Oh, good catch—I completely forgot about Hung’s ankle! What about hiring electric scooters or tandem bikes around the flat lakeside path, then stopping for lunch at that garden restaurant?"
+      },
+      {
+        "speaker": "Linh",
+        "style": "Happy and organizing details",
+        "text": "That’s much more inclusive! We also save two hours of highway driving. Let’s book the restaurant table for twelve o’clock sharp and ask everyone to meet near the flower market at 8:30 a.m."
+      }
+    ],
+    "transcriptDisplay": "David: Linh, our whole team has finally finished the quarterly report! ... cycling around West Lake or taking a bus to Ba Vi National Park.\nLinh: ... remember Hung injured his ankle playing football last week, so long steep mountain trails at Ba Vi might leave him sitting out.\nDavid: ... hiring electric scooters or tandem bikes around the flat lakeside path, then stopping for lunch at that garden restaurant?\nLinh: ... Let’s book the restaurant table for twelve o’clock sharp and ask everyone to meet near the flower market at 8:30 a.m.",
+    "questions": [
+      {
+        "id": "l-q13",
+        "number": 13,
+        "questionText": "Why is the team organizing a Saturday outing?",
+        "options": [
+          "To celebrate completing their quarterly report",
+          "To welcome a new international manager",
+          "To participate in an official cycling race",
+          "To visit a flower market exhibition"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "David nói cả nhóm vừa hoàn thành xong báo cáo quý (\"finished the quarterly report\") nên tổ chức đi chơi thư giãn."
+      },
+      {
+        "id": "l-q14",
+        "number": 14,
+        "questionText": "Why does Linh advise against going to Ba Vi National Park?",
+        "options": [
+          "The bus tickets are sold out for Saturday.",
+          "The weather forecast predicts heavy storms.",
+          "A teammate has an ankle injury that makes steep trails unsuitable.",
+          "The garden restaurant there is closed for repairs."
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Linh nhắc rằng Hùng bị chấn thương mắt cá chân tuần trước nên đường dốc ở Ba Vì không phù hợp."
+      },
+      {
+        "id": "l-q15",
+        "number": 15,
+        "questionText": "Besides being easier for Hung, what extra advantage does West Lake offer?",
+        "options": [
+          "Free bicycles provided by the city",
+          "Avoiding two hours of highway travel",
+          "Air-conditioned indoor sports courts",
+          "Lower restaurant prices than downtown"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Linh nêu thêm lợi thế: \"We also save two hours of highway driving\" (tiết kiệm được 2 tiếng di chuyển đường dài)."
+      },
+      {
+        "id": "l-q16",
+        "number": 16,
+        "questionText": "When and where will the team meet in the morning?",
+        "options": [
+          "At 12:00 p.m. inside the park",
+          "At 8:30 a.m. near the flower market",
+          "At 7:30 a.m. at the office lobby",
+          "At 9:00 a.m. at the bus station"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Linh đề xuất hẹn cả nhóm gặp nhau lúc 8:30 sáng gần chợ hoa (\"meet near the flower market at 8:30 a.m.\")."
+      }
+    ]
+  },
+  {
+    "id": "lis-p2-3",
+    "part": 2,
+    "title": "Part 2 · Đoạn 3: Phản ánh chất lượng căn hộ thuê",
+    "contextVi": "Nghe cuộc trao đổi giữa người thuê nhà (Lan) và quản lý tòa nhà (Mr. Carter).",
+    "mode": "dialogue",
+    "dialogueLines": [
+      {
+        "speaker": "Lan",
+        "style": "Polite yet concerned apartment tenant",
+        "text": "Good morning, Mr. Carter. Sorry to bother you, but I’m calling about Apartment 6B. The air-conditioning unit in the living room started leaking water onto the wooden floor last night."
+      },
+      {
+        "speaker": "Mr. Carter",
+        "style": "Attentive building manager",
+        "text": "Oh, thank you for letting me know straightaway, Ms. Lan. Did you switch the unit off at the wall so it doesn’t damage the floorboards?"
+      },
+      {
+        "speaker": "Lan",
+        "style": "Reassuring and helpful",
+        "text": "Yes, I turned off the breaker and placed a towel underneath right away. Also, while your technician is coming, could he tighten the kitchen sink tap? It’s been dripping steadily since Tuesday."
+      },
+      {
+        "speaker": "Mr. Carter",
+        "style": "Efficient and polite",
+        "text": "Certainly, I’ll note both issues on the work order. Our maintenance engineer can visit today between 2:00 and 3:30 p.m. Will you be home, or should I let him in with the spare key?"
+      },
+      {
+        "speaker": "Lan",
+        "style": "Clear and appreciative",
+        "text": "I have an afternoon class until 4:00, so please use the spare key and leave a brief note on the counter. Thank you so much!"
+      }
+    ],
+    "transcriptDisplay": "Lan: ...calling about Apartment 6B. The air-conditioning unit in the living room started leaking water onto the wooden floor last night.\nMr. Carter: Did you switch the unit off at the wall...?\nLan: Yes, I turned off the breaker and placed a towel underneath... could he tighten the kitchen sink tap? It’s been dripping steadily since Tuesday.\nMr. Carter: Our maintenance engineer can visit today between 2:00 and 3:30 p.m...\nLan: I have an afternoon class until 4:00, so please use the spare key...",
+    "questions": [
+      {
+        "id": "l-q17",
+        "number": 17,
+        "questionText": "What is the main reason Lan calls Mr. Carter?",
+        "options": [
+          "To renew her apartment lease for another year",
+          "To report a leaking air conditioner in her living room",
+          "To complain about noisy neighbours in Apartment 6B",
+          "To ask for a duplicate front-door key"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Lan gọi báo máy lạnh ở phòng khách căn hộ 6B bị rò rỉ nước xuống sàn gỗ từ tối qua."
+      },
+      {
+        "id": "l-q18",
+        "number": 18,
+        "questionText": "What second repair does Lan request?",
+        "options": [
+          "Repainting the living room wall",
+          "Fixing a broken bedroom window",
+          "Tightening a dripping kitchen sink tap",
+          "Replacing the wooden floorboards"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Cô nhờ thợ kỹ thuật siết lại vòi bồn rửa bếp bị nhỏ giọt từ thứ Ba (\"tighten the kitchen sink tap\")."
+      },
+      {
+        "id": "l-q19",
+        "number": 19,
+        "questionText": "When will the maintenance engineer arrive?",
+        "options": [
+          "Tomorrow morning before 9:00 a.m.",
+          "Today between 2:00 and 3:30 p.m.",
+          "Tonight after 5:00 p.m.",
+          "On Tuesday afternoon"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Mr. Carter hẹn kỹ sư bảo trì tới hôm nay trong khung giờ 2:00 đến 3:30 chiều."
+      },
+      {
+        "id": "l-q20",
+        "number": 20,
+        "questionText": "How will the engineer enter Apartment 6B?",
+        "options": [
+          "Lan will skip her afternoon class to open the door.",
+          "A neighbour next door will unlock it.",
+          "Mr. Carter will grant access using the building’s spare key.",
+          "The repair is postponed until 4:00 p.m."
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Lan có lớp học đến 4 giờ chiều nên đồng ý để quản lý dùng chìa khóa dự phòng (\"spare key\") mở cửa cho thợ vào sửa."
+      }
+    ]
+  },
+  {
+    "id": "lis-p3-1",
+    "part": 3,
+    "title": "Part 3 · Bài 1: Phỏng vấn về Thư viện Hạt giống & Đa dạng sinh học",
+    "contextVi": "Nghe cuộc phỏng vấn chuyên đề giữa người dẫn chương trình và Tiến sĩ Elena Vance.",
+    "mode": "dialogue",
+    "dialogueLines": [
+      {
+        "speaker": "Host",
+        "style": "Curious science podcast host",
+        "text": "Welcome back to Green Futures. Today we’re joined by botanist Dr. Elena Vance to discuss \"community seed libraries\". Elena, why are ordinary neighbourhoods suddenly lending vegetable seeds just like library books?"
+      },
+      {
+        "speaker": "Dr. Vance",
+        "style": "Passionate, articulate botanist",
+        "text": "Thank you! Over the past century, industrial agriculture has shifted almost entirely toward a handful of uniform, high-yield commercial hybrids. As a result, humanity has lost roughly seventy-five percent of traditional crop biodiversity. Community seed libraries counter that trend by letting local gardeners borrow heirloom seeds in spring, grow them, and return freshly harvested seeds in autumn."
+      },
+      {
+        "speaker": "Host",
+        "style": "Engaged interviewer",
+        "text": "And why does preserving older heirloom varieties matter if modern supermarket crops produce bigger harvests?"
+      },
+      {
+        "speaker": "Dr. Vance",
+        "style": "Clear academic explanation",
+        "text": "Uniformity creates extreme vulnerability. If a single new plant fungus or heatwave hits a genetically identical crop, entire national harvests can collapse overnight. Older local varieties, however, evolved over generations to tolerate regional droughts, local pests, and unpredictable soil conditions—making them invaluable insurance against climate change."
+      },
+      {
+        "speaker": "Host",
+        "style": "Practical follow-up",
+        "text": "That’s fascinating. What if a beginner gardener wants to borrow seeds but doesn’t know how to save them properly yet?"
+      },
+      {
+        "speaker": "Dr. Vance",
+        "style": "Warm and encouraging",
+        "text": "No one is penalized if a first crop fails! Most seed libraries host free weekend workshops on drying tomato or bean seeds, and experienced members donate extra packets so beginners can learn through hands-on practice without pressure."
+      }
+    ],
+    "transcriptDisplay": "Host: ...why are ordinary neighbourhoods suddenly lending vegetable seeds just like library books?\nDr. Vance: ...humanity has lost roughly 75% of traditional crop biodiversity. Community seed libraries let gardeners borrow heirloom seeds in spring, grow them, and return freshly harvested seeds in autumn.\nHost: ...why does preserving older heirloom varieties matter...?\nDr. Vance: Uniformity creates extreme vulnerability... Older local varieties evolved to tolerate regional droughts, local pests, and unpredictable soil—making them insurance against climate change.\nDr. Vance: No one is penalized if a first crop fails! Most seed libraries host free weekend workshops...",
+    "questions": [
+      {
+        "id": "l-q21",
+        "number": 21,
+        "questionText": "According to Dr. Vance, how much traditional crop biodiversity has been lost over the last century?",
+        "options": [
+          "About 25 percent",
+          "About 50 percent",
+          "Roughly 75 percent",
+          "Nearly 95 percent"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Tiến sĩ Vance nêu rõ nhân loại đã mất khoảng 75% đa dạng sinh học cây trồng truyền thống (\"roughly seventy-five percent\")."
+      },
+      {
+        "id": "l-q22",
+        "number": 22,
+        "questionText": "How does a community seed library normally work?",
+        "options": [
+          "Members buy expensive commercial hybrids every spring.",
+          "Gardeners borrow seeds in spring and return newly harvested seeds in autumn.",
+          "Farmers store seeds underground for fifty years without planting them.",
+          "Libraries lend out gardening tractors instead of books."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Người làm vườn mượn hạt giống vào mùa xuân, trồng trọt và trả lại hạt thu hoạch mới vào mùa thu."
+      },
+      {
+        "id": "l-q23",
+        "number": 23,
+        "questionText": "Why are genetically uniform commercial crops risky according to Dr. Vance?",
+        "options": [
+          "They taste less sweet than supermarket varieties.",
+          "A single disease or heatwave could wipe out an entire harvest.",
+          "They require five years before producing vegetables.",
+          "They cannot grow inside community gardens."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Sự đồng nhất di truyền tạo rủi ro cực lớn: chỉ một loại nấm bệnh hay đợt nắng nóng mới có thể làm sụp đổ cả mùa màng."
+      },
+      {
+        "id": "l-q24",
+        "number": 24,
+        "questionText": "What makes older heirloom varieties valuable under climate change?",
+        "options": [
+          "They adapt well to local droughts, pests, and varied soils.",
+          "They never need sunlight or water.",
+          "They grow exclusively inside air-conditioned labs.",
+          "They resist all chemical fertilizers automatically."
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Các giống bản địa cổ truyền đã tiến hóa qua nhiều thế hệ để chịu hạn hán địa phương, sâu bệnh và đất đai biến đổi."
+      },
+      {
+        "id": "l-q25",
+        "number": 25,
+        "questionText": "What happens if a beginner gardener’s first crop fails?",
+        "options": [
+          "They must pay a fine to the library.",
+          "They are banned from borrowing seeds again.",
+          "Nothing bad happens—there are free workshops and donated seeds to support them.",
+          "They have to volunteer for ten weekends as punishment."
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Không ai bị phạt nếu vụ đầu thất bại (\"No one is penalized\"); thư viện có hội thảo miễn phí cuối tuần và hạt quyên góp hỗ trợ."
+      }
+    ]
+  },
+  {
+    "id": "lis-p3-2",
+    "part": 3,
+    "title": "Part 3 · Bài 2: Bài giảng Học thuật về Hiệu ứng Không gian Làm việc",
+    "contextVi": "Nghe một đoạn bài giảng tâm lý học môi trường về thiết kế văn phòng mở.",
+    "mode": "single",
+    "voiceName": "Puck",
+    "narratorStyle": "Academic university psychology lecturer",
+    "scriptText": "Today we examine a surprising paradox in modern office architecture: the open-plan workplace. Originally introduced in the 1950s to flatten corporate hierarchies and spark spontaneous brainstorming, open offices removed solid walls in favour of long shared desks. Yet recent observational studies by Harvard researchers uncovered an unexpected side effect. When employees lost visual and acoustic privacy, face-to-face collaboration actually plummeted by roughly seventy percent! Why? Because people felt constantly watched and overwhelmed by background chatter, so they put on noise-cancelling headphones and shifted conversations to Slack and email instead. Consequently, leading companies are now abandoning pure open-plan floors in favour of \"activity-based working\"—offering quiet focus booths for deep analytical tasks alongside cozy lounge rooms specifically designed for lively teamwork.",
+    "transcriptDisplay": "Today we examine a surprising paradox in modern office architecture: the open-plan workplace. Originally introduced in the 1950s to flatten corporate hierarchies and spark spontaneous brainstorming... Yet recent observational studies by Harvard researchers uncovered an unexpected side effect. When employees lost visual and acoustic privacy, face-to-face collaboration actually plummeted by roughly seventy percent! ...people put on noise-cancelling headphones and shifted conversations to Slack and email instead. Consequently, leading companies are now abandoning pure open-plan floors in favour of \"activity-based working\"—offering quiet focus booths... alongside cozy lounge rooms...",
+    "questions": [
+      {
+        "id": "l-q26",
+        "number": 26,
+        "questionText": "Why were open-plan offices originally introduced in the 1950s?",
+        "options": [
+          "To cut electricity bills for air-conditioning",
+          "To encourage spontaneous teamwork and reduce hierarchy barriers",
+          "To force staff to wear noise-cancelling headphones",
+          "To increase reliance on email communication"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Văn phòng mở thập niên 1950 được tạo ra để giảm rào cản cấp bậc (\"flatten corporate hierarchies\") và kích thích trao đổi ý tưởng tự nhiên."
+      },
+      {
+        "id": "l-q27",
+        "number": 27,
+        "questionText": "What surprising finding did Harvard researchers observe in open offices?",
+        "options": [
+          "Face-to-face interaction dropped by around 70 percent.",
+          "Employees spent zero time using email or messaging apps.",
+          "Staff productivity doubled inside noisy rooms.",
+          "Workers preferred holding meetings in hallways."
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Nghiên cứu của Harvard phát hiện tương tác trực tiếp mặt đối mặt thực tế đã giảm mạnh khoảng 70% (\"plummeted by roughly seventy percent\")."
+      },
+      {
+        "id": "l-q28",
+        "number": 28,
+        "questionText": "How did workers react to losing visual and sound privacy?",
+        "options": [
+          "They built wooden walls around their desks.",
+          "They wore headphones and switched to digital messaging.",
+          "They spoke much louder to drown out chatter.",
+          "They asked to work only on weekends."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Nhân viên đeo tai nghe chống ồn và chuyển sang trao đổi qua Slack và email để tìm sự riêng tư."
+      },
+      {
+        "id": "l-q29",
+        "number": 29,
+        "questionText": "What characterizes \"activity-based working\" mentioned at the end?",
+        "options": [
+          "Removing all desks so staff stand all day",
+          "Providing distinct quiet booths for focus and lounge spaces for collaboration",
+          "Assigning every worker a private soundproof office",
+          "Banning messaging software during working hours"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Mô hình \"activity-based working\" kết hợp buồng yên tĩnh cho công việc cần tập trung sâu và phòng sinh hoạt chung cho làm việc nhóm."
+      },
+      {
+        "id": "l-q30",
+        "number": 30,
+        "questionText": "What is the overall tone of the lecturer toward pure open-plan offices?",
+        "options": [
+          "Uncritically enthusiastic",
+          "Analytical, highlighting an unintended negative paradox",
+          "Angry about corporate architecture budgets",
+          "Indifferent to workplace psychology"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Giảng viên phân tích khách quan nghịch lý (\"surprising paradox\") khi thiết kế mở lại dẫn đến kết quả ngược mong đợi."
+      }
+    ]
+  },
+  {
+    "id": "lis-p3-3",
+    "part": 3,
+    "title": "Part 3 · Bài 3: Tọa đàm về Kinh tế Tuần hoàn & Tái chế Thời trang",
+    "contextVi": "Nghe phần trao đổi giữa phóng viên (Liam) và nhà thiết kế bền vững (Chloé).",
+    "mode": "dialogue",
+    "dialogueLines": [
+      {
+        "speaker": "Liam",
+        "style": "Investigative business journalist",
+        "text": "Chloé, fast fashion brands release dozens of micro-collections every year, tempting shoppers with ultra-cheap T-shirts that barely last one season. Your studio works on circular fashion—what does that actually mean for ordinary consumers?"
+      },
+      {
+        "speaker": "Chloé",
+        "style": "Confident, articulate fashion innovator",
+        "text": "Put simply, Liam, traditional fashion follows a linear \"take, make, and waste\" path: billions of garments end up burned or buried in landfills annually. Circular fashion designs clothes from day one to stay in use longer—using durable natural mono-fibres instead of tangled plastic blends that recycling machines cannot separate."
+      },
+      {
+        "speaker": "Liam",
+        "style": "Thoughtful probing question",
+        "text": "Wait—so blending cotton with polyester is actually the main reason old clothes aren’t recycled into new shirts?"
+      },
+      {
+        "speaker": "Chloé",
+        "style": "Clear, informative tone",
+        "text": "Exactly! Less than one percent of discarded textiles today become new clothing, largely because mixed fibres and metal zippers are too expensive to unpick mechanically. Beyond better materials, circular brands also offer lifetime repair services, garment rental platforms for formal events, and take-back credits when customers return worn-out pieces."
+      },
+      {
+        "speaker": "Liam",
+        "style": "Curious consumer perspective",
+        "text": "Isn’t sustainable clothing still out of reach for budget-conscious students?"
+      },
+      {
+        "speaker": "Chloé",
+        "style": "Reassuring and practical",
+        "text": "Upfront price tags can look higher, yes, yet cost-per-wear tells a truer story. Buying one well-stitched coat that lasts eight winters costs far less—and pollutes far less—than replacing flimsy synthetic jackets every single year."
+      }
+    ],
+    "transcriptDisplay": "Liam: ...Your studio works on circular fashion—what does that actually mean...?\nChloé: ...traditional fashion follows a linear \"take, make, and waste\" path... Circular fashion designs clothes from day one to stay in use longer—using durable natural mono-fibres instead of tangled plastic blends...\nChloé: Less than one percent of discarded textiles today become new clothing, largely because mixed fibres and metal zippers are too expensive to unpick... Beyond better materials, circular brands offer lifetime repair services, garment rental platforms, and take-back credits...\nChloé: ...cost-per-wear tells a truer story. Buying one well-stitched coat that lasts eight winters costs far less...",
+    "questions": [
+      {
+        "id": "l-q31",
+        "number": 31,
+        "questionText": "How does Chloé describe the traditional fashion industry?",
+        "options": [
+          "A circular model using only natural fibres",
+          "A linear \"take, make, and waste\" model",
+          "A rental-only system for luxury coats",
+          "A government-regulated recycling network"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Chloé mô tả ngành thời trang truyền thống đi theo mô hình tuyến tính: lấy tài nguyên, sản xuất rồi thải bỏ (\"take, make, and waste\")."
+      },
+      {
+        "id": "l-q32",
+        "number": 32,
+        "questionText": "Why is less than one percent of discarded clothing recycled into new garments?",
+        "options": [
+          "Consumers refuse to donate old clothes.",
+          "Blended fibres and metal zippers are too costly to separate.",
+          "Natural cotton decomposes before reaching factories.",
+          "Recycling machines can only process winter coats."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Dưới 1% được tái chế thành quần áo mới chủ yếu do sợi pha trộn và khóa kéo kim loại quá tốn kém để tách riêng (\"too expensive to unpick mechanically\")."
+      },
+      {
+        "id": "l-q33",
+        "number": 33,
+        "questionText": "Which service is NOT mentioned by Chloé as part of circular fashion brands?",
+        "options": [
+          "Free lifetime clothing repairs",
+          "Outfit rentals for special formal occasions",
+          "Store credits for returning worn garments",
+          "Weekly micro-collections at ultra-cheap prices"
+        ],
+        "correctIndex": 3,
+        "explanationVi": "Micro-collections giá siêu rẻ là đặc trưng của thời trang nhanh (fast fashion) mà Liam phê phán ở đầu bài, không phải dịch vụ của thời trang tuần hoàn."
+      },
+      {
+        "id": "l-q34",
+        "number": 34,
+        "questionText": "Why does Chloé prefer \"mono-fibres\" over mixed blends?",
+        "options": [
+          "They stretch twice as much during sports.",
+          "They can be recycled far more easily.",
+          "They never fade in washing machines.",
+          "They are always cheaper than plastic."
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Sợi đơn chất (mono-fibres) không bị rối lẫn sợi nhựa pha, giúp máy móc tái chế dễ dàng hơn."
+      },
+      {
+        "id": "l-q35",
+        "number": 35,
+        "questionText": "What does Chloé mean by \"cost-per-wear\" at the end of the talk?",
+        "options": [
+          "Paying a rental fee every morning you wear a coat",
+          "Evaluating value by how many years and times a durable item can be worn",
+          "Adding shipping taxes onto cheap T-shirts",
+          "Charging customers for repairs after one season"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Khái niệm \"cost-per-wear\" tính chi phí trên số lần/số năm mặc: một chiếc áo khoác bền mặc suốt 8 mùa đông thực tế rẻ và ít ô nhiễm hơn mua áo kém chất lượng mỗi năm."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1077 @@
+[
+  {
+    "id": "gr-1",
+    "order": 1,
+    "titleVi": "Thì Hiện tại đơn",
+    "titleEn": "Present Simple",
+    "summaryVi": "Diễn tả thói quen hàng ngày, sự thật hiển nhiên, lịch trình cố định và trạng thái hiện tại.",
+    "formulas": [
+      {
+        "label": "Khẳng định (V thường)",
+        "structure": "S + V(s/es) + O",
+        "example": "She practices speaking English every morning."
+      },
+      {
+        "label": "Phủ định / Nghi vấn",
+        "structure": "S + do/does + not + V0 | Do/Does + S + V0?",
+        "example": "Do many young people prefer working remotely?"
+      },
+      {
+        "label": "Với động từ To be",
+        "structure": "S + am/is/are + N/Adj",
+        "example": "Public transport is affordable and eco-friendly."
+      }
+    ],
+    "usagesVi": [
+      "Nói về thói quen lặp lại, sở thích cá nhân trong Speaking Part 1.",
+      "Trình bày luận điểm khái quát, thực tế xã hội trong Writing Task 2.",
+      "Mô tả lịch trình tàu xe, giờ mở cửa thư viện trong Listening/Writing Task 1."
+    ],
+    "signalWords": [
+      "always",
+      "usually",
+      "frequently",
+      "on a daily basis",
+      "every day",
+      "nowadays"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Dùng trong Speaking Part 1 khi trả lời thói quen và dùng trạng từ tần suất để tăng tự nhiên.",
+      "b1Example": "I usually listen to English podcasts for 20 minutes every morning.",
+      "b2Example": "On a daily basis, I commute by bus because it saves money and lowers stress."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Dùng trong câu chủ đề (Topic Sentence) của Writing Task 2 để nêu sự thật hoặc hệ quả tất yếu.",
+      "b1Example": "Online learning helps working adults save travel time and money.",
+      "b2Example": "Excessive screen time frequently erodes sleep quality among school-aged children."
+    },
+    "exercises": [
+      {
+        "id": "g1-e1",
+        "prompt": "Public transportation ______ carbon emissions significantly when commuters leave private cars at home.",
+        "options": [
+          "reduce",
+          "reduces",
+          "is reducing",
+          "reduced"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Chủ ngữ số ít \"Public transportation\" diễn tả sự thật chung nên động từ chia ở hiện tại đơn thêm -s: reduces."
+      },
+      {
+        "id": "g1-e2",
+        "prompt": "How often ______ your family gather for traditional dinners at the weekend?",
+        "options": [
+          "do",
+          "does",
+          "is",
+          "are"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Danh từ tập hợp \"your family\" đi với động từ thường \"gather\" ở ngôi thứ 3 số ít cần trợ động từ \"does\"."
+      },
+      {
+        "id": "g1-e3",
+        "prompt": "The central university library ______ at 10:00 p.m. on weekdays during exam season.",
+        "options": [
+          "close",
+          "closing",
+          "closes",
+          "is closed by"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Lịch trình cố định dùng thì hiện tại đơn; chủ ngữ số ít \"library\" -> closes."
+      },
+      {
+        "id": "g1-e4",
+        "prompt": "Many office workers ______ have enough time to cook balanced meals after overtime shifts.",
+        "options": [
+          "does not",
+          "do not",
+          "are not",
+          "is not"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Chủ ngữ số nhiều \"Many office workers\" + động từ thường \"have\" -> dùng trợ động từ phủ định \"do not\"."
+      },
+      {
+        "id": "g1-e5",
+        "prompt": "Water ______ at 100 degrees Celsius under standard atmospheric pressure.",
+        "options": [
+          "boil",
+          "is boiling",
+          "boils",
+          "boiled"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Chân lý khoa học luôn đúng dùng thì hiện tại đơn: Water boils."
+      }
+    ]
+  },
+  {
+    "id": "gr-2",
+    "order": 2,
+    "titleVi": "Thì Hiện tại tiếp diễn",
+    "titleEn": "Present Continuous",
+    "summaryVi": "Diễn tả hành động đang diễn ra tại thời điểm nói, xu hướng xã hội đang thay đổi hiện nay hoặc kế hoạch đã sắp xếp chắc chắn.",
+    "formulas": [
+      {
+        "label": "Khẳng định",
+        "structure": "S + am/is/are + V-ing",
+        "example": "More companies are adopting hybrid work models."
+      },
+      {
+        "label": "Phủ định",
+        "structure": "S + am/is/are + not + V-ing",
+        "example": "Many teenagers are not sleeping enough nowadays."
+      },
+      {
+        "label": "Nghi vấn",
+        "structure": "Am/Is/Are + S + V-ing?",
+        "example": "Is technology changing the way we learn?"
+      }
+    ],
+    "usagesVi": [
+      "Mở bài Writing Task 2 diễn tả xu hướng đang tăng/thay đổi (\"is becoming increasingly popular\").",
+      "Kể về dự án hoặc khóa học bạn đang theo đuổi hiện tại trong Speaking Part 1.",
+      "Diễn tả kế hoạch cá nhân đã chốt lịch trong Writing Task 1."
+    ],
+    "signalWords": [
+      "currently",
+      "at the moment",
+      "increasingly",
+      "these days",
+      "now"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Dùng \"Currently, I am + V-ing...\" khi giới thiệu công việc hoặc kỹ năng bạn đang trau dồi ở Part 1.",
+      "b1Example": "Currently, I am preparing for the VSTEP B2 exam to graduate on time.",
+      "b2Example": "I am currently taking an evening communication course to boost my fluency."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Cấu trúc vàng cho câu mở đầu Writing Task 2: \"S + is/are becoming increasingly + Adj / V-ing\".",
+      "b1Example": "Nowadays, more parents are choosing homeschooling for their children.",
+      "b2Example": "Online learning is rapidly transforming how working adults acquire new qualifications."
+    },
+    "exercises": [
+      {
+        "id": "g2-e1",
+        "prompt": "In recent months, more young graduates ______ to start small businesses instead of corporate jobs.",
+        "options": [
+          "choose",
+          "are choosing",
+          "chose",
+          "will chosen"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Xu hướng đang diễn ra gần đây (\"In recent months\") -> dùng thì hiện tại tiếp diễn: are choosing."
+      },
+      {
+        "id": "g2-e2",
+        "prompt": "Please keep quiet in the reading room; the candidates ______ their mock speaking test.",
+        "options": [
+          "record",
+          "recorded",
+          "are recording",
+          "have recorded"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Hành động đang diễn ra ngay lúc nói (\"Please keep quiet\") -> are recording."
+      },
+      {
+        "id": "g2-e3",
+        "prompt": "Remote education ______ increasingly accessible to learners in remote mountain provinces.",
+        "options": [
+          "is becoming",
+          "become",
+          "became",
+          "has become to"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Diễn tả sự biến đổi tăng tiến (\"increasingly\") -> is becoming."
+      },
+      {
+        "id": "g2-e4",
+        "prompt": "My sister ______ to Da Nang next Friday morning; she has already booked her flight.",
+        "options": [
+          "flies",
+          "is flying",
+          "flew",
+          "fly"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Kế hoạch tương lai gần đã đặt vé chắc chắn -> dùng hiện tại tiếp diễn: is flying."
+      },
+      {
+        "id": "g2-e5",
+        "prompt": "Look at how fast urban traffic ______ as more residents buy private cars.",
+        "options": [
+          "worsens",
+          "worsened",
+          "is worsening",
+          "worsen"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Sự thay đổi đang tiếp diễn trước mắt (\"Look at how fast...\") -> is worsening."
+      }
+    ]
+  },
+  {
+    "id": "gr-3",
+    "order": 3,
+    "titleVi": "Thì Hiện tại hoàn thành",
+    "titleEn": "Present Perfect",
+    "summaryVi": "Diễn tả hành động bắt đầu trong quá khứ kéo dài đến hiện tại, kinh nghiệm sống hoặc sự việc vừa mới xảy ra có kết quả ở hiện tại.",
+    "formulas": [
+      {
+        "label": "Khẳng định",
+        "structure": "S + have/has + V3/ed",
+        "example": "I have studied English for six years."
+      },
+      {
+        "label": "Phủ định",
+        "structure": "S + have/has + not + V3/ed",
+        "example": "Authorities have not solved traffic congestion yet."
+      },
+      {
+        "label": "Nghi vấn",
+        "structure": "Have/Has + S + V3/ed?",
+        "example": "Have you ever travelled abroad?"
+      }
+    ],
+    "usagesVi": [
+      "Trả lời câu hỏi \"How long have you...?\" trong Speaking Part 1.",
+      "Tổng kết thành tựu hoặc tác động kéo dài từ quá khứ đến nay trong mở bài Writing Task 2.",
+      "Kể kinh nghiệm thực tế (đã từng làm tình nguyện/tham gia CLB) trong thư xin việc Writing Task 1."
+    ],
+    "signalWords": [
+      "for",
+      "since",
+      "recently",
+      "over the past decade",
+      "already",
+      "yet",
+      "ever"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Rất hay gặp ở câu mở đầu Speaking Part 1 (\"How long have you been living/learning...?\") hoặc kể trải nghiệm du lịch.",
+      "b1Example": "I have lived in Ho Chi Minh City for three years since starting university.",
+      "b2Example": "Over the past year, I have joined two volunteer camps that boosted my confidence."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Dùng ở câu nền (Background sentence) mở bài Task 2 với \"Over the past few decades, ... has + V3/ed\".",
+      "b1Example": "Over the past ten years, smartphones have changed how students communicate.",
+      "b2Example": "Rapid urbanization has brought both economic prosperity and severe air pollution."
+    },
+    "exercises": [
+      {
+        "id": "g3-e1",
+        "prompt": "Over the past two decades, international tourism ______ much more affordable for middle-class families.",
+        "options": [
+          "became",
+          "has become",
+          "is becoming",
+          "becomes"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Cụm \"Over the past two decades\" nối quá khứ đến hiện tại -> dùng hiện tại hoàn thành: has become."
+      },
+      {
+        "id": "g3-e2",
+        "prompt": "I ______ English since I was in grade six, so I feel quite comfortable reading articles.",
+        "options": [
+          "learn",
+          "learned",
+          "have learned",
+          "am learning"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Có mốc thời gian \"since I was in grade six\" -> dùng have learned."
+      },
+      {
+        "id": "g3-e3",
+        "prompt": "The city council ______ three new electric bus routes yet, though plans were announced in May.",
+        "options": [
+          "did not launch",
+          "has not launched",
+          "does not launch",
+          "will not launch"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Từ nhận biết \"yet\" ở cuối câu phủ định -> thì hiện tại hoàn thành: has not launched."
+      },
+      {
+        "id": "g3-e4",
+        "prompt": "______ you ever ______ an online course to improve your presentation skills?",
+        "options": [
+          "Did / take",
+          "Have / taken",
+          "Do / take",
+          "Are / taking"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Hỏi về trải nghiệm sống với \"ever\" -> Have you ever taken."
+      },
+      {
+        "id": "g3-e5",
+        "prompt": "Several countries ______ plastic microbeads in cosmetics to protect marine life.",
+        "options": [
+          "already banned",
+          "have already banned",
+          "are already banning",
+          "already ban"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Hành động đã thực hiện và mang lại kết quả hiện tại đi với \"already\" -> have already banned."
+      }
+    ]
+  },
+  {
+    "id": "gr-4",
+    "order": 4,
+    "titleVi": "Thì Quá khứ đơn",
+    "titleEn": "Past Simple",
+    "summaryVi": "Diễn tả hành động đã xảy ra và kết thúc hoàn toàn tại một thời điểm xác định trong quá khứ.",
+    "formulas": [
+      {
+        "label": "Khẳng định (V thường)",
+        "structure": "S + V2/ed + O",
+        "example": "Last summer, I volunteered at a community camp."
+      },
+      {
+        "label": "Phủ định / Nghi vấn",
+        "structure": "S + did not + V0 | Did + S + V0?",
+        "example": "Did you enjoy your homestay last month?"
+      },
+      {
+        "label": "Động từ To be",
+        "structure": "S + was/were + N/Adj",
+        "example": "The coastal trip was truly unforgettable."
+      }
+    ],
+    "usagesVi": [
+      "Kể trải nghiệm quá khứ trong Speaking Part 1 & Part 3 (\"How did you learn English as a child?\").",
+      "Trình bày sự cố hoặc phàn nàn đơn hàng trong Writing Task 1 (\"Last week I bought...\").",
+      "Đưa ví dụ lịch sử hoặc số liệu nghiên cứu đã công bố trong Writing Task 2."
+    ],
+    "signalWords": [
+      "yesterday",
+      "last week/year",
+      "two days ago",
+      "in 2020",
+      "when I was a child"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Dùng linh hoạt khi trả lời câu hỏi về kỷ niệm tuổi thơ, bức ảnh gia đình hoặc chuyến đi đáng nhớ.",
+      "b1Example": "When I was a child, I learned simple English words from cartoon songs.",
+      "b2Example": "Last year, my family visited Da Nang and stayed near My Khe Beach for four days."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Bắt buộc dùng chính xác trong thư khiếu nại, thư xin lỗi hoặc thư cảm ơn ở Writing Task 1.",
+      "b1Example": "Last Monday, I ordered a laptop from your website, but the screen broke quickly.",
+      "b2Example": "Several Seattle school districts delayed morning bells and recorded higher attendance."
+    },
+    "exercises": [
+      {
+        "id": "g4-e1",
+        "prompt": "Last Tuesday, I ______ a formal complaint email regarding the defective printer.",
+        "options": [
+          "send",
+          "sent",
+          "have sent",
+          "was sending"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Có thời điểm xác định trong quá khứ \"Last Tuesday\" -> quá khứ đơn: sent."
+      },
+      {
+        "id": "g4-e2",
+        "prompt": "Why ______ you ______ the birthday party last Saturday evening?",
+        "options": [
+          "did / miss",
+          "do / miss",
+          "have / missed",
+          "were / missed"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Câu hỏi quá khứ đơn với động từ thường \"miss\" -> did you miss."
+      },
+      {
+        "id": "g4-e3",
+        "prompt": "When I ______ ten years old, our school did not have computer laboratories.",
+        "options": [
+          "am",
+          "were",
+          "was",
+          "have been"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Chủ ngữ \"I\" ở quá khứ đơn dùng \"was\"."
+      },
+      {
+        "id": "g4-e4",
+        "prompt": "The maintenance team ______ the leaking air conditioner two hours ago.",
+        "options": [
+          "repairs",
+          "repaired",
+          "has repaired",
+          "is repairing"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Mốc quá khứ cụ thể \"two hours ago\" -> động từ chia quá khứ đơn: repaired."
+      },
+      {
+        "id": "g4-e5",
+        "prompt": "He ______ any free time during his internship, so he rarely met friends.",
+        "options": [
+          "did not have",
+          "did not had",
+          "has not had",
+          "was not have"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Phủ định quá khứ đơn của động từ thường \"have\": did not have (nguyên mẫu)."
+      }
+    ]
+  },
+  {
+    "id": "gr-5",
+    "order": 5,
+    "titleVi": "Thì Quá khứ tiếp diễn",
+    "titleEn": "Past Continuous",
+    "summaryVi": "Diễn tả hành động đang diễn ra tại một thời điểm cụ thể trong quá khứ, hoặc hành động đang xảy ra thì bị hành động khác xen vào.",
+    "formulas": [
+      {
+        "label": "Khẳng định",
+        "structure": "S + was/were + V-ing",
+        "example": "At 8 p.m. yesterday, I was revising my essay."
+      },
+      {
+        "label": "Hành động xen vào",
+        "structure": "While/When + S + was/were + V-ing, S + V2/ed",
+        "example": "While I was walking to the bus stop, it started raining heavily."
+      }
+    ],
+    "usagesVi": [
+      "Tạo bối cảnh sinh động khi kể sự cố bất ngờ trong thư xin lỗi (Writing Task 1).",
+      "Nâng cấp câu chuyện kỷ niệm trong Speaking Part 1 & Part 3 thay vì chỉ dùng quá khứ đơn."
+    ],
+    "signalWords": [
+      "at that time yesterday",
+      "while",
+      "when",
+      "at 9 a.m. last Sunday"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Kết hợp Past Continuous + Past Simple để câu chuyện nghe tự nhiên và đạt điểm Grammatical Range cao hơn.",
+      "b1Example": "While I was travelling in Hoi An, I met a friendly tourist from Australia.",
+      "b2Example": "We were cycling along the coast when a sudden sunset turned the sky bright orange."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Hữu ích khi giải thích tình huống đột xuất trong Writing Task 1 (thư xin lỗi hoặc phản ánh dịch vụ).",
+      "b1Example": "I was preparing to leave for your party when my brother suddenly got a fever.",
+      "b2Example": "While I was giving an important online presentation, the laptop screen abruptly flickered out."
+    },
+    "exercises": [
+      {
+        "id": "g5-e1",
+        "prompt": "While I ______ home from the library yesterday evening, I saw an old high school friend.",
+        "options": [
+          "walked",
+          "was walking",
+          "am walking",
+          "have walked"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Hành động đang diễn ra (\"While...\") thì hành động khác xen vào (\"saw\") -> dùng quá khứ tiếp diễn: was walking."
+      },
+      {
+        "id": "g5-e2",
+        "prompt": "At 8:30 p.m. last night, the students ______ together on their group presentation.",
+        "options": [
+          "worked",
+          "were working",
+          "are working",
+          "have worked"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Thời điểm xác định chính xác trong quá khứ (\"At 8:30 p.m. last night\") -> were working."
+      },
+      {
+        "id": "g5-e3",
+        "prompt": "When the manager entered the meeting room, two technicians ______ the projector.",
+        "options": [
+          "checked",
+          "check",
+          "were checking",
+          "had check"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Hành động đang diễn ra lúc quản lý bước vào (\"entered\") -> were checking."
+      },
+      {
+        "id": "g5-e4",
+        "prompt": "My mother was cooking dinner while my father ______ the garden plants.",
+        "options": [
+          "watered",
+          "was watering",
+          "waters",
+          "is watering"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Hai hành động diễn ra song song cùng lúc trong quá khứ nối bằng \"while\" -> cùng chia quá khứ tiếp diễn: was watering."
+      },
+      {
+        "id": "g5-e5",
+        "prompt": "The battery stopped charging while I ______ an urgent report for my supervisor.",
+        "options": [
+          "typed",
+          "was typing",
+          "type",
+          "have typed"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Đang gõ báo cáo thì pin ngừng sạc xen vào -> was typing."
+      }
+    ]
+  },
+  {
+    "id": "gr-6",
+    "order": 6,
+    "titleVi": "Thì Tương lai đơn",
+    "titleEn": "Future Simple (Will)",
+    "summaryVi": "Diễn tả dự đoán về tương lai, quyết định tức thì tại thời điểm nói, lời hứa hoặc lời đề nghị giúp đỡ.",
+    "formulas": [
+      {
+        "label": "Khẳng định",
+        "structure": "S + will + V0",
+        "example": "Electric buses will reduce urban air pollution."
+      },
+      {
+        "label": "Phủ định",
+        "structure": "S + will not (won’t) + V0",
+        "example": "Technology will never replace human empathy."
+      },
+      {
+        "label": "Nghi vấn",
+        "structure": "Will + S + V0?",
+        "example": "Will traditional festivals remain important in the future?"
+      }
+    ],
+    "usagesVi": [
+      "Trả lời câu hỏi dự đoán xu hướng ở Speaking Part 3 (\"in the future...\").",
+      "Viết câu kết luận / kiến nghị tương lai trong Writing Task 2.",
+      "Đưa ra lời hứa hoặc cam kết lịch sự trong Writing Task 1."
+    ],
+    "signalWords": [
+      "in the future",
+      "probably",
+      "I believe",
+      "within the next decade",
+      "soon"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Dùng trong Speaking Part 3 khi dự đoán tác động dài hạn của công nghệ, lễ hội hay giao thông.",
+      "b1Example": "I believe traditional festivals will still be very important in the future.",
+      "b2Example": "Undoubtedly, electric public buses will replace older petrol vehicles within ten years."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Dùng trong đoạn kết Writing Task 2 để nêu triển vọng tích cực nếu giải pháp được thực thi.",
+      "b1Example": "If we plant more trees, city streets will become cooler and cleaner.",
+      "b2Example": "Investing in vocational schools today will build a much stronger workforce tomorrow."
+    },
+    "exercises": [
+      {
+        "id": "g6-e1",
+        "prompt": "In my opinion, artificial intelligence ______ routine grading, but it will never replace caring teachers.",
+        "options": [
+          "will assist",
+          "assisted",
+          "is assisting",
+          "has assisted"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Dự đoán về tương lai sau cụm \"In my opinion\" -> dùng tương lai đơn: will assist."
+      },
+      {
+        "id": "g6-e2",
+        "prompt": "Don’t worry about airport transport—I ______ you up personally when your flight lands.",
+        "options": [
+          "pick",
+          "will pick",
+          "picked",
+          "am picking to"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Lời hứa / đề nghị giúp đỡ tự phát -> will pick."
+      },
+      {
+        "id": "g6-e3",
+        "prompt": "Without stricter pollution laws, marine biodiversity ______ even faster over the next twenty years.",
+        "options": [
+          "declines",
+          "declined",
+          "will decline",
+          "is declined"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Dự đoán hệ quả tương lai với mốc \"over the next twenty years\" -> will decline."
+      },
+      {
+        "id": "g6-e4",
+        "prompt": "______ traditional festivals still hold the same meaning for young urban generations?",
+        "options": [
+          "Do",
+          "Are",
+          "Will",
+          "Have"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Câu hỏi dự đoán tương lai với động từ nguyên mẫu \"hold\" -> Will."
+      },
+      {
+        "id": "g6-e5",
+        "prompt": "If you keep practicing fifteen minutes every evening, your pronunciation ______ noticeably.",
+        "options": [
+          "will improve",
+          "improves",
+          "improved",
+          "was improving"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Mệnh đề chính của câu điều kiện loại 1 dự đoán kết quả -> will improve."
+      }
+    ]
+  },
+  {
+    "id": "gr-7",
+    "order": 7,
+    "titleVi": "Thì Tương lai gần",
+    "titleEn": "Near Future (Be going to)",
+    "summaryVi": "Diễn tả dự định đã lên kế hoạch trước khi nói hoặc dự đoán dựa trên dấu hiệu rõ ràng ở hiện tại.",
+    "formulas": [
+      {
+        "label": "Khẳng định",
+        "structure": "S + am/is/are + going to + V0",
+        "example": "Our family is going to visit Da Nang next month."
+      },
+      {
+        "label": "Phủ định",
+        "structure": "S + am/is/are + not + going to + V0",
+        "example": "I am not going to waste money on luxury items."
+      },
+      {
+        "label": "Nghi vấn",
+        "structure": "Am/Is/Are + S + going to + V0?",
+        "example": "Are you going to take the VSTEP test soon?"
+      }
+    ],
+    "usagesVi": [
+      "Trình bày kế hoạch học tập, du lịch hay sự nghiệp trong Speaking Part 1 & Part 2.",
+      "Diễn tả kế hoạch sắp tới trong thư thân mật Writing Task 1.",
+      "Phân biệt rõ: \"will\" (quyết định tức thời/dự đoán chung) vs \"be going to\" (kế hoạch đã định sẵn)."
+    ],
+    "signalWords": [
+      "next week",
+      "this weekend",
+      "in the coming months",
+      "plan to",
+      "look at those clouds"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Rất hiệu quả khi nói về dự định cuối tuần hoặc kế hoạch nghề nghiệp tương lai gần.",
+      "b1Example": "Next Sunday, I am going to practice VSTEP Speaking with my study group.",
+      "b2Example": "After graduating this summer, I am going to apply for a marketing internship."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Dùng trong Writing Task 1 khi bạn thông báo lịch trình chuyến đi hoặc kế hoạch đã chuẩn bị.",
+      "b1Example": "We are going to book a seaside hotel near My Khe Beach for four nights.",
+      "b2Example": "Our youth club is going to host an inspiring workshop on interview skills next Saturday."
+    },
+    "exercises": [
+      {
+        "id": "g7-e1",
+        "prompt": "Sarah already bought her plane ticket; she ______ Vietnam next month.",
+        "options": [
+          "will visits",
+          "is going to visit",
+          "visited",
+          "visits to"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Đã có kế hoạch và hành động chuẩn bị trước (\"already bought her plane ticket\") -> is going to visit."
+      },
+      {
+        "id": "g7-e2",
+        "prompt": "Look at those dark storm clouds! It ______ heavily in a few minutes.",
+        "options": [
+          "is going to rain",
+          "rains",
+          "rained",
+          "will raining"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Dự đoán có bằng chứng trực tiếp trước mắt (\"dark storm clouds\") -> is going to rain."
+      },
+      {
+        "id": "g7-e3",
+        "prompt": "What ______ you ______ do after completing your VSTEP B2 certificate?",
+        "options": [
+          "will / going to",
+          "are / going to",
+          "do / going to",
+          "did / going to"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Hỏi về dự định đã có kế hoạch -> What are you going to do..."
+      },
+      {
+        "id": "g7-e4",
+        "prompt": "We ______ organize a farewell dinner for our host family this Saturday evening.",
+        "options": [
+          "are going to",
+          "will to",
+          "is going to",
+          "going to"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Chủ ngữ \"We\" đi với \"are going to\"."
+      },
+      {
+        "id": "g7-e5",
+        "prompt": "I ______ spend my prize money hastily; I prefer putting it in a bank deposit first.",
+        "options": [
+          "am not going to",
+          "do not going to",
+          "will not going to",
+          "not going to"
+        ],
+        "correctIndex": 0,
+        "explanationVi": "Phủ định dự định tương lai gần ngôi thứ nhất \"I\" -> am not going to."
+      }
+    ]
+  },
+  {
+    "id": "gr-8",
+    "order": 8,
+    "titleVi": "Mệnh đề quan hệ (Who / Which / That)",
+    "titleEn": "Relative Clauses",
+    "summaryVi": "Mệnh đề phụ bổ nghĩa cho danh từ đứng trước, giúp gộp hai câu đơn thành một câu phức mạch lạc để ăn điểm tiêu chí Grammar trong VSTEP.",
+    "formulas": [
+      {
+        "label": "Who (chỉ người)",
+        "structure": "Noun (person) + who + V / S + V",
+        "example": "Students who join clubs build better soft skills."
+      },
+      {
+        "label": "Which (chỉ vật / cả mệnh đề)",
+        "structure": "Noun (thing) + which + V | Clause, which + V",
+        "example": "Exercise lowers stress, which improves sleep quality."
+      },
+      {
+        "label": "That (người hoặc vật - không sau dấu phẩy)",
+        "structure": "Noun + that + V / S + V",
+        "example": "This is the best choice that fits our budget."
+      }
+    ],
+    "usagesVi": [
+      "Gộp câu đơn rời rạc thành câu phức B1/B2 trong Speaking và Writing.",
+      "Dùng \", which + V...\" để nối hệ quả cho cả mệnh đề phía trước—cấu trúc ghi điểm rất cao trong Writing Task 2.",
+      "Giải thích định nghĩa khái niệm khi quên từ vựng trong phòng thi Speaking."
+    ],
+    "signalWords": [
+      "who",
+      "which",
+      "that",
+      "whose",
+      "where"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Thêm mệnh đề \", which helps me...\" sau câu trả lời Speaking Part 1 để kéo dài câu trả lời tự nhiên.",
+      "b1Example": "I like teachers who explain difficult grammar clearly and patiently.",
+      "b2Example": "I commute by bus, which saves money and lets me listen to English podcasts."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Luôn kiểm tra trong bài luận xem có ít nhất 2-3 câu dùng \"who / which / that\" hay không.",
+      "b1Example": "People who eat too much fast food easily face serious health problems.",
+      "b2Example": "Online platforms offer flexible schedules, which greatly benefits working professionals."
+    },
+    "exercises": [
+      {
+        "id": "g8-e1",
+        "prompt": "Graduates ______ possess strong communication skills often adapt faster to corporate teams.",
+        "options": [
+          "which",
+          "who",
+          "what",
+          "whom"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Bổ nghĩa cho danh từ chỉ người \"Graduates\" làm chủ ngữ cho động từ \"possess\" -> dùng who."
+      },
+      {
+        "id": "g8-e2",
+        "prompt": "Travelling by metro reduces road congestion, ______ makes daily commuting far less stressful.",
+        "options": [
+          "that",
+          "who",
+          "which",
+          "what"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Mệnh đề quan hệ không xác định sau dấu phẩy bổ nghĩa cho cả mệnh đề trước -> bắt buộc dùng \"which\" (không dùng \"that\")."
+      },
+      {
+        "id": "g8-e3",
+        "prompt": "The laptop ______ I ordered from your online store last week stopped charging.",
+        "options": [
+          "who",
+          "that",
+          "whom",
+          "where"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Bổ nghĩa cho danh từ chỉ vật \"The laptop\" trong mệnh đề xác định -> dùng \"that\" (hoặc which)."
+      },
+      {
+        "id": "g8-e4",
+        "prompt": "Parents should limit sugary snacks ______ put children at risk of obesity.",
+        "options": [
+          "who",
+          "which",
+          "whom",
+          "whose"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Danh từ chỉ vật \"sugary snacks\" -> dùng \"which\"."
+      },
+      {
+        "id": "g8-e5",
+        "prompt": "My hometown is a peaceful coastal town ______ attracts thousands of tourists each summer.",
+        "options": [
+          "who",
+          "where",
+          "that",
+          "whom"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Chủ ngữ chỉ nơi chốn đóng vai trò chủ ngữ cho động từ \"attracts\" (không phải trạng ngữ nơi chốn) -> dùng \"that\" hoặc \"which\", không dùng \"where\"."
+      }
+    ]
+  },
+  {
+    "id": "gr-9",
+    "order": 9,
+    "titleVi": "Câu bị động",
+    "titleEn": "Passive Voice",
+    "summaryVi": "Nhấn mạnh vào đối tượng chịu tác động của hành động hoặc quy trình khách quan, giúp văn phong Writing Task 1 trang trọng và Writing Task 2 học thuật hơn.",
+    "formulas": [
+      {
+        "label": "Hiện tại đơn",
+        "structure": "S + am/is/are + V3/ed (+ by O)",
+        "example": "Plastic waste is recycled into useful materials."
+      },
+      {
+        "label": "Quá khứ đơn",
+        "structure": "S + was/were + V3/ed",
+        "example": "The faulty device was delivered two days ago."
+      },
+      {
+        "label": "Động từ khuyết thiếu (Should/Must/Can)",
+        "structure": "S + modal + be + V3/ed",
+        "example": "Public smoking should be banned by law."
+      }
+    ],
+    "usagesVi": [
+      "Dùng cấu trúc \"should be + V3/ed\" để đề xuất giải pháp chính sách trong Writing Task 2.",
+      "Dùng khi mô tả món ăn truyền thống hoặc sự kiện trong Speaking (\"Pho is cooked with...\").",
+      "Giữ giọng văn khách quan, lịch sự trong thư khiếu nại/công việc Writing Task 1."
+    ],
+    "signalWords": [
+      "by",
+      "should be + V3",
+      "is considered",
+      "was built",
+      "can be solved"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Dùng câu bị động khi mô tả đặc sản quê hương, lễ hội hoặc quy định xã hội ở Part 1 & Part 3.",
+      "b1Example": "Pho is usually served hot with fresh herbs and beef or chicken.",
+      "b2Example": "Children should be taught online safety rules before owning a personal smartphone."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Thay vì lặp mãi \"People should...\", hãy chuyển sang bị động: \"Stricter rules should be enforced...\".",
+      "b1Example": "Smoking in hospitals and schools must be banned strictly.",
+      "b2Example": "Tax revenues from sugary drinks can be invested in free public sports centers."
+    },
+    "exercises": [
+      {
+        "id": "g9-e1",
+        "prompt": "Strict fines ______ to discourage people from smoking inside public hospitals and buses.",
+        "options": [
+          "should enforce",
+          "should be enforced",
+          "are enforcing",
+          "enforced"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Chủ ngữ \"Strict fines\" (mức phạt) chịu tác động của hành động thực thi -> bị động với modal verb: should be enforced."
+      },
+      {
+        "id": "g9-e2",
+        "prompt": "Nearly 75 percent of traditional crop varieties ______ over the past century.",
+        "options": [
+          "have lost",
+          "have been lost",
+          "were losing",
+          "are losing"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Các giống cây bị mất đi (bị động hoàn thành) -> have been lost."
+      },
+      {
+        "id": "g9-e3",
+        "prompt": "The damaged parcel ______ to my home address last Friday afternoon.",
+        "options": [
+          "delivered",
+          "was delivered",
+          "has delivered",
+          "is delivering"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Bưu kiện được giao vào thứ Sáu tuần trước (bị động quá khứ đơn) -> was delivered."
+      },
+      {
+        "id": "g9-e4",
+        "prompt": "In Vietnam, Chung cake ______ traditionally during the Lunar New Year holiday.",
+        "options": [
+          "prepares",
+          "is prepared",
+          "prepared",
+          "is preparing"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Bánh chưng được gói (bị động hiện tại đơn diễn tả phong tục) -> is prepared."
+      },
+      {
+        "id": "g9-e5",
+        "prompt": "Youth crime cannot ______ solely through harsh prison sentences.",
+        "options": [
+          "solve",
+          "be solved",
+          "solved",
+          "be solving"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Tội phạm vị thành niên không thể được giải quyết -> bị động sau \"cannot\": cannot be solved."
+      }
+    ]
+  },
+  {
+    "id": "gr-10",
+    "order": 10,
+    "titleVi": "Câu điều kiện (Mệnh đề If)",
+    "titleEn": "Conditional Sentences (Type 1, 2, 3)",
+    "summaryVi": "Diễn tả giả thuyết và hệ quả—công cụ cực mạnh để lập luận nguyên nhân-kết quả trong Writing Task 2 và trả lời giả định trong Speaking Part 2 & 3.",
+    "formulas": [
+      {
+        "label": "Loại 1 (Có thật ở hiện tại/tương lai)",
+        "structure": "If + S + V(s/es), S + will/can/should + V0",
+        "example": "If cities expand metro lines, air quality will improve."
+      },
+      {
+        "label": "Loại 2 (Không có thật ở hiện tại)",
+        "structure": "If + S + V2/ed (were), S + would/could + V0",
+        "example": "If I won one billion VND, I would save it in a bank."
+      },
+      {
+        "label": "Loại 3 / Đảo ngữ B2",
+        "structure": "If + S + had + V3/ed, S + would have + V3/ed | Were + S + to V...",
+        "example": "Were governments to subsidize buses, commuting would drop."
+      }
+    ],
+    "usagesVi": [
+      "Phân tích hệ quả giải pháp trong Speaking Part 2 (\"If I chose X, I could...\").",
+      "Trả lời tình huống giả định (như đề trúng số 1 tỷ VND hoặc thay đổi quy định trường học).",
+      "Tăng band điểm Grammar trong Writing Task 2 bằng câu điều kiện loại 1, loại 2 hoặc đảo ngữ B2."
+    ],
+    "signalWords": [
+      "if",
+      "unless (= if not)",
+      "provided that",
+      "otherwise"
+    ],
+    "vstepSpeakingApp": {
+      "tipVi": "Mở đầu Speaking Part 2 với \"If I were in this situation, I would choose...\" để ghi điểm tự nhiên ngay lập tức.",
+      "b1Example": "If we exercise outdoors every weekend, we will feel happier and stronger.",
+      "b2Example": "If I won a lottery prize, I would deposit most of it into a safe bank account."
+    },
+    "vstepWritingApp": {
+      "tipVi": "Dùng câu điều kiện loại 1 để chứng minh tính khả thi của giải pháp, hoặc loại 2 để phản biện giả thuyết xấu.",
+      "b1Example": "If parents limit screen time, children will sleep much better at night.",
+      "b2Example": "Unless governments invest in rural clinics, urban hospitals will remain overcrowded."
+    },
+    "exercises": [
+      {
+        "id": "g10-e1",
+        "prompt": "If municipal authorities invest in punctual electric buses, more commuters ______ private vehicles at home.",
+        "options": [
+          "leave",
+          "will leave",
+          "would leave",
+          "left"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Câu điều kiện loại 1 (mệnh đề If chia hiện tại đơn \"invest\") -> mệnh đề chính dùng \"will leave\"."
+      },
+      {
+        "id": "g10-e2",
+        "prompt": "If I ______ one billion VND in the lottery today, I would invest half in education and save the rest.",
+        "options": [
+          "win",
+          "won",
+          "had won",
+          "will win"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Giả định không có thật ở hiện tại (có \"would invest\") -> câu điều kiện loại 2: won."
+      },
+      {
+        "id": "g10-e3",
+        "prompt": "______ we curb plastic waste upstream, marine ecosystems will continue deteriorating.",
+        "options": [
+          "If",
+          "Unless",
+          "Provided",
+          "Because"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "\"Unless\" = If ... not (Nếu chúng ta không kiểm soát rác thải nhựa, hệ sinh thái biển sẽ tiếp tục suy thoái)."
+      },
+      {
+        "id": "g10-e4",
+        "prompt": "If I ______ your advice earlier, I would not have felt so nervous during the speaking test.",
+        "options": [
+          "followed",
+          "follow",
+          "had followed",
+          "would follow"
+        ],
+        "correctIndex": 2,
+        "explanationVi": "Câu điều kiện loại 3 trái quá khứ (mệnh đề chính \"would not have felt\") -> mệnh đề If chia quá khứ hoàn thành: had followed."
+      },
+      {
+        "id": "g10-e5",
+        "prompt": "______ governments to subsidize healthy fresh produce, low-income families could eat better.",
+        "options": [
+          "Was",
+          "Were",
+          "Did",
+          "Should"
+        ],
+        "correctIndex": 1,
+        "explanationVi": "Đảo ngữ câu điều kiện loại 2 nâng cao B2: \"Were + S + to V, S + would/could + V0\"."
+      }
+    ]
+  }
+]

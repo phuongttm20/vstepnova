@@ -1,0 +1,950 @@
+[
+  {
+    "id": "vocab-edu",
+    "titleVi": "Giáo dục & Học tập trực tuyến",
+    "titleEn": "Education & Learning",
+    "descriptionVi": "Bảng nâng cấp từ vựng theo 2 cấp độ B1 → B2 cùng collocations trọng tâm cho đề Online learning, Homeschooling, Study abroad.",
+    "levelTable": [
+      {
+        "conceptVi": "Cơ hội học tập / Tiếp cận kiến thức",
+        "b1": {
+          "word": "get knowledge",
+          "phonetic": "/ɡet ˈnɒl.ɪdʒ/",
+          "example": "Students get knowledge from online courses."
+        },
+        "b2": {
+          "word": "gain access to education",
+          "phonetic": "/ɡeɪn ˈæk.ses/",
+          "example": "Rural learners gain access to quality education."
+        }
+      },
+      {
+        "conceptVi": "Cách học phù hợp từng cá nhân",
+        "b1": {
+          "word": "personal study plan",
+          "phonetic": "/ˈpɜː.sən.əl/",
+          "example": "Each student follows a personal study plan."
+        },
+        "b2": {
+          "word": "individualized pacing",
+          "phonetic": "/ˌɪn.dɪˈvɪdʒ.u.ə.laɪzd/",
+          "example": "E-learning allows individualized pacing for learners."
+        }
+      },
+      {
+        "conceptVi": "Mất tập trung khi học",
+        "b1": {
+          "word": "lose focus",
+          "phonetic": "/luːz ˈfəʊ.kəs/",
+          "example": "Children lose focus when phones ring."
+        },
+        "b2": {
+          "word": "succumb to distractions",
+          "phonetic": "/səˈkʌm/",
+          "example": "Learners easily succumb to social-media distractions."
+        }
+      },
+      {
+        "conceptVi": "Tự lập & kỷ luật bản thân",
+        "b1": {
+          "word": "be independent",
+          "phonetic": "/ˌɪn.dɪˈpen.dənt/",
+          "example": "Studying abroad helps students become independent."
+        },
+        "b2": {
+          "word": "cultivate self-discipline",
+          "phonetic": "/ˈkʌl.tɪ.veɪt/",
+          "example": "Remote learning requires learners to cultivate self-discipline."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "bridge the achievement gap",
+        "level": "B2",
+        "meaningVi": "thu hẹp khoảng cách thành tích học tập",
+        "example": "Free digital libraries help bridge the achievement gap between urban and rural schools."
+      },
+      {
+        "phrase": "rote memorization",
+        "level": "B2",
+        "meaningVi": "học vẹt thuộc lòng máy móc",
+        "example": "Modern exams should test critical thinking rather than rote memorization."
+      },
+      {
+        "phrase": "experiential learning",
+        "level": "B2",
+        "meaningVi": "học tập qua trải nghiệm thực tế",
+        "example": "Science labs and volunteering foster deep experiential learning."
+      },
+      {
+        "phrase": "academic credential inflation",
+        "level": "B2",
+        "meaningVi": "lạm phát bằng cấp đại học",
+        "example": "Promoting vocational training helps counter academic credential inflation."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "ve-fw1",
+          "clueVi": "Động từ (B2) có nghĩa là \"mở rộng cơ hội tiếp cận bình đẳng cho tất cả mọi người\".",
+          "sentenceWithBlank": "Free massive open online courses help ______ access to university-level lectures.",
+          "options": [
+            "democratize",
+            "fragment",
+            "restrict",
+            "memorize"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"democratize access\" (mở rộng tiếp cận bình đẳng cho số đông) phù hợp nghĩa nhất."
+        },
+        {
+          "id": "ve-fw2",
+          "clueVi": "Cụm danh từ (B2) chỉ việc học thuộc lòng máy móc thiếu hiểu sâu.",
+          "sentenceWithBlank": "Interactive projects encourage creativity far better than passive ______.",
+          "options": [
+            "self-discipline",
+            "rote memorization",
+            "global perspective",
+            "tuition fees"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "\"rote memorization\" = học vẹt máy móc, đối lập với \"creativity\"."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "ve-mw1",
+          "term": "individualized pacing",
+          "meaningVi": "nhịp độ học tập cá nhân hóa"
+        },
+        {
+          "id": "ve-mw2",
+          "term": "succumb to distractions",
+          "meaningVi": "dễ bị xao nhãng cuốn theo"
+        },
+        {
+          "id": "ve-mw3",
+          "term": "bridge the achievement gap",
+          "meaningVi": "thu hẹp khoảng cách thành tích"
+        },
+        {
+          "id": "ve-mw4",
+          "term": "experiential learning",
+          "meaningVi": "học tập qua trải nghiệm thực tế"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "ve-ms1",
+          "firstHalf": "Because remote courses lack direct teacher supervision,",
+          "secondHalf": "students must cultivate strong self-discipline to stay on track.",
+          "explanationVi": "Thiếu giám sát trực tiếp đòi hỏi học viên phải rèn tính kỷ luật tự giác."
+        },
+        {
+          "id": "ve-ms2",
+          "firstHalf": "Rather than relying purely on rote memorization,",
+          "secondHalf": "schools should prioritize hands-on experiential learning projects.",
+          "explanationVi": "Thay vì học vẹt, nhà trường nên ưu tiên dự án học trải nghiệm thực tế."
+        },
+        {
+          "id": "ve-ms3",
+          "firstHalf": "High-speed rural broadband can gradually",
+          "secondHalf": "bridge the achievement gap between city and village classrooms.",
+          "explanationVi": "Mạng tốc độ cao giúp thu hẹp khoảng cách chất lượng học giữa thành thị và nông thôn."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vocab-health",
+    "titleVi": "Sức khỏe, Dinh dưỡng & Tâm lý",
+    "titleEn": "Health, Diet & Stress",
+    "descriptionVi": "Từ vựng B1–B2 và collocation ăn điểm cho chủ đề Health, Obesity, Stress, Smoking ban và Healthcare.",
+    "levelTable": [
+      {
+        "conceptVi": "Lối sống ít vận động",
+        "b1": {
+          "word": "sit too much",
+          "phonetic": "/sɪt tuː mʌtʃ/",
+          "example": "Office staff sit too much at desks."
+        },
+        "b2": {
+          "word": "sedentary lifestyle",
+          "phonetic": "/ˈsed.ən.tər.i/",
+          "example": "A sedentary lifestyle increases obesity risk."
+        }
+      },
+      {
+        "conceptVi": "Thức ăn nhanh chế biến sẵn",
+        "b1": {
+          "word": "unhealthy fast food",
+          "phonetic": "/ʌnˈhel.θi/",
+          "example": "Teenagers eat too much unhealthy fast food."
+        },
+        "b2": {
+          "word": "ultra-processed, calorie-dense diet",
+          "phonetic": "/ˈprəʊ.sest/",
+          "example": "Ultra-processed diets drive rapid weight gain."
+        }
+      },
+      {
+        "conceptVi": "Giảm căng thẳng tinh thần",
+        "b1": {
+          "word": "relax and feel happy",
+          "phonetic": "/rɪˈlæks/",
+          "example": "Jogging helps me relax and feel happy."
+        },
+        "b2": {
+          "word": "alleviate chronic stress",
+          "phonetic": "/əˈliː.vi.eɪt/",
+          "example": "Regular exercise alleviates chronic workplace stress."
+        }
+      },
+      {
+        "conceptVi": "Phát hiện bệnh sớm",
+        "b1": {
+          "word": "find illness early",
+          "phonetic": "/ˈɪl.nəs/",
+          "example": "Check-ups help find illness early."
+        },
+        "b2": {
+          "word": "early disease detection",
+          "phonetic": "/dɪˈtek.ʃən/",
+          "example": "Routine screenings enable early disease detection."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "put someone at risk of",
+        "level": "B2",
+        "meaningVi": "đặt ai đó vào nguy cơ mắc phải",
+        "example": "High-sodium diets put adults at risk of hypertension and stroke."
+      },
+      {
+        "phrase": "control calorie intake",
+        "level": "B2",
+        "meaningVi": "kiểm soát lượng calo nạp vào",
+        "example": "Cooking at home makes it easier to control calorie intake."
+      },
+      {
+        "phrase": "second-hand smoke exposure",
+        "level": "B2",
+        "meaningVi": "phơi nhiễm khói thuốc thụ động",
+        "example": "Banning public smoking protects children from second-hand smoke exposure."
+      },
+      {
+        "phrase": "curtail chronic morbidity",
+        "level": "B2",
+        "meaningVi": "giảm tỷ lệ bệnh tật mãn tính kéo dài",
+        "example": "Accessible primary clinics markedly curtail chronic morbidity."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "vh-fw1",
+          "clueVi": "Tính từ (B2) mô tả lối sống ngồi nhiều, ít vận động thể chất.",
+          "sentenceWithBlank": "Long hours at computer desks combined with video games promote a ______ lifestyle.",
+          "options": [
+            "sedentary",
+            "preventive",
+            "nutritious",
+            "resilient"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"sedentary lifestyle\" là collocation chuẩn B2 chỉ lối sống ít vận động."
+        },
+        {
+          "id": "vh-fw2",
+          "clueVi": "Động từ (B2) đồng nghĩa với \"relieve / reduce\" dùng với stress hoặc đau đớn.",
+          "sentenceWithBlank": "Taking evening walks and sleeping eight hours can significantly ______ chronic stress.",
+          "options": [
+            "alleviate",
+            "aggravate",
+            "diagnose",
+            "consume"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"alleviate chronic stress\" = làm dịu, giảm bớt căng thẳng kéo dài."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "vh-mw1",
+          "term": "sedentary lifestyle",
+          "meaningVi": "lối sống ít vận động"
+        },
+        {
+          "id": "vh-mw2",
+          "term": "early disease detection",
+          "meaningVi": "phát hiện bệnh ở giai đoạn sớm"
+        },
+        {
+          "id": "vh-mw3",
+          "term": "control calorie intake",
+          "meaningVi": "kiểm soát lượng calo nạp vào"
+        },
+        {
+          "id": "vh-mw4",
+          "term": "restore emotional equilibrium",
+          "meaningVi": "khôi phục trạng thái cân bằng cảm xúc"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "vh-ms1",
+          "firstHalf": "Annual routine health check-ups are essential because",
+          "secondHalf": "they enable early disease detection and higher cure rates.",
+          "explanationVi": "Khám định kỳ giúp phát hiện sớm bệnh lý và tăng tỷ lệ chữa khỏi."
+        },
+        {
+          "id": "vh-ms2",
+          "firstHalf": "Consuming excessive sugary drinks every day",
+          "secondHalf": "puts young people at risk of obesity and diabetes.",
+          "explanationVi": "Dùng nhiều đồ uống có đường đặt giới trẻ vào nguy cơ béo phì và tiểu đường."
+        },
+        {
+          "id": "vh-ms3",
+          "firstHalf": "Regular aerobic workouts trigger endorphins that",
+          "secondHalf": "alleviate chronic stress and deepen nighttime sleep.",
+          "explanationVi": "Tập thể dục nhịp điệu giải phóng endorphin giúp giảm stress và ngủ sâu hơn."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vocab-env",
+    "titleVi": "Đô thị hóa, Giao thông & Môi trường",
+    "titleEn": "Urbanization, Transport & Environment",
+    "descriptionVi": "Kho từ vựng B1–B2 cho các đề City vs Countryside, Public Transport, Public Spaces và Microplastics.",
+    "levelTable": [
+      {
+        "conceptVi": "Kẹt xe giờ cao điểm",
+        "b1": {
+          "word": "heavy traffic jams",
+          "phonetic": "/ˈtræf.ɪk dʒæmz/",
+          "example": "Downtown streets suffer heavy traffic jams."
+        },
+        "b2": {
+          "word": "peak-hour gridlock",
+          "phonetic": "/ˈɡrɪd.lɒk/",
+          "example": "Better metro lines alleviate peak-hour gridlock."
+        }
+      },
+      {
+        "conceptVi": "Giảm khí thải gây ô nhiễm",
+        "b1": {
+          "word": "reduce air pollution",
+          "phonetic": "/pəˈluː.ʃən/",
+          "example": "Taking buses helps reduce air pollution."
+        },
+        "b2": {
+          "word": "curtail carbon emissions",
+          "phonetic": "/kɜːˈteɪl/",
+          "example": "Electric transit dramatically curtails carbon emissions."
+        }
+      },
+      {
+        "conceptVi": "Sự hối hả thành thị",
+        "b1": {
+          "word": "busy and noisy city",
+          "phonetic": "/ˈbɪz.i/",
+          "example": "Many people escape the busy and noisy city."
+        },
+        "b2": {
+          "word": "hustle and bustle",
+          "phonetic": "/ˈhʌs.əl/",
+          "example": "Weekend parks offer relief from urban hustle and bustle."
+        }
+      },
+      {
+        "conceptVi": "Ô nhiễm tích tụ chuỗi thức ăn",
+        "b1": {
+          "word": "harm sea animals",
+          "phonetic": "/hɑːm/",
+          "example": "Plastic waste harms sea animals badly."
+        },
+        "b2": {
+          "word": "contaminate marine food webs",
+          "phonetic": "/kənˈtæm.ɪ.neɪt/",
+          "example": "Microplastics contaminate fragile marine food webs."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "within walking distance",
+        "level": "B2",
+        "meaningVi": "trong phạm vi đi bộ thuận tiện",
+        "example": "City dwellers appreciate having grocery stores within walking distance."
+      },
+      {
+        "phrase": "urban heat-island effect",
+        "level": "B2",
+        "meaningVi": "hiệu ứng đảo nhiệt bê tông đô thị",
+        "example": "Tree-lined parks noticeably cool down the urban heat-island effect."
+      },
+      {
+        "phrase": "modal shift to mass transit",
+        "level": "B2",
+        "meaningVi": "sự dịch chuyển thói quen sang giao thông công cộng",
+        "example": "Punctual electric buses incentivize a lasting modal shift to mass transit."
+      },
+      {
+        "phrase": "upstream preventive intervention",
+        "level": "B2",
+        "meaningVi": "can thiệp phòng ngừa từ đầu nguồn",
+        "example": "Curbing microplastics demands upstream preventive intervention in textiles."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "venv-fw1",
+          "clueVi": "Động từ (B2) nghĩa là \"cắt giảm mạnh mẽ\" thường đi với emissions hoặc waste.",
+          "sentenceWithBlank": "Shifting commuters from solo cars to electric trains can sharply ______ carbon emissions.",
+          "options": [
+            "curtail",
+            "escalate",
+            "inflate",
+            "exaggerate"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"curtail carbon emissions\" = cắt giảm lượng khí thải carbon."
+        },
+        {
+          "id": "venv-fw2",
+          "clueVi": "Danh từ (B2) diễn tả tình trạng tắc nghẽn giao thông tê liệt hoàn toàn.",
+          "sentenceWithBlank": "Dedicated bus lanes help prevent morning ______ at busy downtown intersections.",
+          "options": [
+            "gridlock",
+            "serenity",
+            "subsidy",
+            "biodiversity"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"gridlock\" = tắc đường kẹt cứng các ngã tư."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "venv-mw1",
+          "term": "within walking distance",
+          "meaningVi": "trong khoảng cách đi bộ được"
+        },
+        {
+          "id": "venv-mw2",
+          "term": "peak-hour gridlock",
+          "meaningVi": "tắc nghẽn giao thông giờ cao điểm"
+        },
+        {
+          "id": "venv-mw3",
+          "term": "urban heat-island effect",
+          "meaningVi": "hiệu ứng đảo nhiệt đô thị"
+        },
+        {
+          "id": "venv-mw4",
+          "term": "hustle and bustle",
+          "meaningVi": "sự hối hả nhộn nhịp"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "venv-ms1",
+          "firstHalf": "Planting dense tree canopies across civic squares helps",
+          "secondHalf": "mitigate the urban heat-island effect during hot summers.",
+          "explanationVi": "Trồng nhiều cây xanh giúp giảm hiệu ứng đảo nhiệt đô thị vào mùa hè."
+        },
+        {
+          "id": "venv-ms2",
+          "firstHalf": "Because removing microfibres in deep oceans is unfeasible,",
+          "secondHalf": "governments must focus on upstream preventive intervention.",
+          "explanationVi": "Vì khó vớt vi nhựa ở biển sâu, cần tập trung ngăn chặn từ đầu nguồn."
+        },
+        {
+          "id": "venv-ms3",
+          "firstHalf": "Many retirees move to coastal towns to escape",
+          "secondHalf": "the stressful hustle and bustle of metropolitan streets.",
+          "explanationVi": "Nhiều người nghỉ hưu rời đô thị để tránh nhịp sống ồn ào hối hả."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vocab-work",
+    "titleVi": "Công việc, Kỹ năng mềm & Sự nghiệp",
+    "titleEn": "Work, Soft Skills & Economy",
+    "descriptionVi": "Từ vựng B1–B2 trọng tâm cho đề Job Satisfaction, Soft Skills, Brain Drain và Multitasking.",
+    "levelTable": [
+      {
+        "conceptVi": "Lương thưởng xứng đáng",
+        "b1": {
+          "word": "good salary",
+          "phonetic": "/ˈsæl.ər.i/",
+          "example": "Everyone wants a job with a good salary."
+        },
+        "b2": {
+          "word": "competitive compensation",
+          "phonetic": "/ˌkɒm.penˈseɪ.ʃən/",
+          "example": "Competitive compensation helps retain skilled staff."
+        }
+      },
+      {
+        "conceptVi": "Cơ hội thăng tiến nghề nghiệp",
+        "b1": {
+          "word": "better job chances",
+          "phonetic": "/tʃɑːns/",
+          "example": "English gives me better job chances."
+        },
+        "b2": {
+          "word": "career advancement prospects",
+          "phonetic": "/ədˈvɑːns.mənt/",
+          "example": "Graduates seek clear career advancement prospects."
+        }
+      },
+      {
+        "conceptVi": "Cân bằng công việc - cuộc sống",
+        "b1": {
+          "word": "free time after work",
+          "phonetic": "/friː taɪm/",
+          "example": "Workers need enough free time after work."
+        },
+        "b2": {
+          "word": "healthy work-life balance",
+          "phonetic": "/ˈbæl.əns/",
+          "example": "Flexible hours support a healthy work-life balance."
+        }
+      },
+      {
+        "conceptVi": "Kỹ năng giao tiếp & cảm xúc",
+        "b1": {
+          "word": "work well with others",
+          "phonetic": "/wɜːk wel/",
+          "example": "Team projects teach us to work well with others."
+        },
+        "b2": {
+          "word": "emotional intelligence & teamwork",
+          "phonetic": "/ɪnˈtel.ɪ.dʒəns/",
+          "example": "Employers prize emotional intelligence alongside degrees."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "prevent chronic burnout",
+        "level": "B2",
+        "meaningVi": "ngăn ngừa tình trạng kiệt sức kéo dài",
+        "example": "Reasonable deadlines and supportive managers help prevent chronic burnout."
+      },
+      {
+        "phrase": "boost job satisfaction",
+        "level": "B2",
+        "meaningVi": "nâng cao mức độ hài lòng công việc",
+        "example": "Professional training workshops significantly boost job satisfaction."
+      },
+      {
+        "phrase": "reverse brain drain",
+        "level": "B2",
+        "meaningVi": "đảo ngược tình trạng chảy máu chất xám",
+        "example": "Funding modern laboratories helps developing nations reverse brain drain."
+      },
+      {
+        "phrase": "intrinsic vocational fulfilment",
+        "level": "B2",
+        "meaningVi": "niềm thỏa mãn nghề nghiệp xuất phát từ bên trong",
+        "example": "Meaningful social impact creates lasting intrinsic vocational fulfilment."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "vw-fw1",
+          "clueVi": "Tính từ (B2) chỉ hệ thống đề bạt dựa trên năng lực thực chất thay vì quen biết.",
+          "sentenceWithBlank": "Talented graduates prefer ______ workplaces where promotions reflect true performance.",
+          "options": [
+            "meritocratic",
+            "nepotistic",
+            "sedentary",
+            "monotonous"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"meritocratic\" = trọng dụng nhân tài dựa trên năng lực thực chất."
+        },
+        {
+          "id": "vw-fw2",
+          "clueVi": "Danh từ (B2) chỉ mức đãi ngộ / lương thưởng dành cho nhân viên.",
+          "sentenceWithBlank": "Alongside friendly colleagues, fair financial ______ keeps turnover rates low.",
+          "options": [
+            "compensation",
+            "congestion",
+            "addiction",
+            "isolation"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"financial compensation\" = đãi ngộ tài chính / lương thưởng."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "vw-mw1",
+          "term": "boost job satisfaction",
+          "meaningVi": "tăng sự hài lòng trong công việc"
+        },
+        {
+          "id": "vw-mw2",
+          "term": "prevent chronic burnout",
+          "meaningVi": "ngăn ngừa kiệt sức kéo dài"
+        },
+        {
+          "id": "vw-mw3",
+          "term": "reverse brain drain",
+          "meaningVi": "khắc phục chảy máu chất xám"
+        },
+        {
+          "id": "vw-mw4",
+          "term": "competitive compensation",
+          "meaningVi": "mức đãi ngộ cạnh tranh"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "vw-ms1",
+          "firstHalf": "As AI automates routine spreadsheets,",
+          "secondHalf": "employers increasingly prize emotional intelligence and empathy.",
+          "explanationVi": "Khi AI tự động hóa tác vụ lặp lại, nhà tuyển dụng càng coi trọng trí tuệ cảm xúc."
+        },
+        {
+          "id": "vw-ms2",
+          "firstHalf": "Offering flexible hybrid hours helps staff",
+          "secondHalf": "maintain a healthy work-life balance and prevent chronic burnout.",
+          "explanationVi": "Giờ làm linh hoạt giúp giữ cân bằng cuộc sống và tránh kiệt sức."
+        },
+        {
+          "id": "vw-ms3",
+          "firstHalf": "Transparent funding for research labs can",
+          "secondHalf": "reverse brain drain and attract overseas specialists back home.",
+          "explanationVi": "Đầu tư phòng thí nghiệm minh bạch giúp thu hút chuyên gia hồi hương."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vocab-tech",
+    "titleVi": "Công nghệ, Truyền thông & Đời sống số",
+    "titleEn": "Technology, Media & Digital Privacy",
+    "descriptionVi": "Từ vựng B1–B2 cho chủ đề Internet Addiction, Privacy, Video Games, Filter Bubbles và Mass Media.",
+    "levelTable": [
+      {
+        "conceptVi": "Tin giả / Thông tin sai lệch",
+        "b1": {
+          "word": "fake news",
+          "phonetic": "/feɪk njuːz/",
+          "example": "Young users easily believe fake news online."
+        },
+        "b2": {
+          "word": "misleading information",
+          "phonetic": "/ˌmɪsˈliː.dɪŋ/",
+          "example": "Social platforms spread misleading information rapidly."
+        }
+      },
+      {
+        "conceptVi": "Lệ thuộc thiết bị số",
+        "b1": {
+          "word": "addicted to phones",
+          "phonetic": "/əˈdɪk.tɪd/",
+          "example": "Many teenagers are addicted to phones."
+        },
+        "b2": {
+          "word": "compulsive screen dependency",
+          "phonetic": "/kəmˈpʌl.sɪv/",
+          "example": "Late-night scrolling reflects compulsive screen dependency."
+        }
+      },
+      {
+        "conceptVi": "Bảo mật dữ liệu cá nhân",
+        "b1": {
+          "word": "keep data safe",
+          "phonetic": "/ˈdeɪ.tə/",
+          "example": "Strong passwords keep personal data safe."
+        },
+        "b2": {
+          "word": "prevent identity theft",
+          "phonetic": "/aɪˈden.tə.ti/",
+          "example": "Two-factor authentication helps prevent identity theft."
+        }
+      },
+      {
+        "conceptVi": "Lọc thông tin một chiều",
+        "b1": {
+          "word": "see only similar ideas",
+          "phonetic": "/ˈsɪm.ɪ.lər/",
+          "example": "Apps often show users only similar ideas."
+        },
+        "b2": {
+          "word": "ideological filter bubbles",
+          "phonetic": "/ˌaɪ.di.əˈlɒdʒ.ɪ.kəl/",
+          "example": "Filter bubbles narrow readers’ tolerance for debate."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "critical media literacy",
+        "level": "B2",
+        "meaningVi": "năng lực đọc hiểu và phản biện truyền thông",
+        "example": "Schools should teach critical media literacy so teens spot biased posts."
+      },
+      {
+        "phrase": "scheduled digital detox",
+        "level": "B2",
+        "meaningVi": "khoảng thời gian ngắt kết nối màn hình định kỳ",
+        "example": "A Sunday afternoon digital detox restores face-to-face family conversation."
+      },
+      {
+        "phrase": "erode face-to-face rapport",
+        "level": "B2",
+        "meaningVi": "làm xói mòn sự gắn kết giao tiếp trực tiếp",
+        "example": "Checking phones during dinner quietly erodes face-to-face rapport."
+      },
+      {
+        "phrase": "serendipity by design",
+        "level": "B2",
+        "meaningVi": "thiết kế thuật toán gợi mở góc nhìn mới khách quan",
+        "example": "Introducing serendipity by design helps citizens escape echo chambers."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "vt-fw1",
+          "clueVi": "Cụm danh từ (B2) chỉ tội phạm đánh cắp thông tin cá nhân/tài khoản trên mạng.",
+          "sentenceWithBlank": "Sharing birth dates and home addresses publicly increases the risk of ______.",
+          "options": [
+            "identity theft",
+            "media literacy",
+            "digital detox",
+            "brain drain"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"identity theft\" = hành vi đánh cắp danh tính cá nhân."
+        },
+        {
+          "id": "vt-fw2",
+          "clueVi": "Cụm từ (B2) chỉ khả năng đánh giá, kiểm chứng thông tin báo chí và mạng xã hội.",
+          "sentenceWithBlank": "Teaching ______ helps students verify sources before reposting sensational headlines.",
+          "options": [
+            "critical media literacy",
+            "screen dependency",
+            "impulse buying",
+            "culture shock"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"critical media literacy\" = năng lực phản biện thông tin truyền thông."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "vt-mw1",
+          "term": "misleading information",
+          "meaningVi": "thông tin gây hiểu lầm, sai lệch"
+        },
+        {
+          "id": "vt-mw2",
+          "term": "compulsive screen dependency",
+          "meaningVi": "sự lệ thuộc màn hình khó kiểm soát"
+        },
+        {
+          "id": "vt-mw3",
+          "term": "scheduled digital detox",
+          "meaningVi": "ngắt kết nối thiết bị số định kỳ"
+        },
+        {
+          "id": "vt-mw4",
+          "term": "ideological filter bubbles",
+          "meaningVi": "buồng vọng lọc thông tin một chiều"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "vt-ms1",
+          "firstHalf": "Without critical media literacy,",
+          "secondHalf": "children can easily fall for misleading information and scams.",
+          "explanationVi": "Thiếu tư duy phản biện truyền thông khiến trẻ dễ tin thông tin sai lệch."
+        },
+        {
+          "id": "vt-ms2",
+          "firstHalf": "Enabling two-factor authentication is a simple habit to",
+          "secondHalf": "protect private accounts against hackers and identity theft.",
+          "explanationVi": "Bật xác thực 2 lớp giúp phòng ngừa tin tặc và đánh cắp danh tính."
+        },
+        {
+          "id": "vt-ms3",
+          "firstHalf": "Keeping smartphones off the dinner table helps families",
+          "secondHalf": "prevent screen habits from eroding face-to-face rapport.",
+          "explanationVi": "Không dùng điện thoại khi ăn tối bảo vệ sự gắn kết trò chuyện trực tiếp."
+        }
+      ]
+    }
+  },
+  {
+    "id": "vocab-soc",
+    "titleVi": "Gia đình, Xã hội & Văn hóa",
+    "titleEn": "Family, Society & Culture",
+    "descriptionVi": "Từ vựng B1–B2 cho đề Family Time, Single Life, Delaying Childbirth, Youth Crime, Housework và Travel.",
+    "levelTable": [
+      {
+        "conceptVi": "Củng cố tình cảm gia đình",
+        "b1": {
+          "word": "make family closer",
+          "phonetic": "/ˈkləʊ.sər/",
+          "example": "Weekend picnics make our family closer."
+        },
+        "b2": {
+          "word": "strengthen family ties and bonds",
+          "phonetic": "/streŋ.θən/",
+          "example": "Sharing chores strengthens family ties and bonds."
+        }
+      },
+      {
+        "conceptVi": "Thấu hiểu khác biệt văn hóa",
+        "b1": {
+          "word": "learn new cultures",
+          "phonetic": "/ˈkʌl.tʃər/",
+          "example": "Travelling abroad helps us learn new cultures."
+        },
+        "b2": {
+          "word": "dismantle cultural stereotypes",
+          "phonetic": "/ˈster.i.ə.taɪp/",
+          "example": "Personal travel dismantles cultural stereotypes."
+        }
+      },
+      {
+        "conceptVi": "Ý thức trách nhiệm cá nhân",
+        "b1": {
+          "word": "be responsible",
+          "phonetic": "/rɪˈspɒn.sə.bəl/",
+          "example": "Housework teaches kids to be responsible."
+        },
+        "b2": {
+          "word": "instil personal accountability",
+          "phonetic": "/əˌkaʊn.təˈbɪl.ə.ti/",
+          "example": "Daily chores instil personal accountability early."
+        }
+      },
+      {
+        "conceptVi": "Già hóa dân số & tỷ lệ sinh",
+        "b1": {
+          "word": "more old people",
+          "phonetic": "/ˈpiː.pəl/",
+          "example": "Many countries have more old people now."
+        },
+        "b2": {
+          "word": "rapid demographic aging",
+          "phonetic": "/ˌdem.əˈɡræf.ɪk/",
+          "example": "Low birth rates accelerate rapid demographic aging."
+        }
+      }
+    ],
+    "collocations": [
+      {
+        "phrase": "come to a mutual understanding",
+        "level": "B2",
+        "meaningVi": "đạt được sự thấu hiểu lẫn nhau",
+        "example": "Open family conversations help parents and teenagers come to a mutual understanding."
+      },
+      {
+        "phrase": "socioeconomic deprivation",
+        "level": "B2",
+        "meaningVi": "sự thiếu thốn điều kiện kinh tế - xã hội",
+        "example": "Addressing youth crime requires tackling poverty and socioeconomic deprivation."
+      },
+      {
+        "phrase": "preserve linguistic heritage",
+        "level": "B2",
+        "meaningVi": "gìn giữ di sản ngôn ngữ bản địa",
+        "example": "Bilingual education helps communities preserve linguistic heritage alongside English."
+      },
+      {
+        "phrase": "restorative community justice",
+        "level": "B2",
+        "meaningVi": "công lý phục hồi mang tính giáo dục cộng đồng",
+        "example": "Youthful first offenders benefit more from mentorship and restorative community justice."
+      }
+    ],
+    "exercises": {
+      "findWord": [
+        {
+          "id": "vs-fw1",
+          "clueVi": "Động từ (B2) có nghĩa là \"gieo trồng / thấm nhuần\" giá trị đạo đức hoặc trách nhiệm vào trẻ em.",
+          "sentenceWithBlank": "Giving teenagers simple household chores helps ______ a lifelong sense of accountability.",
+          "options": [
+            "instil",
+            "overlook",
+            "prohibit",
+            "exaggerate"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"instil a sense of accountability\" = bồi đắp, thấm nhuần ý thức trách nhiệm."
+        },
+        {
+          "id": "vs-fw2",
+          "clueVi": "Cụm danh từ (B2) chỉ sự già hóa dân số nhanh chóng.",
+          "sentenceWithBlank": "Falling birth rates and rising life expectancy are driving rapid ______ in East Asia.",
+          "options": [
+            "demographic aging",
+            "culture shock",
+            "impulse buying",
+            "mass transit"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "\"demographic aging\" = già hóa cơ cấu dân số."
+        }
+      ],
+      "matchWord": [
+        {
+          "id": "vs-mw1",
+          "term": "strengthen family ties",
+          "meaningVi": "củng cố mối gắn kết gia đình"
+        },
+        {
+          "id": "vs-mw2",
+          "term": "dismantle stereotypes",
+          "meaningVi": "xóa bỏ định kiến rập khuôn"
+        },
+        {
+          "id": "vs-mw3",
+          "term": "preserve linguistic heritage",
+          "meaningVi": "bảo tồn di sản ngôn ngữ"
+        },
+        {
+          "id": "vs-mw4",
+          "term": "come to a mutual understanding",
+          "meaningVi": "đạt được sự thấu hiểu lẫn nhau"
+        }
+      ],
+      "matchSentence": [
+        {
+          "id": "vs-ms1",
+          "firstHalf": "Spending unhurried dinners together allows parents and teens to",
+          "secondHalf": "resolve conflicts and come to a mutual understanding.",
+          "explanationVi": "Bữa tối cùng nhau giúp giải quyết bất đồng và thấu hiểu lẫn nhau."
+        },
+        {
+          "id": "vs-ms2",
+          "firstHalf": "Cross-cultural friendships formed abroad help students",
+          "secondHalf": "dismantle stereotypes and gain a global perspective.",
+          "explanationVi": "Tình bạn xuyên văn hóa giúp xóa bỏ định kiến và mở rộng tầm nhìn toàn cầu."
+        },
+        {
+          "id": "vs-ms3",
+          "firstHalf": "Affordable childcare subsidies can ease financial fears and",
+          "secondHalf": "slow down rapid demographic aging in major cities.",
+          "explanationVi": "Trợ cấp giữ trẻ giúp giảm gánh nặng tài chính và làm chậm quá trình già hóa dân số."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,718 @@
+[
+  {
+    "id": "read-p1",
+    "passageNumber": 1,
+    "title": "Urban Community Gardens: Cultivating Health and Connection",
+    "topicTag": "Đời sống Đô thị & Môi trường",
+    "difficultyLabel": "Bài đọc 1 · Khá (Trình độ B1+ / B2)",
+    "targetBand": "B1–B2",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "Over the past two decades, empty concrete lots in many crowded cities have quietly transformed into vibrant patches of green known as urban community gardens. Unlike private backyard plots or commercial farms, these shared spaces are managed collectively by local residents who rent small raised beds to grow vegetables, herbs, and flowers. What initially began as a modest effort to beautify neglected neighbourhoods has steadily evolved into an influential movement promoting public health, affordable nutrition, and social harmony."
+      },
+      {
+        "label": "B",
+        "text": "One of the most immediate advantages of community gardening is improved access to fresh produce. In several low-income city districts—often termed \"food deserts\" because supermarkets selling fresh fruit and vegetables are scarce—residents rely heavily on processed convenience food. [■ A] Tending a local garden bed allows families to harvest crisp lettuce, tomatoes, and seasonal greens just steps from their apartments. [■ B] Moreover, physical tasks such as digging soil, carrying watering cans, and weeding provide moderate outdoor exercise that burns calories and reduces stress. [■ C] Research conducted by municipal health clinics shows that regular community gardeners consume significantly more daily vegetables and report lower blood pressure than non-gardening neighbours. [■ D]"
+      },
+      {
+        "label": "C",
+        "text": "Beyond physical wellness, shared gardens play a remarkable role in bridging social divides across generations. Modern apartment life often leaves city dwellers feeling isolated, barely knowing the names of people living next door. Inside a community garden, however, retired seniors with decades of farming wisdom frequently exchange planting tips with young university students and parents teaching toddlers where food comes from. This organic collaboration builds mutual trust and creates safer, friendlier streets around the garden perimeter."
+      },
+      {
+        "label": "D",
+        "text": "Nevertheless, sustaining urban gardens is rarely effortless. Rapidly rising city real-estate prices constantly tempt municipal landowners to reclaim temporary garden plots for commercial apartment blocks or parking garages. Furthermore, unpredictable weather, limited water taps, and disagreements over shared tool maintenance can discourage volunteers if clear rules are absent. Despite these hurdles, cities that protect community gardens through long-term land leases discover that a modest investment in soil and seeds yields extraordinary returns in civic pride and neighbourhood vitality."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r1-q1",
+        "number": 1,
+        "questionType": "Find factual information",
+        "questionText": "According to paragraph A, how are urban community gardens different from private backyard plots?",
+        "options": [
+          "They are operated solely by commercial agricultural companies.",
+          "They are maintained together by local residents using shared spaces.",
+          "They forbid residents from planting flowers alongside vegetables.",
+          "They exist only in wealthy suburban neighbourhoods."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Unlike private backyard plots or commercial farms, these shared spaces are managed collectively by local residents...",
+        "explanationVi": "Dạng Find factual information: Đoạn A nêu rõ các khu vườn cộng đồng được cư dân địa phương cùng nhau quản lý chung (\"managed collectively by local residents\"), khác với vườn riêng hộ gia đình."
+      },
+      {
+        "id": "r1-q2",
+        "number": 2,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"scarce\" in paragraph B is closest in meaning to:",
+        "options": [
+          "expensive",
+          "popular",
+          "rare",
+          "damaged"
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "...because supermarkets selling fresh fruit and vegetables are scarce—residents rely heavily on processed convenience food.",
+        "explanationVi": "Dạng Vocabulary from context: Trong cụm \"food deserts\" nơi siêu thị bán rau quả tươi rất \"scarce\" khiến dân phải ăn đồ chế biến sẵn, \"scarce\" nghĩa là khan hiếm, hiếm hoi (= rare)."
+      },
+      {
+        "id": "r1-q3",
+        "number": 3,
+        "questionType": "Recognize referents",
+        "questionText": "The phrase \"This organic collaboration\" in paragraph C refers to:",
+        "options": [
+          "Growing vegetables without using chemical fertilizers",
+          "Modern apartment dwellers ignoring their next-door neighbours",
+          "Seniors, students, and parents sharing tips and learning together in the garden",
+          "Municipal health clinics measuring residents’ blood pressure"
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "...retired seniors with decades of farming wisdom frequently exchange planting tips with young university students and parents teaching toddlers... This organic collaboration builds mutual trust...",
+        "explanationVi": "Dạng Recognize referents: Cụm \"This organic collaboration\" (sự hợp tác tự nhiên này) thay thế trực tiếp cho hoạt động giao lưu chia sẻ kinh nghiệm trồng trọt giữa người cao tuổi, sinh viên và phụ huynh ở câu ngay trước đó."
+      },
+      {
+        "id": "r1-q4",
+        "number": 4,
+        "questionType": "Insert sentences into the passage",
+        "questionText": "Look at the four squares [■] in paragraph B that indicate where the following sentence could be added: \"Even a modest three-square-meter plot can supply a household with fresh herbs throughout the summer months.\" Where would the sentence best fit?",
+        "highlightedExcerpt": "Even a modest three-square-meter plot can supply a household with fresh herbs throughout the summer months.",
+        "options": [
+          "[■ A]",
+          "[■ B]",
+          "[■ C]",
+          "[■ D]"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Tending a local garden bed allows families to harvest crisp lettuce, tomatoes, and seasonal greens just steps from their apartments. [■ B] Moreover, physical tasks...",
+        "explanationVi": "Dạng Insert sentences: Câu chèn nhắc đến năng suất rau thơm từ một ô vườn nhỏ (\"modest three-square-meter plot... fresh herbs\"), nối tiếp trực tiếp ý thu hoạch rau xà lách và cà chua trước khi \"Moreover\" chuyển sang ý tập thể dục."
+      },
+      {
+        "id": "r1-q5",
+        "number": 5,
+        "questionType": "Understand negative facts",
+        "questionText": "All of the following are mentioned in paragraph D as challenges to maintaining community gardens EXCEPT:",
+        "options": [
+          "Pressure from high urban land values to build commercial projects",
+          "Unpredictable weather conditions",
+          "Conflicts among volunteers about maintaining shared tools",
+          "Strict government bans on growing food inside city limits"
+        ],
+        "correctIndex": 3,
+        "evidenceQuote": "Rapidly rising city real-estate prices... unpredictable weather, limited water taps, and disagreements over shared tool maintenance...",
+        "explanationVi": "Dạng Understand negative facts: Đoạn D đề cập giá đất tăng cao, thời tiết thất thường, thiếu vòi nước và bất đồng bảo quản dụng cụ—không hề có lệnh cấm của chính phủ đối với việc trồng thực phẩm trong thành phố."
+      },
+      {
+        "id": "r1-q6",
+        "number": 6,
+        "questionType": "Infer rhetorical purpose",
+        "questionText": "Why does the author mention \"food deserts\" in paragraph B?",
+        "options": [
+          "To explain why community gardens are particularly valuable in districts lacking fresh grocery stores",
+          "To argue that urban soil is too dry to support agriculture",
+          "To criticize local residents for preferring fast food over cooking",
+          "To prove that commercial supermarkets earn low profits in cities"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "In several low-income city districts—often termed \"food deserts\" because supermarkets selling fresh fruit and vegetables are scarce—residents rely heavily on processed convenience food.",
+        "explanationVi": "Dạng Infer rhetorical purpose: Tác giả dùng thuật ngữ \"food deserts\" để làm rõ bối cảnh thiếu nguồn rau quả tươi ở các khu thu nhập thấp, qua đó nhấn mạnh giá trị thiết thực của vườn cộng đồng."
+      },
+      {
+        "id": "r1-q7",
+        "number": 7,
+        "questionType": "Simplify meanings of sentences",
+        "questionText": "Which sentence best expresses the essential information in: \"What initially began as a modest effort to beautify neglected neighbourhoods has steadily evolved into an influential movement promoting public health, affordable nutrition, and social harmony.\"?",
+        "options": [
+          "Community gardens failed to improve neighbourhood beauty, so cities shifted focus to public hospitals instead.",
+          "Started simply to clean up ugly areas, community gardens now strongly advance health, cheaper fresh food, and community unity.",
+          "Only influential politicians could originally afford to create public parks in neglected districts.",
+          "Social harmony is required before any city resident is allowed to plant flowers in empty lots."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "What initially began as a modest effort to beautify neglected neighbourhoods has steadily evolved into an influential movement...",
+        "explanationVi": "Dạng Simplify meanings of sentences: Câu gốc diễn tả sự phát triển từ nỗ lực làm đẹp khu phố bỏ hoang thành phong trào rộng lớn thúc đẩy sức khỏe, dinh dưỡng hợp túi tiền và gắn kết xã hội (đáp án B giữ đủ 3 vế chính xác)."
+      },
+      {
+        "id": "r1-q8",
+        "number": 8,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What can be inferred from paragraph C about modern urban apartment living?",
+        "options": [
+          "Apartment residents spend most weekends learning farming from seniors.",
+          "High-rise living often discourages casual interaction among neighbours.",
+          "Young university students prefer living in rural farmhouses.",
+          "Toddlers are usually banned from entering apartment courtyards."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Modern apartment life often leaves city dwellers feeling isolated, barely knowing the names of people living next door.",
+        "explanationVi": "Dạng Make inferences: Việc cư dân chung cư cảm thấy cô lập và hầu như không biết tên hàng xóm cho thấy lối sống căn hộ hiện đại ít tạo cơ hội giao tiếp tự nhiên giữa láng giềng."
+      },
+      {
+        "id": "r1-q9",
+        "number": 9,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"vitality\" in paragraph D is closest in meaning to:",
+        "options": [
+          "energy and liveliness",
+          "traffic noise",
+          "financial debt",
+          "strict regulation"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...yields extraordinary returns in civic pride and neighbourhood vitality.",
+        "explanationVi": "Dạng Vocabulary from context: \"neighbourhood vitality\" đi cặp với \"civic pride\" mang nghĩa sức sống, sự sôi nổi tích cực của khu dân cư (= energy and liveliness)."
+      },
+      {
+        "id": "r1-q10",
+        "number": 10,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "Based on paragraph D, what helps ensure that urban community gardens survive over time?",
+        "options": [
+          "Banning commercial buildings everywhere in the city center",
+          "Replacing volunteers with automated watering robots",
+          "Granting secure long-term land leases alongside clear maintenance guidelines",
+          "Charging high entry tickets to visitors from outside the district"
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "...disagreements over shared tool maintenance can discourage volunteers if clear rules are absent. Despite these hurdles, cities that protect community gardens through long-term land leases...",
+        "explanationVi": "Dạng Make inferences: Đoạn D nêu việc thiếu quy tắc rõ ràng làm nản lòng tình nguyện viên và việc bảo vệ bằng hợp đồng thuê đất dài hạn (\"long-term land leases\") giúp vườn phát triển bền vững."
+      }
+    ]
+  },
+  {
+    "id": "read-p2",
+    "passageNumber": 2,
+    "title": "The Architecture of Sleep and Adolescent Learning",
+    "topicTag": "Khoa học Giấc ngủ & Giáo dục",
+    "difficultyLabel": "Bài đọc 2 · Trung bình khá (Trình độ B2)",
+    "targetBand": "B2",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "For generations, early morning school bells were treated as an unquestioned virtue, rooted in the assumption that waking at dawn builds discipline. Yet over the past fifteen years, sleep neuroscientists have uncovered compelling biological evidence that teenagers are not merely being lazy when they struggle to rise at six a.m. During puberty, a natural shift in the human circadian rhythm delays the release of melatonin—the hormone that signals drowsiness—by roughly two hours compared with adults and younger children."
+      },
+      {
+        "label": "B",
+        "text": "This biological delay collides directly with rigid high school timetables, creating widespread chronic sleep deprivation among adolescents. [■ A] When students are forced out of bed before their brains have completed essential nighttime cycles, they lose disproportionate amounts of Rapid Eye Movement (REM) sleep, which concentrates heavily in the final hours before natural waking. [■ B] During REM sleep, the brain integrates newly acquired facts with existing memories, reinforces emotional regulation, and sharpens creative problem-solving. [■ C] Cutting this phase short therefore undermines both academic comprehension and mood stability throughout the morning classes. [■ D]"
+      },
+      {
+        "label": "C",
+        "text": "To test whether adjusting schedules produces measurable benefits, several school districts in Seattle and Minnesota pushed high school start times back by nearly an hour, from 7:30 a.m. to 8:30 a.m. Follow-up studies documented striking outcomes: students gained an average of thirty-four extra minutes of nightly sleep, attendance improved noticeably, and first-period grades rose across core subjects. Even more remarkably, morning teen car accidents dropped in districts implementing later bells, suggesting sharper daytime alertness."
+      },
+      {
+        "label": "D",
+        "text": "Naturally, delaying school bells is no simple logistical feat. Critics warn that later schedules complicate parents’ commuting routines, disrupt afternoon athletic practices, and require costly reorganization of municipal bus fleets shared with elementary schools. Moreover, skeptics caution that some teenagers might simply stay up even later scrolling smartphones if mornings begin later. Nevertheless, researchers emphasize that aligning institutional schedules with adolescent biology—paired with family screen curfews—offers one of the most cost-effective investments in student well-being."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r2-q1",
+        "number": 11,
+        "questionType": "Find factual information",
+        "questionText": "According to paragraph A, why do teenagers struggle to wake up at 6:00 a.m.?",
+        "options": [
+          "They produce melatonin about two hours later than adults and younger children during puberty.",
+          "They require half as much total sleep as elementary school students.",
+          "Their brains stop producing melatonin altogether after age twelve.",
+          "They intentionally ignore morning alarms to avoid discipline."
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "During puberty, a natural shift in the human circadian rhythm delays the release of melatonin—the hormone that signals drowsiness—by roughly two hours...",
+        "explanationVi": "Dạng Find factual information: Đoạn A giải thích sự dịch chuyển nhịp sinh học tuổi dậy thì làm chậm tiết melatonin khoảng 2 giờ so với người lớn và trẻ nhỏ."
+      },
+      {
+        "id": "r2-q2",
+        "number": 12,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"disproportionate\" in paragraph B is closest in meaning to:",
+        "options": [
+          "predictable",
+          "excessively large",
+          "completely harmless",
+          "carefully measured"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...they lose disproportionate amounts of Rapid Eye Movement (REM) sleep, which concentrates heavily in the final hours before natural waking.",
+        "explanationVi": "Dạng Vocabulary from context: Vì giấc ngủ REM tập trung vào những giờ cuối trước khi thức dậy tự nhiên, nên dậy quá sớm khiến thanh thiếu niên mất một lượng REM \"lớn bất cân xứng / quá nhiều\" (= excessively large)."
+      },
+      {
+        "id": "r2-q3",
+        "number": 13,
+        "questionType": "Recognize referents",
+        "questionText": "The phrase \"this phase\" in paragraph B refers to:",
+        "options": [
+          "Early morning bus commuting",
+          "Puberty among high school students",
+          "Rapid Eye Movement (REM) sleep",
+          "Emotional regulation during afternoon classes"
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "During REM sleep, the brain integrates newly acquired facts... Cutting this phase short therefore undermines...",
+        "explanationVi": "Dạng Recognize referents: \"this phase\" (giai đoạn này) ngay sau câu mô tả chức năng của giấc ngủ REM chính là chỉ Rapid Eye Movement (REM) sleep."
+      },
+      {
+        "id": "r2-q4",
+        "number": 14,
+        "questionType": "Insert sentences into the passage",
+        "questionText": "Where would the following sentence best fit in paragraph B? \"Crucially, sleep is not a uniform state of passive rest, but an active sequence of distinct neurological stages.\"",
+        "highlightedExcerpt": "Crucially, sleep is not a uniform state of passive rest, but an active sequence of distinct neurological stages.",
+        "options": [
+          "[■ A]",
+          "[■ B]",
+          "[■ C]",
+          "[■ D]"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...creating widespread chronic sleep deprivation among adolescents. [■ A] When students are forced out of bed before their brains have completed essential nighttime cycles...",
+        "explanationVi": "Dạng Insert sentences: Câu chèn giới thiệu khái niệm giấc ngủ gồm chuỗi các giai đoạn thần kinh khác nhau (\"distinct neurological stages\"), tạo cầu nối hoàn hảo ngay trước khi câu tiếp theo nhắc đến \"nighttime cycles\" và \"REM sleep\" tại [■ A]."
+      },
+      {
+        "id": "r2-q5",
+        "number": 15,
+        "questionType": "Understand negative facts",
+        "questionText": "According to paragraph C, all of the following occurred after Seattle and Minnesota schools delayed start times EXCEPT:",
+        "options": [
+          "Students slept over half an hour longer per night on average.",
+          "Class attendance rates showed clear improvement.",
+          "Teenage morning traffic accidents declined.",
+          "All high school sports tournaments were permanently cancelled."
+        ],
+        "correctIndex": 3,
+        "evidenceQuote": "...students gained an average of thirty-four extra minutes... attendance improved... first-period grades rose... morning teen car accidents dropped...",
+        "explanationVi": "Dạng Understand negative facts: Đoạn C ghi nhận ngủ thêm 34 phút, chuyên cần tăng, điểm tiết đầu tăng và tai nạn xe giảm; không có thông tin nào nói các giải thể thao bị hủy bỏ vĩnh viễn."
+      },
+      {
+        "id": "r2-q6",
+        "number": 16,
+        "questionType": "Infer rhetorical purpose",
+        "questionText": "Why does the author mention \"morning teen car accidents\" at the end of paragraph C?",
+        "options": [
+          "To illustrate a real-world public safety benefit beyond classroom grades",
+          "To argue that teenagers should not be permitted to drive to school",
+          "To show that bus drivers were confused by the 8:30 a.m. schedule",
+          "To criticize Seattle traffic regulations"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "Even more remarkably, morning teen car accidents dropped in districts implementing later bells, suggesting sharper daytime alertness.",
+        "explanationVi": "Dạng Infer rhetorical purpose: Tác giả đưa dẫn chứng tai nạn giao thông giảm nhằm chứng minh lợi ích thực tế vượt ra ngoài điểm số lớp học—đó là sự tỉnh táo và an toàn cộng đồng."
+      },
+      {
+        "id": "r2-q7",
+        "number": 17,
+        "questionType": "Simplify meanings of sentences",
+        "questionText": "Which sentence best summarizes the highlighted idea in paragraph A: \"For generations, early morning school bells were treated as an unquestioned virtue, rooted in the assumption that waking at dawn builds discipline.\"?",
+        "options": [
+          "Schools historically rang early bells because people assumed without proof that rising at dawn taught self-discipline.",
+          "Early school bells were proven scientifically to make teenagers more disciplined.",
+          "Teachers argued for generations that early bells harmed adolescent sleep.",
+          "Dawn classes were originally designed to match teenagers’ melatonin levels."
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "For generations, early morning school bells were treated as an unquestioned virtue, rooted in the assumption that waking at dawn builds discipline.",
+        "explanationVi": "Dạng Simplify meanings of sentences: \"unquestioned virtue\" + \"rooted in the assumption\" diễn đạt việc bao thế hệ coi vào học sớm là điều tốt mặc nhiên dựa trên giả định (chưa kiểm chứng) rằng dậy sớm rèn tính kỷ luật."
+      },
+      {
+        "id": "r2-q8",
+        "number": 18,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"skeptics\" in paragraph D is closest in meaning to:",
+        "options": [
+          "enthusiastic supporters",
+          "doubters",
+          "bus drivers",
+          "pediatricians"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Moreover, skeptics caution that some teenagers might simply stay up even later scrolling smartphones...",
+        "explanationVi": "Dạng Vocabulary from context: \"skeptics\" là những người hoài nghi, nghi ngờ hiệu quả của việc lùi giờ học (= doubters)."
+      },
+      {
+        "id": "r2-q9",
+        "number": 19,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What can be inferred from paragraph D about moving school start times back?",
+        "options": [
+          "It solves teenage sleep problems completely even if students use phones past midnight.",
+          "Shared school bus schedules with younger children are a major financial and logistical obstacle.",
+          "Parents unanimously oppose later high school bells in every city.",
+          "Elementary school children also need to start school at 9:30 a.m."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...require costly reorganization of municipal bus fleets shared with elementary schools.",
+        "explanationVi": "Dạng Make inferences: Việc dùng chung đội xe buýt với bậc tiểu học đòi hỏi tái tổ chức tốn kém cho thấy đây là rào cản hậu cần và tài chính lớn khi đổi giờ học."
+      },
+      {
+        "id": "r2-q10",
+        "number": 20,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What does the author ultimately recommend in the final sentence of the passage?",
+        "options": [
+          "Replacing high school morning classes entirely with online videos",
+          "Combining biologically aligned school start times with household limits on nighttime phone use",
+          "Eliminating afternoon sports so students go to sleep at 7:00 p.m.",
+          "Allowing students to choose any arrival time they prefer each day"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...aligning institutional schedules with adolescent biology—paired with family screen curfews—offers one of the most cost-effective investments...",
+        "explanationVi": "Dạng Make inferences: Câu kết nhấn mạnh việc kết hợp điều chỉnh giờ học phù hợp nhịp sinh học thanh thiếu niên cùng với quy định giới hạn dùng màn hình buổi tối ở gia đình (\"family screen curfews\")."
+      }
+    ]
+  },
+  {
+    "id": "read-p3",
+    "passageNumber": 3,
+    "title": "Microplastics in Marine Food Webs: An Invisible Tide",
+    "topicTag": "Khoa học Biển & Sinh thái",
+    "difficultyLabel": "Bài đọc 3 · Khó (Trình độ B2)",
+    "targetBand": "B2",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When discarded plastic bottles wash ashore, their visual blight prompts immediate public outrage. Far less conspicuous, however, is a microscopic crisis permeating nearly every marine ecosystem from tropical coral reefs to Arctic sea ice: microplastics. Defined as synthetic polymer fragments measuring less than five millimetres across, these particles originate either as manufactured microbeads in cosmetics and industrial abrasives, or as secondary fragments shed when larger plastic debris fractures under ultraviolet sunlight and relentless wave action."
+      },
+      {
+        "label": "B",
+        "text": "Because microplastics closely resemble plankton and organic detritus in size and buoyancy, they enter the marine food web at its very foundation. Filter-feeding organisms—such as mussels, oysters, and copepods—inadvertently ingest synthetic fibres alongside genuine nutrients. [■ A] Once inside the digestive tract, non-biodegradable polymers create a deceptive sensation of fullness, suppressing appetite and starving creatures of vital energy reserves needed for growth and reproduction. [■ B] Worse still, microplastics act like chemical sponges in seawater, adsorbing persistent organic pollutants and heavy metals onto their porous surfaces before releasing these toxins inside marine tissue. [■ C] As small crustaceans are consumed by anchovies, and anchovies by tuna or seabirds, both physical polymers and concentrated contaminants undergo biomagnification up successive trophic levels. [■ D]"
+      },
+      {
+        "label": "C",
+        "text": "Recent oceanographic surveys have even detected synthetic microfibres—shed predominantly from domestic laundry of polyester clothing—in deep-sea trenches exceeding 10,000 metres in depth. Unlike coastal beaches where volunteer cleanups can physically scoop up washed-up bottles, removing microscopic particles dispersed across three-dimensional ocean currents is technologically unfeasible. Consequently, marine biologists increasingly caution against relying solely on ocean-skimming machines to cure plastic pollution."
+      },
+      {
+        "label": "D",
+        "text": "Preventing further contamination therefore hinges on upstream intervention rather than downstream cleanup. Several nations have already outlawed rinse-off cosmetic microbeads, while textile engineers are piloting washing-machine lint filters capable of trapping up to eighty percent of synthetic fibres before wastewater leaves households. Simultaneously, redesigning single-use packaging around genuinely compostable biopolymers—not merely \"oxo-degradable\" plastics that simply shatter faster into invisible fragments—represents an urgent priority for safeguarding both marine biodiversity and human seafood safety."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r3-q1",
+        "number": 21,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"conspicuous\" in paragraph A is closest in meaning to:",
+        "options": [
+          "easily noticed",
+          "chemically toxic",
+          "financially costly",
+          "biologically natural"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "When discarded plastic bottles wash ashore, their visual blight prompts immediate public outrage. Far less conspicuous, however, is a microscopic crisis...",
+        "explanationVi": "Dạng Vocabulary from context: Tương phản với chai nhựa gây phẫn nộ tức thì vì dễ thấy (\"visual blight\"), khủng hoảng vi nhựa lại \"far less conspicuous\" (ít dễ nhận thấy hơn nhiều = easily noticed)."
+      },
+      {
+        "id": "r3-q2",
+        "number": 22,
+        "questionType": "Find factual information",
+        "questionText": "According to paragraph A, how are secondary microplastics formed?",
+        "options": [
+          "They are intentionally produced as tiny beads for facial scrubs.",
+          "They break off from larger plastic waste exposed to UV light and ocean waves.",
+          "They are excreted by coral reefs during warm summer tides.",
+          "They form naturally when sea salt freezes in Arctic waters."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...or as secondary fragments shed when larger plastic debris fractures under ultraviolet sunlight and relentless wave action.",
+        "explanationVi": "Dạng Find factual information: Vi nhựa thứ cấp (\"secondary fragments\") hình thành khi rác nhựa lớn bị vỡ vụn dưới tác động của tia UV mặt trời và sóng biển."
+      },
+      {
+        "id": "r3-q3",
+        "number": 23,
+        "questionType": "Recognize referents",
+        "questionText": "The word \"these toxins\" in paragraph B refers to:",
+        "options": [
+          "Natural plankton and organic detritus",
+          "Mussels, oysters, and copepods",
+          "Persistent organic pollutants and heavy metals attached to microplastics",
+          "Energy reserves needed for marine reproduction"
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "...adsorbing persistent organic pollutants and heavy metals onto their porous surfaces before releasing these toxins inside marine tissue.",
+        "explanationVi": "Dạng Recognize referents: \"these toxins\" (những độc tố này) chỉ trực tiếp \"persistent organic pollutants and heavy metals\" được vi nhựa hấp phụ ở vế trước."
+      },
+      {
+        "id": "r3-q4",
+        "number": 24,
+        "questionType": "Insert sentences into the passage",
+        "questionText": "Where would the following sentence best fit in paragraph B? \"Scientists have documented these chemical-laden particles inside the stomachs of more than one hundred commercial fish and shellfish species.\"",
+        "highlightedExcerpt": "Scientists have documented these chemical-laden particles inside the stomachs of more than one hundred commercial fish and shellfish species.",
+        "options": [
+          "[■ A]",
+          "[■ B]",
+          "[■ C]",
+          "[■ D]"
+        ],
+        "correctIndex": 3,
+        "evidenceQuote": "...undergo biomagnification up successive trophic levels. [■ D]",
+        "explanationVi": "Dạng Insert sentences: Câu chèn nhắc tới việc phát hiện các hạt mang hóa chất độc hại trong dạ dày hơn 100 loài cá và hải sản thương mại—kết nối trực tiếp sau khái niệm tích tụ sinh học qua các bậc dinh dưỡng (\"biomagnification up successive trophic levels\") tại [■ D]."
+      },
+      {
+        "id": "r3-q5",
+        "number": 25,
+        "questionType": "Infer rhetorical purpose",
+        "questionText": "Why does the author mention \"deep-sea trenches exceeding 10,000 metres in depth\" in paragraph C?",
+        "options": [
+          "To show that volunteer beach cleanups should expand into deep diving",
+          "To emphasize how pervasively microfibres have infiltrated even the remotest ocean habitats",
+          "To explain where polyester clothing is manufactured",
+          "To prove that ocean currents push all plastic toward tropical reefs"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Recent oceanographic surveys have even detected synthetic microfibres... in deep-sea trenches exceeding 10,000 metres in depth.",
+        "explanationVi": "Dạng Infer rhetorical purpose: Việc nêu rãnh biển sâu hơn 10.000m nhấn mạnh mức độ lan tỏa cực kỳ sâu rộng của sợi vi nhựa ngay cả ở những môi trường biển xa xôi nhất."
+      },
+      {
+        "id": "r3-q6",
+        "number": 26,
+        "questionType": "Simplify meanings of sentences",
+        "questionText": "Which option best expresses the essential meaning of: \"Once inside the digestive tract, non-biodegradable polymers create a deceptive sensation of fullness, suppressing appetite and starving creatures of vital energy reserves needed for growth and reproduction.\"?",
+        "options": [
+          "Marine animals digest plastic quickly, giving them extra energy to reproduce faster.",
+          "Swallowed plastics trick sea creatures into feeling full, causing them to eat less real food and lose crucial energy.",
+          "Non-biodegradable polymers improve the appetite of filter-feeding oysters and mussels.",
+          "Marine organisms avoid eating plastics because they taste bitter inside the digestive tract."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Once inside the digestive tract, non-biodegradable polymers create a deceptive sensation of fullness, suppressing appetite and starving creatures...",
+        "explanationVi": "Dạng Simplify meanings of sentences: \"deceptive sensation of fullness\" = tạo cảm giác no giả, làm giảm thèm ăn và khiến sinh vật biển thiếu hụt nguồn năng lượng thiết yếu để phát triển và sinh sản."
+      },
+      {
+        "id": "r3-q7",
+        "number": 27,
+        "questionType": "Understand negative facts",
+        "questionText": "All of the following are mentioned in paragraph D as upstream solutions EXCEPT:",
+        "options": [
+          "Banning rinse-off cosmetic microbeads",
+          "Installing washing-machine filters to catch synthetic lint",
+          "Developing truly compostable alternatives to conventional packaging",
+          "Building massive ocean-skimming ships to filter deep-sea trenches"
+        ],
+        "correctIndex": 3,
+        "evidenceQuote": "Preventing further contamination therefore hinges on upstream intervention rather than downstream cleanup. Several nations have already outlawed rinse-off cosmetic microbeads, while textile engineers are piloting washing-machine lint filters... compostable biopolymers...",
+        "explanationVi": "Dạng Understand negative facts: Đoạn C và D khẳng định tàu vớt rác trên đại dương (\"ocean-skimming machines\") không thể xử lý vi nhựa dưới biển sâu và là biện pháp hạ nguồn, KHÔNG phải giải pháp đầu nguồn (upstream) ở đoạn D."
+      },
+      {
+        "id": "r3-q8",
+        "number": 28,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The phrase \"technologically unfeasible\" in paragraph C is closest in meaning to:",
+        "options": [
+          "practically impossible with current technology",
+          "inexpensive for developing nations",
+          "widely tested by municipal volunteers",
+          "legally required under maritime treaties"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...removing microscopic particles dispersed across three-dimensional ocean currents is technologically unfeasible.",
+        "explanationVi": "Dạng Vocabulary from context: \"technologically unfeasible\" = bất khả thi về mặt công nghệ (= practically impossible with current technology)."
+      },
+      {
+        "id": "r3-q9",
+        "number": 29,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "Why does the author express skepticism about \"oxo-degradable\" plastics in paragraph D?",
+        "options": [
+          "They cost ten times more than washing-machine filters.",
+          "They merely break down more rapidly into microscopic plastic fragments rather than truly decomposing.",
+          "They cannot be used to wrap food or beverages safely.",
+          "They release sweet scents that attract seabirds."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...genuinely compostable biopolymers—not merely \"oxo-degradable\" plastics that simply shatter faster into invisible fragments...",
+        "explanationVi": "Dạng Make inferences: Nhựa \"oxo-degradable\" chỉ vỡ vụn nhanh hơn thành các mảnh vô hình (tức tạo ra vi nhựa nhanh hơn) chứ không phân hủy sinh học thực sự như biopolymer."
+      },
+      {
+        "id": "r3-q10",
+        "number": 30,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What broader implication for human health is suggested by paragraphs B and D?",
+        "options": [
+          "Humans are completely immune to heavy metals found in seawater.",
+          "Washing polyester clothes only affects freshwater lakes, not oceans.",
+          "Concentrated toxins carried by marine microplastics can eventually reach humans through seafood consumption.",
+          "Banning cosmetic microbeads alone will eliminate all ocean microfibres."
+        ],
+        "correctIndex": 2,
+        "evidenceQuote": "...biomagnification up successive trophic levels... urgent priority for safeguarding both marine biodiversity and human seafood safety.",
+        "explanationVi": "Dạng Make inferences: Sự tích tụ sinh học qua chuỗi thức ăn biển ở đoạn B cùng cảnh báo bảo vệ an toàn hải sản cho con người (\"human seafood safety\") ở đoạn D hàm ý độc tố từ vi nhựa có thể đi vào bữa ăn hải sản của con người."
+      }
+    ]
+  },
+  {
+    "id": "read-p4",
+    "passageNumber": 4,
+    "title": "Algorithmic Serendipity: Filter Bubbles and the Epistemic Commons",
+    "topicTag": "Truyền thông số & Triết học Xã hội",
+    "difficultyLabel": "Bài đọc 4 · Khó nâng cao (Trình độ B2+)",
+    "targetBand": "B2+",
+    "paragraphs": [
+      {
+        "label": "A",
+        "text": "When early internet pioneers envisioned a globally networked public square, they predicted an unprecedented flowering of cross-ideological dialogue. Ironically, contemporary digital platforms appear to have engineered the opposite: curated \"filter bubbles\" that quietly cocoon users inside self-reinforcing ideological chambers. Driven by engagement-maximizing recommendation algorithms, newsfeeds learn rapidly from every pause, click, and share, serving increasingly homogeneous viewpoints while filtering out unsettling dissent."
+      },
+      {
+        "label": "B",
+        "text": "This algorithmic personalization operates subtly precisely because it feels effortlessly accommodating. [■ A] Unlike overt state censorship, which provokes visible resistance, predictive curation flatters our cognitive comfort by sparing us the friction of encountering unfamiliar arguments. [■ B] Psychologists refer to this vulnerability as confirmation bias—our innate tendency to seek, interpret, and recall evidence that validates preexisting convictions. [■ C] By automating confirmation bias at industrial scale, digital feeds transform incidental curiosity into ideological insulation, gradually eroding our tolerance for intellectual ambiguity. [■ D]"
+      },
+      {
+        "label": "C",
+        "text": "Admittedly, not all empirical media scholars accept the filter-bubble thesis uncritically. Several recent longitudinal studies reveal that heavy social-media users actually stumble upon more diverse news headlines incidentally than non-users who read only one partisan newspaper. Yet critics of these optimistic findings counter that mere exposure to an opposing headline rarely equates to genuine deliberation; when algorithms frame rival perspectives exclusively through outraged commentary or mocking memes, incidental contact hardens tribal animosity rather than fostering mutual understanding."
+      },
+      {
+        "label": "D",
+        "text": "Repairing the fractured epistemic commons therefore requires redesigning digital incentives rather than yearning for a pre-internet past. Civic technologists increasingly advocate introducing \"serendipity by design\"—deliberate algorithmic nudges that surface reputable, civil counterarguments alongside high-trust local journalism. Simultaneously, cultivating intellectual humility in classrooms—teaching young citizens to interrogate both their feeds and their own assumptions—remains indispensable if shared democratic truth is to survive algorithmic curation."
+      }
+    ],
+    "questions": [
+      {
+        "id": "r4-q1",
+        "number": 31,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"homogeneous\" in paragraph A is closest in meaning to:",
+        "options": [
+          "uniform and similar",
+          "financially profitable",
+          "emotionally upsetting",
+          "technically complex"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...serving increasingly homogeneous viewpoints while filtering out unsettling dissent.",
+        "explanationVi": "Dạng Vocabulary from context: Đối lập với \"unsettling dissent\" (những quan điểm trái chiều gây khó chịu), \"homogeneous viewpoints\" là những quan điểm đồng nhất, giống hệt nhau (= uniform and similar)."
+      },
+      {
+        "id": "r4-q2",
+        "number": 32,
+        "questionType": "Find factual information",
+        "questionText": "According to paragraph A, why did early internet pioneers’ expectations differ from today’s reality?",
+        "options": [
+          "They never anticipated that smartphones would become affordable.",
+          "They expected open dialogue across differing views, whereas engagement algorithms often isolate users inside similar opinions.",
+          "They designed recommendation feeds specifically to suppress political news.",
+          "They believed printed newspapers would remain dominant indefinitely."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...they predicted an unprecedented flowering of cross-ideological dialogue. Ironically, contemporary digital platforms appear to have engineered the opposite: curated \"filter bubbles\"...",
+        "explanationVi": "Dạng Find factual information: Những người tiên phong từng kỳ vọng đối thoại đa chiều rộng mở, nhưng thuật toán tối ưu tương tác hiện đại lại tạo ra buồng vọng đồng nhất quan điểm."
+      },
+      {
+        "id": "r4-q3",
+        "number": 33,
+        "questionType": "Recognize referents",
+        "questionText": "The phrase \"this vulnerability\" in paragraph B refers to:",
+        "options": [
+          "Overt state censorship of digital media",
+          "Our inclination to feel comforted by ideas that match what we already believe",
+          "Industrial-scale software engineering",
+          "Tolerance for intellectual ambiguity"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...predictive curation flatters our cognitive comfort by sparing us the friction of encountering unfamiliar arguments. Psychologists refer to this vulnerability as confirmation bias...",
+        "explanationVi": "Dạng Recognize referents: \"this vulnerability\" (điểm yếu tâm lý này) chỉ thói quen thích được vuốt ve bởi thông tin quen thuộc và né tránh luận điểm trái chiều—được gọi là thiên kiến xác nhận (confirmation bias)."
+      },
+      {
+        "id": "r4-q4",
+        "number": 34,
+        "questionType": "Insert sentences into the passage",
+        "questionText": "Where would the following sentence best fit in paragraph B? \"Users rarely notice what has been omitted because the stream before them appears abundant and hyper-relevant.\"",
+        "highlightedExcerpt": "Users rarely notice what has been omitted because the stream before them appears abundant and hyper-relevant.",
+        "options": [
+          "[■ A]",
+          "[■ B]",
+          "[■ C]",
+          "[■ D]"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "This algorithmic personalization operates subtly precisely because it feels effortlessly accommodating. [■ A] Unlike overt state censorship, which provokes visible resistance...",
+        "explanationVi": "Dạng Insert sentences: Câu chèn giải thích lý do thuật toán hoạt động tinh vi (\"operates subtly\")—người dùng hiếm khi nhận ra thông tin bị ẩn đi vì dòng tin trước mắt trông phong phú—nối liền mạch ngay trước phép so sánh với kiểm duyệt lộ liễu ở [■ A]."
+      },
+      {
+        "id": "r4-q5",
+        "number": 35,
+        "questionType": "Infer rhetorical purpose",
+        "questionText": "Why does the author contrast \"overt state censorship\" with \"predictive curation\" in paragraph B?",
+        "options": [
+          "To praise recommendation engines for protecting free expression",
+          "To explain why algorithmic filtering faces less public pushback than visible censorship",
+          "To argue that governments control all social-media recommendation algorithms",
+          "To prove that confirmation bias only occurs under authoritarian regimes"
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Unlike overt state censorship, which provokes visible resistance, predictive curation flatters our cognitive comfort...",
+        "explanationVi": "Dạng Infer rhetorical purpose: Phép đối chiếu làm nổi bật tính chất khó nhận diện của thuật toán: kiểm duyệt lộ liễu gây phản kháng rõ rệt, còn lọc thông tin theo sở thích lại tạo cảm giác dễ chịu nên ít bị phản đối."
+      },
+      {
+        "id": "r4-q6",
+        "number": 36,
+        "questionType": "Simplify meanings of sentences",
+        "questionText": "Which sentence best captures the core idea of: \"when algorithms frame rival perspectives exclusively through outraged commentary or mocking memes, incidental contact hardens tribal animosity rather than fostering mutual understanding.\"?",
+        "options": [
+          "Seeing opposing views packaged in angry or mocking posts increases hostility between groups instead of building empathy.",
+          "Algorithms successfully foster mutual understanding whenever users share humorous political memes.",
+          "Incidental contact with diverse headlines always eliminates tribal animosity online.",
+          "Mocking memes prevent algorithms from displaying outrageous commentary."
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...when algorithms frame rival perspectives exclusively through outraged commentary or mocking memes, incidental contact hardens tribal animosity rather than fostering mutual understanding.",
+        "explanationVi": "Dạng Simplify meanings of sentences: Khi quan điểm đối lập bị đóng khung qua bình luận phẫn nộ hay meme chế giễu, việc vô tình chạm mặt nhau chỉ làm sâu sắc thêm thù địch phe phái thay vì tạo sự thấu hiểu."
+      },
+      {
+        "id": "r4-q7",
+        "number": 37,
+        "questionType": "Understand negative facts",
+        "questionText": "According to paragraphs C and D, all of the following are true EXCEPT:",
+        "options": [
+          "Some studies indicate social-media users encounter varied headlines incidentally.",
+          "Simply seeing an opposing headline guarantees thoughtful, empathetic discussion.",
+          "Civic technologists propose deliberately surfacing civil counterarguments.",
+          "Educational efforts should encourage students to question both algorithms and personal biases."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "...mere exposure to an opposing headline rarely equates to genuine deliberation...",
+        "explanationVi": "Dạng Understand negative facts: Đoạn C bác bỏ ý cho rằng cứ thấy tiêu đề trái chiều là tạo ra thảo luận thấu cảm (\"rarely equates to genuine deliberation\"), nên đáp án B là phát biểu sai."
+      },
+      {
+        "id": "r4-q8",
+        "number": 38,
+        "questionType": "Understand vocabulary from context",
+        "questionText": "The word \"serendipity\" in paragraph D refers to:",
+        "options": [
+          "accidental discovery of valuable, unexpected ideas",
+          "strict censorship of online journalism",
+          "paid political advertising on newsfeeds",
+          "automatic deletion of older social-media accounts"
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "...introducing \"serendipity by design\"—deliberate algorithmic nudges that surface reputable, civil counterarguments...",
+        "explanationVi": "Dạng Vocabulary from context: \"serendipity\" chỉ cơ duyên tình cờ bắt gặp những ý tưởng hay góc nhìn mới giá trị ngoài dự kiến (= accidental discovery of valuable, unexpected ideas)."
+      },
+      {
+        "id": "r4-q9",
+        "number": 39,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What can be inferred about the author’s attitude toward abandoning the Internet (\"yearning for a pre-internet past\")?",
+        "options": [
+          "The author strongly urges societies to dismantle digital platforms immediately.",
+          "The author considers nostalgia for pre-internet media unrealistic and unproductive compared with reforming algorithmic design.",
+          "The author believes printed newspapers completely prevented confirmation bias in the past.",
+          "The author thinks local journalism cannot survive alongside recommendation feeds."
+        ],
+        "correctIndex": 1,
+        "evidenceQuote": "Repairing the fractured epistemic commons therefore requires redesigning digital incentives rather than yearning for a pre-internet past.",
+        "explanationVi": "Dạng Make inferences: Tác giả cho rằng sửa chữa không gian tri thức chung đòi hỏi tái thiết kế động lực thuật toán thay vì hoài niệm viển vông quá khứ trước Internet."
+      },
+      {
+        "id": "r4-q10",
+        "number": 40,
+        "questionType": "Make inferences from stated facts",
+        "questionText": "What does paragraph D imply about the role of users in overcoming filter bubbles?",
+        "options": [
+          "Technological tweaks alone are insufficient without citizens actively practising critical self-reflection.",
+          "Users have zero responsibility once civic technologists update recommendation software.",
+          "Students should stop reading news altogether until algorithms are banned.",
+          "Intellectual humility means accepting every unverified headline at face value."
+        ],
+        "correctIndex": 0,
+        "evidenceQuote": "Simultaneously, cultivating intellectual humility in classrooms—teaching young citizens to interrogate both their feeds and their own assumptions—remains indispensable...",
+        "explanationVi": "Dạng Make inferences: Từ \"Simultaneously\" và \"indispensable\" cho thấy thay đổi kỹ thuật thuật toán thôi là chưa đủ nếu công dân không rèn tư duy phản biện và sự khiêm tốn trí tuệ để tự chất vấn định kiến bản thân."
+      }
+    ]
+  }
+]

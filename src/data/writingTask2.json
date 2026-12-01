@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "title": "Online Learning",
+    "titleVi": "Đề 1: Học trực tuyến (Ưu & Nhược điểm)",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "Online learning is becoming increasingly popular among students and working professionals. Discuss the advantages and disadvantages of online learning. Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+    "requirementVi": "Phân tích cân bằng cả mặt lợi ích (linh hoạt thời gian, tiết kiệm chi phí, kho tài nguyên lớn) và mặt hạn chế (thiếu tương tác trực tiếp, dễ mất tập trung, phụ thuộc đường truyền) của việc học trực tuyến.",
+    "outlineVi": [
+      "Mở bài: Giới thiệu xu hướng học trực tuyến ngày càng phổ biến; nêu rõ bài viết bàn luận cả ưu và nhược điểm.",
+      "Thân bài 1 (Ưu điểm): Linh hoạt về thời gian/địa điểm cho người đi làm; tiết kiệm chi phí đi lại và học phí.",
+      "Thân bài 2 (Nhược điểm): Giảm tương tác xã hội và thực hành trực tiếp; đòi hỏi tính tự giác cao.",
+      "Kết bài: Tóm tắt hai mặt và khẳng định hiệu quả phụ thuộc vào kỷ luật cá nhân."
+    ],
+    "replacementPhrases": [
+      "online learning = web-based education = distance learning = virtual classes",
+      "flexible = adaptable = convenient",
+      "face-to-face interaction = in-person engagement"
+    ],
+    "samples": {
+      "b1": "In recent years, online learning has become very popular for both students and workers around the world. While studying over the Internet brings many clear benefits, it also has several disadvantages that learners need to consider.\n\nOn the one hand, online learning offers great flexibility and saves money. First, students can study from home at any time that fits their schedule, which is especially helpful for people who have full-time jobs or live far from big cities. Second, online courses are usually much cheaper than traditional classes because learners do not have to pay for bus tickets, fuel, or accommodation. Moreover, students can watch recorded video lectures again whenever they do not understand a difficult lesson.\n\nOn the other hand, distance learning has some serious drawbacks. The biggest problem is the lack of face-to-face interaction with teachers and classmates. Studying alone in front of a screen for hours can feel boring and lonely, and students cannot practice teamwork easily. In addition, learners may get distracted by social media notifications or lose motivation quickly if they do not have strong self-discipline.\n\nIn conclusion, online learning provides wonderful convenience and lower costs, yet it cannot completely replace real classrooms because of limited personal interaction. Combining both methods is probably the smartest way for modern learners.",
+      "b2": "The rapid advancement of digital technology has made online learning an integral part of modern education. Although virtual classes offer unprecedented convenience and affordability, they simultaneously pose notable challenges regarding engagement and self-discipline.\n\nOne of the foremost advantages of web-based education is its remarkable flexibility. Learners are no longer restricted by rigid timetables or geographic boundaries; working professionals and rural students alike can access lectures from prestigious institutions from the comfort of their homes. Furthermore, distance learning substantially reduces ancillary expenses such as daily commuting, printed textbooks, and campus accommodation. Being able to pause or replay complex explanations also empowers students to absorb material at their own individualized pace.\n\nNevertheless, online education suffers from critical limitations. Foremost among these is the absence of spontaneous face-to-face interaction, which can weaken peer bonding and diminish communication skills. Without immediate teacher supervision, many learners easily succumb to digital distractions like social media, leading to procrastination and higher dropout rates. Finally, practical disciplines requiring laboratory equipment or hands-on clinical practice remain difficult to deliver purely online.\n\nIn summary, while e-learning widens educational access through lower costs and flexible scheduling, its lack of human connection and reliance on self-motivation remain significant hurdles. A blended model appears most effective."
+    },
+    "vocabulary": [
+      {
+        "word": "self-discipline",
+        "level": "B1",
+        "meaningVi": "tính kỷ luật tự giác"
+      },
+      {
+        "word": "ancillary expenses",
+        "level": "B2",
+        "meaningVi": "các chi phí phát sinh phụ trợ"
+      },
+      {
+        "word": "blended learning",
+        "level": "B2",
+        "meaningVi": "mô hình học kết hợp trực tiếp và trực tuyến"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Studying Abroad",
+    "titleVi": "Đề 2: Du học nước ngoài (Ưu & Nhược điểm)",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "Nowadays, an increasing number of students choose to study in a foreign country. What are the advantages and disadvantages of studying abroad? Give reasons and examples from your experience.",
+    "requirementVi": "Phân tích lợi ích (bằng cấp quốc tế, ngoại ngữ, tự lập, góc nhìn đa văn hóa) và bất lợi (chi phí cao, sốc văn hóa, nhớ nhà, áp lực thích nghi) khi đi du học.",
+    "outlineVi": [
+      "Mở bài: Xu hướng du học ngày càng gia tăng; khẳng định có cả cơ hội lớn lẫn thách thức.",
+      "Thân bài 1 (Lợi ích): Nâng cao trình độ ngoại ngữ tự nhiên; tiếp cận giáo dục tiên tiến và rèn tính tự lập.",
+      "Thân bài 2 (Hạn chế): Áp lực tài chính nặng nề; sốc văn hóa và nỗi cô đơn xa gia đình.",
+      "Kết bài: Khẳng định du học rất giá trị nếu chuẩn bị kỹ về tài chính và tâm lý."
+    ],
+    "replacementPhrases": [
+      "study abroad = pursue overseas education = study in a foreign country",
+      "culture shock = cultural adjustment difficulties",
+      "become independent = cultivate self-reliance"
+    ],
+    "samples": {
+      "b1": "Every year, thousands of young people decide to leave their home countries to study at universities abroad. Although overseas education offers exciting opportunities for personal growth, it also brings difficult challenges.\n\nFirst of all, studying abroad helps students gain better education and improve foreign language skills quickly. Living in an English-speaking country forces learners to use English every day in shops, classrooms, and part-time jobs, so they become fluent much faster. In addition, international degrees are respected by employers worldwide, which helps graduates find well-paid jobs. Living far from parents also teaches students how to cook, manage money, and solve problems independently.\n\nHowever, studying in a foreign country also has clear disadvantages. The biggest barrier is the high cost of tuition fees and living expenses, which can put heavy financial pressure on families. Moreover, many students suffer from homesickness and culture shock during their first months because of unfamiliar food, cold weather, and different social customs.\n\nIn conclusion, studying abroad is a wonderful chance to gain global knowledge and independence, despite high expenses and cultural stress. Students should prepare carefully before making this life-changing decision.",
+      "b2": "Pursuing higher education overseas has become an increasingly common aspiration among ambitious students. While studying abroad delivers unmatched academic exposure and personal maturity, it simultaneously entails substantial financial strain and emotional adjustment.\n\nOn the positive side, immersing oneself in a foreign university environment accelerates both linguistic proficiency and career mobility. Constant daily interaction with native speakers and multinational classmates sharpens communication skills far beyond textbook study. Furthermore, graduates holding internationally accredited degrees often enjoy a competitive edge in global job markets. Equally valuable is the life experience gained: managing accommodation, part-time work, and personal budgets independently builds remarkable resilience and open-mindedness.\n\nNevertheless, overseas students frequently encounter formidable hurdles. Tuition fees for international learners, combined with housing and healthcare costs in developed nations, can place severe financial burdens on households—often compelling students to juggle exhausting part-time shifts. Beyond financial concerns, abrupt separation from family support systems frequently triggers acute homesickness and culture shock, particularly when academic expectations differ sharply from domestic norms.\n\nIn conclusion, studying abroad rewards learners with global perspectives and enduring independence, yet demands careful financial planning and emotional readiness to overcome early isolation."
+    },
+    "vocabulary": [
+      {
+        "word": "homesickness",
+        "level": "B1",
+        "meaningVi": "nỗi nhớ nhà"
+      },
+      {
+        "word": "linguistic proficiency",
+        "level": "B2",
+        "meaningVi": "năng lực ngôn ngữ thành thạo"
+      },
+      {
+        "word": "culture shock",
+        "level": "B1",
+        "meaningVi": "sốc văn hóa"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Homeschooling",
+    "titleVi": "Đề 3: Giáo dục tại nhà (Homeschooling)",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "In some countries, more parents are choosing to educate their children at home instead of sending them to traditional schools. Discuss the advantages and disadvantages of homeschooling.",
+    "requirementVi": "Trình bày ưu điểm (chương trình cá nhân hóa theo năng lực trẻ, môi trường an toàn) và nhược điểm (thiếu kỹ năng giao tiếp bạn bè, gánh nặng cho phụ huynh) của homeschooling.",
+    "outlineVi": [
+      "Mở bài: Nêu xu hướng phụ huynh tự dạy con tại nhà (homeschooling).",
+      "Thân bài 1 (Ưu điểm): Tùy chỉnh tốc độ học phù hợp từng trẻ; tránh bạo lực học đường.",
+      "Thân bài 2 (Nhược điểm): Hạn chế kỹ năng xã hội và làm việc nhóm; đòi hỏi cha mẹ có chuyên môn và thời gian.",
+      "Kết bài: Phù hợp với một số gia đình đặc thù nhưng trường học truyền thống vẫn giữ vai trò cốt lõi."
+    ],
+    "replacementPhrases": [
+      "homeschooling = home-based education = educating children at home",
+      "tailored curriculum = personalized learning plan",
+      "socialize with peers = interact with classmates"
+    ],
+    "samples": {
+      "b1": "Nowadays, an increasing number of parents prefer teaching their children at home rather than sending them to public or private schools. This trend brings both clear advantages and noticeable disadvantages.\n\nOn the positive side, homeschooling allows parents to design lessons that fit their child’s speed and interests. If a student is weak in math or very talented in art, they can spend extra hours focusing on those subjects without feeling stressed by strict school timetables. Moreover, children studying at home are safe from school bullying and unhealthy peer pressure, and parents can closely watch their daily progress.\n\nHowever, home-based education also creates serious problems. First, children who stay at home miss daily opportunities to make friends, play team sports, and learn how to cooperate with others of the same age. Second, teaching many academic subjects requires deep knowledge and a lot of free time, which most working parents simply do not have.\n\nIn conclusion, homeschooling offers personalized learning and safety, yet it may limit children’s social development and exhaust parents. Families should consider their resources carefully before choosing this option.",
+      "b2": "While traditional schooling remains the norm worldwide, homeschooling has gained traction among families seeking greater control over their children’s upbringing. Although home-based education provides tailored instruction and emotional security, it simultaneously risks hindering social integration and overburdening parents.\n\nThe primary advantage of homeschooling lies in its individualized pace. Parents can adapt teaching methods to match a child’s unique strengths and learning style—accelerating advanced topics or dedicating extra time to challenging concepts without classroom distractions. In addition, home environments shield vulnerable learners from bullying and negative peer influences while allowing families to travel or structure schedules flexibly.\n\nConversely, educating children exclusively at home presents significant drawbacks. Schools serve as vital mini-societies where young people practice teamwork, conflict resolution, and communication with diverse peers; deprived of this environment, homeschooled children may feel awkward in group settings later in life. Furthermore, parents often lack formal pedagogical training in advanced sciences or languages, and sacrificing a full-time career to teach can strain household finances.\n\nIn sum, homeschooling excels at customization and protection, yet falls short in providing authentic social exposure and specialized instruction for most ordinary families."
+    },
+    "vocabulary": [
+      {
+        "word": "school bullying",
+        "level": "B1",
+        "meaningVi": "bạo lực học đường"
+      },
+      {
+        "word": "individualized pace",
+        "level": "B2",
+        "meaningVi": "tốc độ học tập cá nhân hóa"
+      },
+      {
+        "word": "social integration",
+        "level": "B2",
+        "meaningVi": "sự hòa nhập xã hội"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Nuclear vs Extended Family",
+    "titleVi": "Đề 4: Gia đình hạt nhân và Gia đình nhiều thế hệ",
+    "genre": "Discussion",
+    "prompt": "Some people prefer living in a nuclear family with only parents and children, while others enjoy living in an extended family with grandparents and relatives. Discuss both views and give your own opinion.",
+    "requirementVi": "Phân tích hai quan điểm sống trong gia đình hạt nhân (riêng tư, tự do) và đại gia đình (đầm ấm, hỗ trợ lẫn nhau), đồng thời nêu ý kiến cá nhân.",
+    "outlineVi": [
+      "Mở bài: Giới thiệu hai mô hình gia đình phổ biến và nêu mục đích bài viết.",
+      "Thân bài 1: Lợi ích của đại gia đình (ông bà phụ chăm cháu, chia sẻ chi phí, gắn kết truyền thống).",
+      "Thân bài 2: Lợi ích của gia đình hạt nhân (không gian riêng tư, giảm xung đột thế hệ).",
+      "Kết bài: Tùy điều kiện, nhưng gia đình hạt nhân kết hợp thăm hỏi thường xuyên là xu hướng hợp lý."
+    ],
+    "replacementPhrases": [
+      "nuclear family = two-generation household",
+      "extended family = multi-generational family",
+      "generation gap = differences between age groups"
+    ],
+    "samples": {
+      "b1": "Today, family structures are changing rapidly. While some people believe living in an extended family is better, others prefer the privacy of a small nuclear family. This essay will discuss both sides before giving my opinion.\n\nOn the one hand, living with grandparents and relatives offers strong practical and emotional support. When parents are busy at work, grandparents can help look after young children and cook healthy family meals. Sharing a large house also reduces rent and electricity bills, while children learn traditional values and respect for elders every day.\n\nOn the other hand, many young couples choose nuclear families because they want independence and peace. In a smaller home, parents can raise their children according to modern methods without arguing with older relatives about food, study habits, or discipline. Having private space also makes daily life more comfortable.\n\nIn my opinion, living in a nuclear family near grandparents is the best choice. Couples can enjoy privacy and avoid generation conflicts while still visiting and supporting their extended family every week.",
+      "b2": "Debates surrounding ideal family arrangements often center on whether living in a nuclear household outweighs the traditional multi-generational home. Both models carry distinct benefits, yet I believe modern conditions slightly favor the nuclear setup when strong family ties are preserved nearby.\n\nSupporters of extended families highlight mutual assistance and cultural continuity. With grandparents under the same roof, working parents gain trustworthy childcare without paying steep daycare fees, and elderly relatives receive attentive care instead of facing loneliness. Sharing living costs also eases financial pressure during difficult economic periods.\n\nConversely, advocates of nuclear families value personal autonomy and harmony. Different age groups frequently hold contrasting views on parenting, finances, and lifestyle, which can spark daily friction inside crowded multi-generational homes. A two-generation household empowers couples to make independent decisions, enjoy quieter privacy, and manage household routines smoothly.\n\nIn conclusion, while extended families provide admirable solidarity and shared support, a nuclear family located close to relatives strikes a healthier balance—minimizing generational tension while keeping emotional bonds intact."
+    },
+    "vocabulary": [
+      {
+        "word": "generation gap",
+        "level": "B1",
+        "meaningVi": "khoảng cách thế hệ"
+      },
+      {
+        "word": "personal autonomy",
+        "level": "B2",
+        "meaningVi": "quyền tự chủ cá nhân"
+      },
+      {
+        "word": "mutual assistance",
+        "level": "B2",
+        "meaningVi": "sự hỗ trợ lẫn nhau"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "City vs Countryside",
+    "titleVi": "Đề 5: Sống ở Thành phố lớn hay Nông thôn",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "Many people move to big cities for work and study, while others prefer living in the countryside. Discuss the advantages and disadvantages of living in a big city.",
+    "requirementVi": "Trình bày mặt tích cực (việc làm lương cao, bệnh viện/trường học tốt, giải trí) và mặt tiêu cực (ô nhiễm, kẹt xe, chi phí đắt đỏ, áp lực) của cuộc sống đô thị.",
+    "outlineVi": [
+      "Mở bài: Đô thị hóa thu hút đông đảo người trẻ; bài viết phân tích ưu và nhược điểm của việc sống ở thành phố lớn.",
+      "Thân bài 1 (Ưu điểm): Cơ hội nghề nghiệp đa dạng, giáo dục và y tế chất lượng cao.",
+      "Thân bài 2 (Nhược điểm): Chi phí sinh hoạt cao, tắc đường, ô nhiễm không khí và căng thẳng tâm lý.",
+      "Kết bài: Thành phố lớn lý tưởng để lập nghiệp, dù cần quản lý cân bằng sức khỏe."
+    ],
+    "replacementPhrases": [
+      "big cities = major urban centers = metropolitan areas",
+      "cost of living = living expenses",
+      "traffic congestion = heavy traffic jams"
+    ],
+    "samples": {
+      "b1": "Nowadays, millions of people choose to live in big cities rather than quiet villages. Although urban life offers great opportunities, it also brings several daily problems.\n\nFirst, living in a large city provides much better chances for jobs and education. Big companies, international hospitals, and top universities are usually located in cities, so young people can find well-paid careers and learn new skills easily. Furthermore, city residents enjoy convenient public services, modern shopping malls, cinemas, and restaurants at any time.\n\nHowever, city life also has serious drawbacks. The cost of housing, food, and childcare is very expensive, making it hard for average workers to save money. Moreover, heavy traffic jams every morning and evening waste hours of time and cause severe air pollution. Many people also feel stressed and lonely because urban neighborhoods are less friendly than rural villages.\n\nIn conclusion, big cities offer great career growth and modern facilities, despite high living costs and pollution. Each person should weigh these factors based on their life stage.",
+      "b2": "Rapid urbanization has turned major cities into magnets for ambitious students and professionals. While metropolitan living unlocks unmatched economic and cultural opportunities, it concurrently exposes residents to environmental strain and steep living expenses.\n\nUndeniably, large urban centers excel in career prospects and infrastructure. Multinational corporations, specialized clinics, and leading academic institutions cluster in cities, enabling residents to advance professionally and access top-tier healthcare. Vibrant cultural scenes—ranging from museums to international dining—also enrich leisure time in ways rural towns seldom match.\n\nNevertheless, metropolitan life extracts a heavy toll. Skyrocketing housing rents force many young workers into cramped apartments far from city centers. Daily commuting often means enduring chronic traffic congestion and hazardous air quality, both of which erode physical health. Additionally, the relentless pace of urban work can breed isolation and burnout compared to tight-knit countryside communities.\n\nOverall, big cities remain powerful engines of opportunity, yet residents must actively protect their mental well-being and budget against urban pressures."
+    },
+    "vocabulary": [
+      {
+        "word": "urbanization",
+        "level": "B2",
+        "meaningVi": "quá trình đô thị hóa"
+      },
+      {
+        "word": "traffic congestion",
+        "level": "B2",
+        "meaningVi": "tình trạng ùn tắc giao thông"
+      },
+      {
+        "word": "cost of living",
+        "level": "B1",
+        "meaningVi": "chi phí sinh hoạt"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Public Transport vs Private Vehicles",
+    "titleVi": "Đề 6: Khuyến khích Giao thông công cộng thay xe cá nhân",
+    "genre": "Opinion",
+    "prompt": "Some people think governments should invest more money in public transport so that citizens stop using private cars and motorbikes. To what extent do you agree or disagree?",
+    "requirementVi": "Nêu quan điểm về việc đầu tư mạnh vào xe buýt/tàu điện để giảm phương tiện cá nhân, kẹt xe và ô nhiễm môi trường.",
+    "outlineVi": [
+      "Mở bài: Nêu vấn đề giao thông cá nhân gây kẹt xe; khẳng định hoàn toàn đồng tình việc đầu tư giao thông công cộng.",
+      "Thân bài 1: Giảm ùn tắc giờ cao điểm và cắt giảm khí thải carbon.",
+      "Thân bài 2: Tiết kiệm chi phí cho người dân, dù cần cải thiện độ đúng giờ và độ phủ trạm dừng.",
+      "Kết bài: Khẳng định đầu tư giao thông công cộng là giải pháp bền vững nhất."
+    ],
+    "replacementPhrases": [
+      "public transport = mass transit = buses and metro systems",
+      "private vehicles = personal cars and motorbikes",
+      "reduce carbon emissions = lower air pollution"
+    ],
+    "samples": {
+      "b1": "In many growing cities, streets are crowded with private cars and motorbikes. Some believe governments should spend more budget on improving public transport to encourage people to leave their personal vehicles at home. I completely agree with this idea.\n\nFirst of all, better public transport is the best way to solve traffic jams and protect the environment. One modern bus or metro train can carry dozens of passengers, replacing thirty or forty motorbikes on the road. As a result, streets become less crowded and air pollution decreases significantly. In addition, traveling by bus or train is much cheaper for students and workers than paying for petrol, parking fees, and vehicle repairs every month.\n\nOf course, people will only switch to buses and trains if the system is clean, safe, and arrives on time. Therefore, governments must build more bus lanes and connect stations to residential neighborhoods.\n\nIn conclusion, I strongly support investing heavily in public transport because it creates greener, cheaper, and safer cities for everyone.",
+      "b2": "As urban populations swell, the dominance of private cars and motorbikes has paralyzed city streets. I strongly agree that governments should prioritize substantial funding for public transit to reduce reliance on personal vehicles.\n\nPrimarily, expanding reliable metro lines and electric bus networks directly tackles both traffic congestion and air pollution. Because mass transit moves hundreds of commuters simultaneously using far less road space per person, shifting drivers onto trains drastically reduces gridlock during peak hours and lowers greenhouse gas emissions. Furthermore, affordable public transit promotes social equality by allowing low-income citizens and students to commute safely without the heavy financial burden of fuel, insurance, and maintenance.\n\nAdmittedly, citizens will remain reluctant to abandon private motorbikes if buses are infrequent or overcrowded. Consequently, state investment must focus on punctual scheduling, clean carriages, and seamless connections to suburban districts.\n\nIn summary, prioritizing public transport offers the most practical, cost-effective, and environmentally sustainable solution to modern urban mobility challenges."
+    },
+    "vocabulary": [
+      {
+        "word": "mass transit",
+        "level": "B2",
+        "meaningVi": "hệ thống vận tải công cộng khối lượng lớn"
+      },
+      {
+        "word": "greenhouse gas emissions",
+        "level": "B2",
+        "meaningVi": "lượng khí thải nhà kính"
+      },
+      {
+        "word": "peak hours",
+        "level": "B1",
+        "meaningVi": "giờ cao điểm"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Working from Home",
+    "titleVi": "Đề 7: Làm việc từ xa tại nhà (Ưu & Nhược điểm)",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "More companies today allow employees to work from home several days a week. Discuss the advantages and disadvantages of remote working.",
+    "requirementVi": "Phân tích lợi ích (tiết kiệm thời gian đi lại, cân bằng gia đình) và bất lợi (khó phối hợp nhóm, ranh giới công việc – nghỉ ngơi mờ nhạt) của làm việc từ xa.",
+    "outlineVi": [
+      "Mở bài: Xu hướng làm việc tại nhà ngày càng phổ biến nhờ công nghệ.",
+      "Thân bài 1 (Ưu điểm): Tiết kiệm thời gian kẹt xe, linh hoạt chăm sóc gia đình, giảm chi phí văn phòng.",
+      "Thân bài 2 (Nhược điểm): Giảm gắn kết đồng nghiệp, khó tách bạch giờ làm và giờ nghỉ, cảm giác cô lập.",
+      "Kết bài: Kết hợp làm tại nhà và văn phòng (hybrid) là tối ưu nhất."
+    ],
+    "replacementPhrases": [
+      "working from home = remote work = telecommuting",
+      "work-life balance = harmony between job and personal life",
+      "team collaboration = workplace teamwork"
+    ],
+    "samples": {
+      "b1": "Thanks to fast Internet and video call apps, working from home has become very common in modern companies. While remote work offers great comfort, it also brings some difficulties for both workers and bosses.\n\nOn the one hand, working from home saves time and lowers daily stress. Employees do not need to wake up early or sit in traffic jams for hours to reach the office. They can use that extra time to cook healthy meals, exercise, or take children to school. Companies also save a lot of money on electricity and large office rents.\n\nOn the other hand, working away from the office can make communication harder. Explaining complex ideas through chat messages often takes longer than talking face-to-face at a desk. Moreover, some workers feel lonely at home, or end up checking work emails late at night because there is no clear ending time.\n\nIn conclusion, remote work brings great flexibility and cost savings, yet working in an office is still important for teamwork. A mixed schedule of office and home days works best.",
+      "b2": "Remote working has evolved from an emergency measure into a mainstream workplace policy. Although telecommuting boosts flexibility and cuts commuting waste, it also poses subtle challenges for collaboration and mental boundaries.\n\nOne undeniable benefit of working from home is improved work-life balance. Eliminating exhausting daily commutes frees up hours for rest, fitness, and family care, while quieter home setups often enable deeper concentration on individual reports. Simultaneously, employers lower overhead expenses on office space and can recruit talented specialists from other cities without requiring relocation.\n\nNevertheless, prolonged remote work can erode workplace cohesion. Spontaneous brainstorming around an office table is hard to replicate via scheduled video calls, and new staff members often struggle to learn company culture remotely. Furthermore, without physical separation between desk and sofa, employees risk overworking late into the evening, leading to quiet burnout.\n\nIn sum, while telecommuting delivers valuable freedom and efficiency, combining remote days with regular in-person collaboration preserves both productivity and team spirit."
+    },
+    "vocabulary": [
+      {
+        "word": "telecommuting",
+        "level": "B2",
+        "meaningVi": "làm việc từ xa qua mạng"
+      },
+      {
+        "word": "work-life balance",
+        "level": "B1",
+        "meaningVi": "cân bằng giữa công việc và cuộc sống"
+      },
+      {
+        "word": "burnout",
+        "level": "B2",
+        "meaningVi": "kiệt sức vì làm việc quá tải"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "University vs Vocational Training",
+    "titleVi": "Đề 8: Học Đại học hay Học nghề",
+    "genre": "Discussion",
+    "prompt": "Some people believe all high school graduates should go to university, whereas others think learning a practical trade or vocational skill is equally valuable. Discuss both views and give your opinion.",
+    "requirementVi": "Thảo luận giá trị của bằng đại học (kiến thức học thuật, nghề chuyên môn cao) so với học nghề (thực hành nhanh, chi phí thấp, thị trường đang thiếu thợ lành nghề).",
+    "outlineVi": [
+      "Mở bài: Nhiều người mặc định phải vào đại học, số khác ủng hộ học nghề thực tế.",
+      "Thân bài 1: Giá trị của đại học đối với các ngành nghiên cứu, y khoa, luật, kỹ thuật cao.",
+      "Thân bài 2: Lợi thế của học nghề (thời gian ngắn, ít nợ học phí, cơ hội việc làm cao).",
+      "Kết bài: Cả hai con đường đều đáng trân trọng tùy năng lực và đam mê mỗi học sinh."
+    ],
+    "replacementPhrases": [
+      "vocational training = practical trade courses = skill-based education",
+      "university degree = higher academic qualification",
+      "skilled workers = trained technicians"
+    ],
+    "samples": {
+      "b1": "After finishing high school, teenagers face an important decision about their future. Some people think everyone must enter university, while others believe vocational training is a smart alternative. I think both paths are valuable depending on each student’s strengths.\n\nOn the one hand, a university degree is essential for many professional careers. Jobs such as doctors, lawyers, teachers, and software engineers require deep academic theory and long training. University life also helps young people develop research skills and build wide networks of friends and professors.\n\nOn the other hand, vocational schools offer huge practical benefits. Courses for chefs, electricians, mechanics, and beauty specialists usually take only one or two years and cost much less than four-year degrees. Because modern society always needs skilled technicians, vocational graduates often find stable jobs very quickly without student debt.\n\nIn conclusion, university is ideal for academic professions, while vocational training suits students who love hands-on skills and quick employment. Society needs both kinds of workers equally.",
+      "b2": "The question of whether school leavers should pursue university degrees or vocational training has sparked widespread debate. While higher education remains indispensable for academic professions, I believe practical trade programs deserve equal respect and fit many learners far better.\n\nAdvocates of university education rightly note that specialized fields like medicine, architecture, and scientific research demand rigorous theoretical foundations that vocational colleges cannot provide. Moreover, campus environments nurture critical thinking, analytical writing, and professional connections that often lead to higher lifetime earnings in corporate sectors.\n\nConversely, vocational training addresses acute shortages of skilled labor in modern economies. Because trade programs emphasize hands-on workshops over abstract exams, students graduate within a fraction of the time and tuition cost, entering well-paid careers in culinary arts, automotive repair, or electrical engineering almost immediately. For kinesthetic learners who dislike heavy academic theory, forcing them into university frequently leads to frustration and dropout.\n\nUltimately, a thriving society depends on both scholars and skilled technicians; guiding adolescents toward whichever path matches their genuine aptitude benefits everyone."
+    },
+    "vocabulary": [
+      {
+        "word": "vocational training",
+        "level": "B2",
+        "meaningVi": "đào tạo nghề"
+      },
+      {
+        "word": "student debt",
+        "level": "B1",
+        "meaningVi": "nợ học phí sinh viên"
+      },
+      {
+        "word": "genuine aptitude",
+        "level": "B2",
+        "meaningVi": "năng khiếu thực sự"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Playing Video Games",
+    "titleVi": "Đề 9: Trò chơi điện tử đối với thanh thiếu niên",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "Playing video games has become a popular leisure activity among young people. Discuss the positive and negative effects of video games on teenagers.",
+    "requirementVi": "Đánh giá hai mặt của game: mặt tích cực (giải trí, phản xạ, tiếng Anh, chiến lược) và mặt tiêu cực (nghiện game, cận thị, sa sút học tập, bạo lực).",
+    "outlineVi": [
+      "Mở bài: Game điện tử là thú vui phổ biến của giới trẻ; có cả tác động tốt lẫn rủi ro.",
+      "Thân bài 1 (Tích cực): Giảm căng thẳng sau giờ học, rèn tư duy chiến thuật, phản xạ nhanh và giao tiếp tiếng Anh.",
+      "Thân bài 2 (Tiêu cực): Ngồi lâu gây hại mắt và béo phì, lơ là bài vở nếu thiếu kiểm soát.",
+      "Kết bài: Khuyên chơi có điều độ dưới sự hướng dẫn thời gian hợp lý."
+    ],
+    "replacementPhrases": [
+      "video games = electronic games = digital gaming",
+      "problem-solving skills = strategic thinking abilities",
+      "gaming addiction = excessive screen play"
+    ],
+    "samples": {
+      "b1": "Playing video games is one of the favorite hobbies of teenagers today. While moderate gaming can offer some surprising benefits, playing too much clearly causes serious harm.\n\nOn the positive side, well-designed games help young people relax after stressful school exams. Many strategy and puzzle games improve quick thinking, hand-eye coordination, and English vocabulary when players talk with international teammates online. Playing together in moderation can also strengthen friendships.\n\nHowever, the negative effects of excessive gaming are worrying. Teenagers who spend five or six hours a day in front of screens often suffer from eye strain, poor sleep, and lack of physical exercise. Even worse, game addiction causes students to ignore homework, skip classes, and argue with their parents. Violent games may also make some young players more aggressive.\n\nIn conclusion, video games are harmless and even helpful when played for a short time each day, yet teenagers need clear time limits to protect their health and studies.",
+      "b2": "Digital gaming has become a dominant pastime among adolescents worldwide. Although critics frequently focus solely on its dangers, video games produce both constructive cognitive benefits and serious behavioral risks depending on how they are managed.\n\nIn moderation, certain video games actively sharpen mental agility. Complex strategy and multiplayer titles require rapid decision-making, resource management, and real-time teamwork—skills transferable to academic and workplace problem-solving. Furthermore, interactive games often serve as stress relief and an informal space for teenagers to practice English communication with global peers.\n\nNevertheless, unregulated gaming habits carry severe drawbacks. Prolonged sedentary sessions contribute to sleep deprivation, vision problems, and declining physical fitness. When teenagers cross into compulsive gaming, academic grades plummet and family relationships deteriorate. Exposure to graphic violence in unsuitable titles may also desensitize young minds to aggressive behavior.\n\nIn summary, video games are neither wholly harmful nor purely educational; enforcing sensible daily limits and age-appropriate ratings ensures teenagers enjoy their benefits safely."
+    },
+    "vocabulary": [
+      {
+        "word": "in moderation",
+        "level": "B2",
+        "meaningVi": "có chừng mực, điều độ"
+      },
+      {
+        "word": "eye strain",
+        "level": "B1",
+        "meaningVi": "mỏi mắt"
+      },
+      {
+        "word": "sleep deprivation",
+        "level": "B2",
+        "meaningVi": "tình trạng thiếu ngủ"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Social Media Impact",
+    "titleVi": "Đề 10: Mạng xã hội ảnh hưởng tới giao tiếp giới trẻ",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "Social media platforms such as Facebook, TikTok, and Instagram are widely used by young people. Discuss the advantages and disadvantages of social media on youth communication.",
+    "requirementVi": "Phân tích lợi ích (kết nối bạn bè toàn cầu, chia sẻ nhanh) và tác hại (giảm giao tiếp mặt đối mặt, tin giả, so sánh ngoại hình/áp lực đồng trang lứa) của mạng xã hội.",
+    "outlineVi": [
+      "Mở bài: Mạng xã hội làm thay đổi sâu sắc cách giới trẻ giao tiếp.",
+      "Thân bài 1 (Ưu điểm): Kết nối không giới hạn địa lý, giữ liên lạc bạn cũ, tìm cộng đồng cùng sở thích.",
+      "Thân bài 2 (Nhược điểm): Giao tiếp hời hợt qua màn hình, dễ tin tin giả và chịu áp lực tâm lý.",
+      "Kết bài: Sử dụng mạng xã hội thông minh để hỗ trợ chứ không thay thế gặp gỡ thật."
+    ],
+    "replacementPhrases": [
+      "social media = social networking sites = online platforms",
+      "face-to-face conversation = real-world dialogue",
+      "misinformation = false news"
+    ],
+    "samples": {
+      "b1": "Social networking sites like Facebook, TikTok, and Instagram play a huge part in the daily lives of young people. Although these platforms make staying connected easier than ever, they also bring clear communication problems.\n\nOn the one hand, social media removes distance barriers. Teenagers and university students can chat freely with friends living in other cities or foreign countries at zero cost. Online groups also allow young people with similar hobbies—like photography, coding, or learning English—to share helpful tips and support one another quickly.\n\nOn the other hand, spending too much time online weakens real-life relationships. It is common to see young friends sitting together at a cafe while staring silently at their phones instead of talking. Moreover, short text messages can easily cause misunderstandings, and seeing perfect photos of others often makes teenagers feel insecure about their own lives.\n\nIn conclusion, social media is a convenient tool for instant connection, yet young users must prioritize genuine face-to-face conversations with family and friends.",
+      "b2": "Social media platforms have fundamentally reshaped how young people interact and maintain relationships. While digital networks offer unprecedented speed and global reach, they simultaneously threaten the depth of real-world communication and emotional well-being.\n\nOn the positive side, platforms such as Instagram and Facebook bridge geographic divides effortlessly. Students studying far from home can share daily updates with relatives through video calls and photos, sustaining emotional closeness across continents. Additionally, interest-based communities help shy youths discover supportive peers and engage in civic or educational discussions beyond their immediate neighborhood.\n\nConversely, heavy reliance on virtual interaction often hollows out offline social skills. Many young individuals feel uncomfortable holding spontaneous face-to-face conversations, preferring curated text replies that lack vocal tone and empathy. Worse still, constant exposure to idealized lifestyles triggers unhealthy social comparison and anxiety, while unverified viral posts spread misinformation rapidly.\n\nUltimately, social media serves best as a bridge to arrange real-life meetings rather than a substitute for authentic human presence."
+    },
+    "vocabulary": [
+      {
+        "word": "social comparison",
+        "level": "B2",
+        "meaningVi": "sự so sánh bản thân với người khác trên mạng"
+      },
+      {
+        "word": "misinformation",
+        "level": "B2",
+        "meaningVi": "thông tin sai lệch"
+      },
+      {
+        "word": "stay connected",
+        "level": "B1",
+        "meaningVi": "giữ liên lạc"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Children Watching TV",
+    "titleVi": "Đề 11: Trẻ em xem truyền hình quá nhiều",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Many children today spend several hours a day watching television or videos on screens. What problems does this cause, and what measures can parents take to solve them?",
+    "requirementVi": "Trình bày tác hại khi trẻ xem TV/màn hình quá nhiều (thị lực, ít vận động, chậm ngôn ngữ) và giải pháp từ cha mẹ (giới hạn giờ xem, chọn nội dung giáo dục, chơi ngoài trời).",
+    "outlineVi": [
+      "Mở bài: Nêu thực trạng trẻ dành quá nhiều thời gian xem TV/video.",
+      "Thân bài 1 (Hậu quả): Suy giảm thị lực, thừa cân do ít vận động, giảm tương tác giao tiếp.",
+      "Thân bài 2 (Giải pháp): Đặt giới hạn giờ xem mỗi ngày, cùng con chơi thể thao và đọc sách.",
+      "Kết bài: Sự đồng hành của cha mẹ quyết định thói quen lành mạnh của trẻ."
+    ],
+    "replacementPhrases": [
+      "watching television = prolonged screen exposure",
+      "physical inactivity = sedentary lifestyle",
+      "set strict limits = establish clear viewing rules"
+    ],
+    "samples": {
+      "b1": "Nowadays, many young children spend hours watching cartoons on television or videos on smartphones every day. This habit creates serious health and learning problems, though parents can solve them with simple steps.\n\nOne major problem of watching too much TV is poor physical health. Children who sit quietly on the sofa all afternoon do not run, jump, or play sports, which increases the risk of obesity and weak eyesight. Furthermore, passive watching reduces time for reading books and talking with family members, sometimes slowing down a child’s speaking and social skills.\n\nTo fix this issue, parents must take clear action. First, families should set a strict rule limiting screen time to under one hour a day and turn off televisions during dinner. Second, parents should encourage healthier hobbies by taking children to parks, signing them up for swimming classes, or reading picture books together before bedtime.\n\nIn conclusion, excessive TV viewing harms children’s eyes, bodies, and social growth, but firm rules and active family time can easily build healthier habits.",
+      "b2": "Excessive television and screen viewing among young children has become a pressing concern for modern families. This sedentary habit impairs both physical development and cognitive engagement, yet consistent parental guidance can effectively reverse the trend.\n\nWhen children watch screens for several hours daily, the immediate casualties are physical fitness and attention span. Prolonged sitting replaces active outdoor play, driving higher rates of childhood obesity and early myopia. Psychologically, fast-paced cartoons provide effortless stimulation while offering zero two-way conversation, which can delay language acquisition and reduce patience for slower classroom reading.\n\nAddressing this issue requires practical household boundaries rather than total bans. Parents should establish firm daily screen limits, keep televisions out of bedrooms, and curate educational documentaries instead of mindless advertisements. Just as importantly, adults must lead by example—putting away their own phones to organize weekend bike rides, board games, or shared storytelling.\n\nIn short, although uncontrolled screen exposure harms young minds and bodies, structured routines and engaging offline alternatives restore healthy childhood balance."
+    },
+    "vocabulary": [
+      {
+        "word": "sedentary habit",
+        "level": "B2",
+        "meaningVi": "thói quen ít vận động, ngồi nhiều"
+      },
+      {
+        "word": "early myopia",
+        "level": "B2",
+        "meaningVi": "cận thị sớm"
+      },
+      {
+        "word": "set a strict rule",
+        "level": "B1",
+        "meaningVi": "đặt ra quy định nghiêm ngặt"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Tourism Development",
+    "titleVi": "Đề 12: Phát triển Du lịch tại địa phương",
+    "genre": "Advantage - Disadvantage",
+    "prompt": "International tourism brings millions of visitors to local communities each year. Discuss the advantages and disadvantages of tourism development for local people.",
+    "requirementVi": "Phân tích lợi ích kinh tế (việc làm, hạ tầng, quảng bá văn hóa) và tác động tiêu cực (rác thải, giá cả tăng, mai một bản sắc) của du lịch đối với người dân địa phương.",
+    "outlineVi": [
+      "Mở bài: Du lịch quốc tế bùng nổ, tác động mạnh tới cộng đồng bản địa.",
+      "Thân bài 1 (Lợi ích): Tạo thu nhập cho nhà hàng/khách sạn, cải thiện đường sá và bảo tồn di sản.",
+      "Thân bài 2 (Tác hại): Ô nhiễm rác thải, quá tải giao thông, vật giá leo thang cho dân bản địa.",
+      "Kết bài: Phát triển du lịch bền vững là chìa khóa cân bằng kinh tế và môi trường."
+    ],
+    "replacementPhrases": [
+      "tourism development = growth of the travel industry",
+      "local residents = native communities",
+      "environmental damage = ecological degradation"
+    ],
+    "samples": {
+      "b1": "Tourism has become one of the fastest-growing industries in many countries. While welcoming visitors brings welcome income to local towns, mass tourism also creates serious challenges for local residents.\n\nOn the positive side, tourism creates thousands of jobs for local people in hotels, restaurants, souvenir shops, and tour companies. Money from travelers also helps local governments repair roads, build clean parks, and preserve historic temples or festivals. Meeting guests from different nations encourages residents to learn foreign languages and feel proud of their culture.\n\nOn the negative side, too many tourists can damage the natural environment. Beaches and mountains often suffer from plastic litter, water pollution, and noisy crowds during holiday seasons. Additionally, popular tourist towns frequently become much more expensive, making rent and daily food harder for local families to afford.\n\nIn conclusion, tourism boosts local economies and infrastructure, yet communities must manage visitor numbers carefully to protect nature and local living standards.",
+      "b2": "The global expansion of tourism has transformed quiet towns into bustling destinations. While travel revenue injects vital energy into regional economies, unchecked visitor growth often strains local ecosystems and traditional ways of life.\n\nEconomically, tourism acts as a powerful catalyst for local prosperity. Hospitality businesses, artisanal markets, and transport services generate steady employment, reducing rural unemployment and encouraging infrastructure upgrades such as better roads and public sanitation. Moreover, global interest in heritage sites often motivates authorities to fund the restoration of historic architecture and traditional crafts.\n\nConversely, overtourism carries unmistakable downsides. Fragile coastal reefs and mountain trails face acute littering and habitat disturbance when visitor numbers exceed local capacity. Socially, investors converting residential homes into short-term holiday rentals drive up property prices, slowly displacing native families while turning authentic cultural rituals into commercial performances.\n\nIn summary, tourism offers immense economic rewards, provided local authorities enforce sustainable visitor caps and eco-friendly standards to safeguard both residents and nature."
+    },
+    "vocabulary": [
+      {
+        "word": "overtourism",
+        "level": "B2",
+        "meaningVi": "tình trạng quá tải du lịch"
+      },
+      {
+        "word": "preserve heritage",
+        "level": "B2",
+        "meaningVi": "bảo tồn di sản"
+      },
+      {
+        "word": "plastic litter",
+        "level": "B1",
+        "meaningVi": "rác thải nhựa"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Impact of Advertising",
+    "titleVi": "Đề 13: Tác động của Quảng cáo tới người tiêu dùng",
+    "genre": "Opinion",
+    "prompt": "Today, people are surrounded by advertisements on television, websites, and street billboards. Some think advertising encourages people to buy things they do not really need. To what extent do you agree or disagree?",
+    "requirementVi": "Đánh giá nhận định quảng cáo khiến người tiêu dùng mua sắm lãng phí (đồng tình phần lớn nhưng cũng ghi nhận vai trò thông tin hữu ích của quảng cáo trung thực).",
+    "outlineVi": [
+      "Mở bài: Quảng cáo xuất hiện mọi nơi; nêu quan điểm đồng tình rằng quảng cáo dễ kích thích mua sắm không cần thiết.",
+      "Thân bài 1: Kỹ thuật tiếp thị (người nổi tiếng, giảm giá chớp nhoáng) đánh vào tâm lý khiến người mua chi tiêu cảm tính.",
+      "Thân bài 2: Mặt tích cực khi quảng cáo cung cấp thông tin sản phẩm mới và cạnh tranh giá.",
+      "Kết bài: Khuyên người tiêu dùng tỉnh táo lập ngân sách trước khi mua."
+    ],
+    "replacementPhrases": [
+      "advertisements = commercials = promotional campaigns",
+      "unnecessary purchases = impulse buying",
+      "persuasive marketing = psychological advertising techniques"
+    ],
+    "samples": {
+      "b1": "Wherever we go today, from TV screens to social media feeds, we see hundreds of advertisements. Many people argue that commercials push shoppers to buy products they do not actually need. I largely agree with this view.\n\nOn the one hand, modern advertising uses clever tricks to make people spend money quickly. Companies hire famous singers and actors to make viewers believe that buying an expensive phone, watch, or skincare bottle will bring instant happiness and confidence. Online flash sales with countdown clocks also pressure shoppers into buying extra clothes or gadgets before thinking carefully about their budget.\n\nOn the other hand, not all advertising is harmful. Honest commercials help consumers learn about useful new products, compare prices between brands, and discover discounts on daily necessities like food or household appliances.\n\nIn conclusion, while advertising provides helpful market information, its main goal is to boost sales, so shoppers must think carefully before clicking the buy button.",
+      "b2": "Consumers today navigate a constant stream of targeted commercials across television, smartphones, and urban billboards. I strongly agree with the assertion that contemporary advertising frequently manipulates desires and fuels unnecessary consumption, even though it retains an informative role.\n\nModern promotional campaigns are deliberately engineered to bypass rational budgeting. By associating ordinary goods—such as luxury sneakers or soft drinks—with social status, youth, and popularity, marketers convince buyers that self-worth depends on material upgrades. Furthermore, personalized online algorithms track browsing history to display flash discounts at moments of boredom or fatigue, triggering impulse purchases that quickly end up unused in closets and landfills.\n\nAdmittedly, ethical advertising serves practical functions by alerting customers to genuine technological improvements, safety recalls, or competitive pricing among essential services. Without commercials, new small businesses would struggle to reach an audience.\n\nOverall, however, the persuasive power of marketing overwhelmingly encourages overconsumption, making media literacy and mindful spending essential habits for modern citizens."
+    },
+    "vocabulary": [
+      {
+        "word": "impulse purchases",
+        "level": "B2",
+        "meaningVi": "hành vi mua sắm bốc đồng"
+      },
+      {
+        "word": "overconsumption",
+        "level": "B2",
+        "meaningVi": "tình trạng tiêu dùng quá mức"
+      },
+      {
+        "word": "daily necessities",
+        "level": "B1",
+        "meaningVi": "nhu yếu phẩm hằng ngày"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Art and Music in Schools",
+    "titleVi": "Đề 14: Vai trò môn Mỹ thuật & Âm nhạc trong nhà trường",
+    "genre": "Opinion",
+    "prompt": "Some educators think schools should spend more time on practical subjects like math and science instead of art and music. Do you agree or disagree?",
+    "requirementVi": "Nêu quan điểm phản đối việc cắt giảm Âm nhạc/Mỹ thuật; bảo vệ sự cân bằng giữa STEM và nghệ thuật để phát triển sáng tạo toàn diện cho học sinh.",
+    "outlineVi": [
+      "Mở bài: Giới thiệu tranh luận ưu tiên Toán/Khoa học hơn Nghệ thuật; khẳng định không đồng tình cắt bỏ nghệ thuật.",
+      "Thân bài 1: Toán và Khoa học cần thiết cho nghề nghiệp kỹ thuật nhưng học quá tải dễ gây căng thẳng.",
+      "Thân bài 2: Mỹ thuật và Âm nhạc nuôi dưỡng sáng tạo, giải tỏa áp lực và phát triển cảm xúc.",
+      "Kết bài: Giáo dục toàn diện cần kết hợp hài hòa cả khoa học lẫn nghệ thuật."
+    ],
+    "replacementPhrases": [
+      "art and music = creative arts = aesthetic subjects",
+      "academic subjects = core STEM disciplines",
+      "holistic development = well-rounded education"
+    ],
+    "samples": {
+      "b1": "There is an ongoing debate about what subjects schools should focus on. Some people think math and science are far more useful than art and music, so schools should reduce art classes. I disagree with this opinion because creative subjects are just as important for young learners.\n\nOf course, math, science, and computer skills are essential in our modern economy because they prepare students for careers in engineering, medicine, and business. However, studying only numbers and formulas all week can make teenagers feel exhausted and bored with school.\n\nArt and music bring vital benefits that math cannot replace. Drawing, painting, and playing musical instruments help students relax after difficult exams and express their feelings freely. Moreover, creative thinking learned in art classes actually helps future engineers and designers invent fresh products and solve problems in original ways.\n\nIn conclusion, schools should keep a healthy balance between science and creative arts so that children grow into both smart and happy adults.",
+      "b2": "In an increasingly competitive job market, some policymakers argue that schools should divert hours away from music and art toward practical STEM subjects. I strongly disagree with sidelining creative arts, as a balanced curriculum is vital for both intellectual innovation and student well-being.\n\nUndeniably, mathematics, physics, and coding underpin modern technological progress and offer clear career pathways. Yet treating education purely as job-training overlooks how young minds actually thrive. Music and visual arts cultivate imagination, emotional intelligence, and patience—qualities that complement analytical reasoning rather than competing with it. In fact, many breakthroughs in architecture, software design, and marketing rely heavily on aesthetic sensitivity and divergent thinking nurtured in school art studios.\n\nFurthermore, creative classes offer essential mental relief in exam-heavy school systems, allowing teenagers who struggle with abstract formulas to discover confidence and talent.\n\nIn conclusion, rather than sacrificing art and music for extra math drills, schools should protect creative subjects to foster resilient, inventive, and well-rounded graduates."
+    },
+    "vocabulary": [
+      {
+        "word": "creative arts",
+        "level": "B1",
+        "meaningVi": "các môn nghệ thuật sáng tạo"
+      },
+      {
+        "word": "divergent thinking",
+        "level": "B2",
+        "meaningVi": "tư duy đa chiều sáng tạo"
+      },
+      {
+        "word": "balanced curriculum",
+        "level": "B2",
+        "meaningVi": "chương trình học cân bằng"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Job Satisfaction vs High Salary",
+    "titleVi": "Đề 15: Sự hài lòng trong công việc hay Mức lương cao",
+    "genre": "Opinion",
+    "prompt": "Some people believe that earning a high salary is the most important factor when choosing a job, while others think job satisfaction matters more. Discuss both views and state your opinion.",
+    "requirementVi": "Phân tích tầm quan trọng của thu nhập cao (đảm bảo tài chính gia đình) và sự hài lòng/đam mê công việc (gắn bó lâu dài, tinh thần khỏe mạnh), rồi nêu quan điểm.",
+    "outlineVi": [
+      "Mở bài: Nêu hai tiêu chí lớn khi chọn việc: lương cao vs niềm vui nghề nghiệp.",
+      "Thân bài 1: Vai trò thiết thực của mức lương tốt trong việc chi trả sinh hoạt và tiết kiệm.",
+      "Thân bài 2: Giá trị của sự hài lòng (tránh kiệt sức, động lực phát triển lâu dài).",
+      "Kết bài: Cần mức lương đủ sống làm nền tảng, nhưng về lâu dài niềm vui công việc quan trọng hơn."
+    ],
+    "replacementPhrases": [
+      "job satisfaction = workplace fulfillment = enjoying one’s career",
+      "high salary = generous income = attractive pay package",
+      "long-term motivation = sustained enthusiasm"
+    ],
+    "samples": {
+      "b1": "Choosing the right career is one of the biggest decisions in adult life. While many workers look mainly for a high salary, others believe feeling happy and satisfied at work is much more valuable. This essay examines both viewpoints.\n\nOn the one hand, money is undeniably necessary for a comfortable and secure life. A generous salary helps workers pay rent, buy healthy food, afford quality healthcare for their parents, and save for future emergencies. In countries with high living costs, even a passionate worker will feel stressed if their pay cannot cover basic monthly bills.\n\nOn the other hand, earning a lot of money in a job you hate can quickly destroy your health and happiness. Since adults spend about eight hours a day at work, having friendly colleagues, supportive managers, and meaningful tasks keeps motivation high and prevents burnout. Satisfied employees also perform better and stay longer with their companies.\n\nIn my opinion, once a job pays enough to cover basic needs comfortably, job satisfaction matters much more for long-term happiness and success.",
+      "b2": "When evaluating career paths, job seekers often weigh generous financial compensation against genuine workplace fulfillment. Although an attractive salary provides indispensable stability, I believe job satisfaction ultimately proves more decisive for sustainable well-being and professional excellence.\n\nSupporters of prioritizing income emphasize practical reality. Adequate earnings shield households from financial anxiety, enabling individuals to invest in education, healthcare, and retirement savings. For young graduates carrying student loans or supporting dependents, accepting a higher-paying position—even a demanding one—can feel like the most responsible short-term strategy.\n\nNevertheless, purely pursuing money often backfires over time. Enduring toxic management or monotonous tasks solely for a paycheck frequently drains enthusiasm, resulting in chronic stress and high turnover. Conversely, employees who derive pride and meaning from their daily duties naturally invest greater creativity into their craft, which often leads to promotions and higher earnings organically.\n\nIn conclusion, while income must comfortably meet living costs, long-term career fulfillment relies far more on enjoying one’s work and respecting one’s workplace culture."
+    },
+    "vocabulary": [
+      {
+        "word": "job satisfaction",
+        "level": "B1",
+        "meaningVi": "sự hài lòng trong công việc"
+      },
+      {
+        "word": "financial compensation",
+        "level": "B2",
+        "meaningVi": "thu nhập / đãi ngộ tài chính"
+      },
+      {
+        "word": "chronic stress",
+        "level": "B2",
+        "meaningVi": "căng thẳng kéo dài"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Buying Products Abroad",
+    "titleVi": "Đề 16: Mua hàng hóa nhập khẩu / nước ngoài (Quan điểm)",
+    "genre": "Opinion",
+    "prompt": "Nowadays, many consumers prefer buying imported products from foreign countries rather than locally made goods. Do you think this is a positive or negative development?",
+    "requirementVi": "Đánh giá xu hướng ưa chuộng hàng ngoại là tích cực hay tiêu cực (phân tích lợi ích cạnh tranh, chất lượng cao cho người dùng vs tác động xấu tới doanh nghiệp nội địa và việc làm trong nước).",
+    "outlineVi": [
+      "Mở bài: Giới thiệu xu hướng tiêu dùng hàng ngoại; nêu quan điểm đây là xu hướng vừa có lợi vừa tiềm ẩn hệ lụy kinh tế nội địa.",
+      "Thân bài 1 (Tích cực): Người tiêu dùng có nhiều lựa chọn chất lượng cao, mẫu mã đa dạng; thúc đẩy doanh nghiệp nội cải tiến.",
+      "Thân bài 2 (Tiêu cực): Gây khó khăn cho nhà sản xuất vừa và nhỏ trong nước, tăng nhập siêu và khí thải vận chuyển xa.",
+      "Kết bài: Khuyến khích mở cửa hội nhập nhưng cần nâng cao chất lượng hàng nội địa."
+    ],
+    "replacementPhrases": [
+      "imported products = foreign-made goods = overseas brands",
+      "domestic manufacturers = local producers",
+      "fierce competition = healthy market rivalry"
+    ],
+    "samples": {
+      "b1": "Thanks to online shopping and global trade, consumers today can easily buy products made in foreign countries. While importing quality goods gives shoppers better choices, I believe an excessive preference for foreign products can create negative effects for the local economy.\n\nOn the one hand, buying products from abroad benefits consumers directly. Shoppers enjoy wider variety, modern technology, and strict international safety standards in categories like electronics, baby milk, or medicine. Furthermore, competition from international brands pushes local factories to upgrade their designs and customer service.\n\nOn the other hand, ignoring domestic products harms local businesses and workers. When consumers only trust foreign labels, small local manufacturers lose sales, cut jobs, and struggle to survive. Moreover, shipping goods thousands of kilometers across oceans consumes extra fuel and increases carbon pollution.\n\nIn conclusion, buying foreign goods is useful for accessing specialized items, yet supporting quality local products remains essential for strong national jobs and greener trade.",
+      "b2": "Cross-border e-commerce has made purchasing foreign-manufactured goods effortless for everyday shoppers. Although access to international merchandise broadens consumer choice and stimulates innovation, I view an overwhelming preference for imports over local goods as a mixed trend leaning negative if left unbalanced.\n\nUndeniably, foreign products often attract buyers through proven durability, cutting-edge engineering, and stringent quality assurance—particularly in pharmaceuticals or advanced electronics. Healthy exposure to global standards also pressures domestic firms to modernize production rather than relying on complacency.\n\nNevertheless, habitual preference for imported labels—sometimes driven merely by status prestige—can undermine local economic resilience. Small and medium domestic enterprises face shrinking revenues, reducing local employment and tax contributions that fund public infrastructure. Ecologically, long-haul air and sea freight dramatically inflate the carbon footprint of ordinary household purchases compared to locally sourced alternatives.\n\nIn sum, consumers benefit from global variety, yet cultivating pride in high-standard domestic goods is vital for sustainable national prosperity."
+    },
+    "vocabulary": [
+      {
+        "word": "imported products",
+        "level": "B1",
+        "meaningVi": "hàng hóa nhập khẩu"
+      },
+      {
+        "word": "carbon footprint",
+        "level": "B2",
+        "meaningVi": "dấu chân khí thải carbon"
+      },
+      {
+        "word": "economic resilience",
+        "level": "B2",
+        "meaningVi": "sức chống chịu của nền kinh tế"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Staying Single",
+    "titleVi": "Đề 17: Xu hướng sống độc thân hoặc kết hôn muộn",
+    "genre": "Opinion",
+    "prompt": "In many modern societies, more young adults are choosing to stay single or get married much later than previous generations. Is this a positive or negative trend?",
+    "requirementVi": "Phân tích nguyên nhân và đánh giá hai chiều của việc kết hôn muộn/sống độc thân (tự do phát triển sự nghiệp, tài chính vững vs già hóa dân số, áp lực cô đơn tuổi già).",
+    "outlineVi": [
+      "Mở bài: Giới thiệu xu hướng người trẻ độc thân hoặc kết hôn muộn; nêu đánh giá hai chiều.",
+      "Thân bài 1 (Tích cực): Tự do học tập, thăng tiến sự nghiệp và chuẩn bị tài chính vững vàng trước khi lập gia đình.",
+      "Thân bài 2 (Tiêu cực): Tỷ lệ sinh giảm khiến dân số già hóa nhanh, thiếu người chăm sóc khi về già.",
+      "Kết bài: Tôn trọng lựa chọn cá nhân, đồng thời chính phủ nên hỗ trợ người trẻ yên tâm lập gia đình."
+    ],
+    "replacementPhrases": [
+      "stay single = remain unmarried = delay marriage",
+      "career advancement = professional growth",
+      "aging population = demographic shift toward older citizens"
+    ],
+    "samples": {
+      "b1": "Nowadays, many young adults in big cities decide to stay single or wait until their thirties to get married. In my opinion, this trend has both positive benefits for individuals and worrying effects on society.\n\nOn the positive side, delaying marriage gives young people freedom to build a stable career and save money. Without the heavy duties of raising children early, they can travel, attend postgraduate courses, and discover what they truly want in life. Marriages between mature adults also tend to be happier and more stable because both partners understand their finances and responsibilities clearly.\n\nOn the negative side, if too many citizens remain single, the national birth rate drops sharply. Over time, there will be fewer young workers to support a growing number of elderly people. Some single adults also experience loneliness during holidays or illness.\n\nIn conclusion, waiting to marry helps individuals grow personally, yet governments should create family-friendly housing and childcare policies so couples feel confident starting families.",
+      "b2": "Across industrialized nations, postponing marriage or embracing single life has shifted from rare exception to widespread norm. While this lifestyle offers empowering personal autonomy, its long-term demographic consequences lean concerning.\n\nFor individuals, remaining single in one’s twenties unlocks valuable room for self-development. Young professionals can relocate for ambitious roles, invest in further qualifications, and achieve financial independence without prematurely taking on family obligations. Furthermore, marrying later often correlates with stronger emotional maturity and lower divorce rates, as partners enter commitment deliberately rather than under social pressure.\n\nSocietally, however, widespread singlehood accelerates demographic aging. Declining marriage rates directly depress fertility levels, shrinking the future workforce required to sustain healthcare and pension systems for elderly generations. On a personal level, aging without an immediate family support network can heighten social isolation.\n\nUltimately, while adults deserve complete freedom over their relationship timelines, societies must ease housing and childcare pressures so financial fear does not deter those who wish to marry."
+    },
+    "vocabulary": [
+      {
+        "word": "delay marriage",
+        "level": "B1",
+        "meaningVi": "trì hoãn kết hôn"
+      },
+      {
+        "word": "financial independence",
+        "level": "B2",
+        "meaningVi": "độc lập về tài chính"
+      },
+      {
+        "word": "demographic aging",
+        "level": "B2",
+        "meaningVi": "tình trạng già hóa dân số"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Delaying Childbirth",
+    "titleVi": "Đề 18: Sinh con muộn — Nguyên nhân & Hệ quả",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Nowadays, many couples choose to have children later in life. What are the reasons for this trend, and what effects does it have on families and society?",
+    "requirementVi": "Phân tích nguyên nhân sinh con muộn (chi phí nuôi con/nhà ở đắt đỏ, ưu tiên sự nghiệp) và tác động (tài chính gia đình vững hơn vs rủi ro sức khỏe mẹ/bé và già hóa dân số).",
+    "outlineVi": [
+      "Mở bài: Nêu xu hướng các cặp đôi trì hoãn việc sinh con.",
+      "Thân bài 1 (Nguyên nhân): Áp lực kinh tế, giá nhà, chi phí giáo dục và mong muốn ổn định sự nghiệp.",
+      "Thân bài 2 (Tác động): Bố mẹ chín chắn về tâm lý tài chính, nhưng đối mặt rủi ro sinh sản và thiếu nhân lực trẻ tương lai.",
+      "Kết bài: Tóm tắt nguyên nhân và nhấn mạnh chính sách hỗ trợ sinh nở, giữ trẻ."
+    ],
+    "replacementPhrases": [
+      "delay childbirth = postpone parenthood = have children later in life",
+      "rising cost of raising children = expensive childcare expenses",
+      "health risks = medical complications"
+    ],
+    "samples": {
+      "b1": "In recent decades, many married couples have chosen to wait until their mid-thirties or later to have children. Several clear economic reasons explain this change, and it brings both advantages and risks to families and society.\n\nThe main cause is financial pressure. Raising a child today requires huge amounts of money for safe housing, healthy food, medical care, and quality schools. Many young couples prefer to work hard during their twenties to pay off debts and reach stable positions at work before becoming parents. Women also want more time to build their own careers first.\n\nThis decision affects both family health and national populations. On the positive side, older parents are usually calmer, wiser, and financially ready to give children a comfortable life. However, having children very late can increase medical risks for mothers and babies, and fewer births lead to a smaller future workforce.\n\nIn conclusion, career goals and high childcare costs drive delayed parenthood, calling for stronger government support for young families.",
+      "b2": "Postponing parenthood until one’s thirties or beyond has become an unmistakable demographic trend worldwide. Driven primarily by career ambitions and escalating living costs, delayed childbirth produces mixed outcomes for both individual households and national economies.\n\nEconomic insecurity stands at the heart of this shift. In metropolitan areas, sky-high property prices and fierce competition in education mean couples often wait years before feeling financially equipped to raise a child. Simultaneously, wider access to higher education encourages women to establish professional credentials before taking maternity leave, fearing career penalties if they pause early.\n\nThe consequences are twofold. Emotionally and materially, mature parents typically bring greater patience, stable savings, and thoughtful parenting to family life. Yet biologically, advanced maternal age raises the likelihood of fertility struggles and pregnancy complications. At the macro level, persistently low birth rates narrow the tax base needed to support aging populations.\n\nUltimately, supporting affordable childcare and flexible parental leave would empower couples to plan families based on readiness rather than financial anxiety."
+    },
+    "vocabulary": [
+      {
+        "word": "postpone parenthood",
+        "level": "B2",
+        "meaningVi": "trì hoãn việc làm cha mẹ"
+      },
+      {
+        "word": "maternity leave",
+        "level": "B2",
+        "meaningVi": "nghỉ thai sản"
+      },
+      {
+        "word": "financial readiness",
+        "level": "B2",
+        "meaningVi": "sự sẵn sàng về tài chính"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Childhood Obesity",
+    "titleVi": "Đề 19: Béo phì ở trẻ em — Nguyên nhân & Giải pháp",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Childhood obesity is becoming a serious health problem in many countries. What are the main causes of this issue, and what solutions can be implemented?",
+    "requirementVi": "Nêu nguyên nhân (đồ ăn nhanh, nước ngọt, lười vận động vì thiết bị điện tử) và giải pháp (giáo dục dinh dưỡng gia đình, căn tin lành mạnh, tăng giờ thể dục ở trường).",
+    "outlineVi": [
+      "Mở bài: Béo phì học đường đang gia tăng báo động.",
+      "Thân bài 1 (Nguyên nhân): Chế độ ăn nhiều đường/dầu mỡ; lối sống tĩnh tại gắn với màn hình điện thoại.",
+      "Thân bài 2 (Giải pháp): Gia đình nấu ăn cân bằng dinh dưỡng; trường học tăng vận động và kiểm soát đồ ăn vặt.",
+      "Kết bài: Phối hợp gia đình – nhà trường giúp trẻ phát triển thể chất khỏe mạnh."
+    ],
+    "replacementPhrases": [
+      "childhood obesity = excessive weight among young children",
+      "fast food and sugary drinks = processed junk food",
+      "physical exercise = active sports participation"
+    ],
+    "samples": {
+      "b1": "Childhood obesity has become a major health concern across both developed and developing nations. This problem stems mainly from unhealthy eating habits and inactive lifestyles, but families and schools can work together to solve it.\n\nOne primary cause is the popularity of fast food and sugary beverages. Busy parents frequently buy fried chicken, chips, and sweet milk tea instead of cooking fresh vegetables and fish at home. At the same time, many children spend hours playing smartphone games indoors rather than riding bikes or running outside, so their bodies burn very few calories.\n\nFortunately, practical solutions exist. At home, parents should prepare balanced meals with plenty of fruit and limit sweet snacks to weekends. At school, managers should remove sugary sodas from canteens and add more fun physical education classes every week. Local parks also give families safe spaces for evening walks.\n\nIn conclusion, fighting childhood obesity requires cutting down on junk food and encouraging active play every single day.",
+      "b2": "The sharp rise in childhood obesity poses an urgent threat to public health, placing young generations at premature risk of diabetes and heart disease. Driven chiefly by processed diets and sedentary screen habits, this crisis demands coordinated action from households, schools, and regulators.\n\nTwo lifestyle shifts explain this trend. First, aggressive marketing of ultra-processed snacks and sugar-laden drinks has normalized calorie-dense eating among busy families who lack time for home cooking. Second, urban crowding and digital entertainment have drastically curtailed outdoor play; children increasingly commute by car or motorbike and spend evenings glued to tablets.\n\nEffective solutions must address both nutrition and movement. Schools can transform eating norms by serving fresh, dietitian-approved lunches and banning vending machines stocked with sodas, alongside expanding daily sports programs. Meanwhile, governments should enforce clearer nutritional labeling on packaged foods, while parents model active routines such as weekend cycling or cooking nutritious meals together.\n\nIn short, curbing childhood obesity depends on replacing convenient junk food and passive screens with wholesome nutrition and regular movement."
+    },
+    "vocabulary": [
+      {
+        "word": "ultra-processed snacks",
+        "level": "B2",
+        "meaningVi": "đồ ăn vặt chế biến sẵn nhiều phụ gia"
+      },
+      {
+        "word": "balanced meals",
+        "level": "B1",
+        "meaningVi": "bữa ăn cân bằng dinh dưỡng"
+      },
+      {
+        "word": "public health",
+        "level": "B2",
+        "meaningVi": "sức khỏe cộng đồng"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Brain Drain",
+    "titleVi": "Đề 20: Chảy máu chất xám ở các nước đang phát triển",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Many skilled workers and talented graduates from developing countries move abroad for better jobs. What causes this \"brain drain,\" and how can countries encourage talent to stay or return?",
+    "requirementVi": "Giải thích nguyên nhân chảy máu chất xám (lương thấp, thiếu thiết bị nghiên cứu, cơ hội thăng tiến hạn chế) và giải pháp giữ chân nhân tài (đãi ngộ xứng đáng, môi trường minh bạch).",
+    "outlineVi": [
+      "Mở bài: Nêu hiện tượng nhân lực chất lượng cao rời bỏ quê hương sang nước phát triển.",
+      "Thân bài 1 (Nguyên nhân): Chênh lệch thu nhập, thiếu phòng lab/công nghệ và cơ chế trọng dụng chưa công bằng.",
+      "Thân bài 2 (Giải pháp): Nâng lương thưởng cho chuyên gia, đầu tư nghiên cứu và tạo cơ hội khởi nghiệp minh bạch.",
+      "Kết bài: Giữ chân nhân tài giúp đất nước bứt phá bền vững."
+    ],
+    "replacementPhrases": [
+      "brain drain = emigration of skilled professionals = talent flight",
+      "developing nations = emerging economies",
+      "competitive salaries = attractive compensation packages"
+    ],
+    "samples": {
+      "b1": "In recent years, many talented doctors, engineers, and top university graduates from developing countries have chosen to work abroad. This \"brain drain\" weakens national growth, yet practical policies can bring skilled workers back.\n\nThe biggest reason for this migration is the gap in salaries and working conditions. Developed nations offer high pay, modern hospitals, and well-equipped research centers where experts can achieve their career goals faster. By contrast, talented young people at home sometimes face low wages, outdated tools, and slow promotion systems.\n\nTo keep skilled professionals, developing countries must make real improvements. First, governments and companies should raise wages for talented specialists and reward people based on real performance rather than personal connections. Second, investing in modern laboratories, start-up funds, and clean living environments will attract overseas graduates to return and contribute to their homeland.\n\nIn conclusion, fair pay, modern workplaces, and merit-based promotion are essential to turn brain drain into brain gain.",
+      "b2": "The emigration of highly educated professionals—commonly termed \"brain drain\"—deprives developing nations of the doctors, researchers, and engineers vital for modernization. While economic and professional disparities drive this outflow, targeted domestic reforms can successfully retain and attract talent.\n\nSkilled graduates rarely leave solely out of lack of patriotism; rather, they respond to structural gaps. Wealthier countries offer substantially higher remuneration, state-of-the-art research facilities, and transparent career ladders. Conversely, emerging economies often struggle with underfunded laboratories, rigid bureaucracy, and limited avenues for cutting-edge innovation, leaving ambitious specialists feeling undervalued.\n\nReversing talent flight requires addressing both financial and institutional barriers. Governments should allocate greater funding to universities and technology hubs while fostering meritocratic hiring practices where ability outweighs connections. Offering tax incentives, research grants, and startup support to returning expatriates can also transform overseas experience into domestic progress, enabling nations to benefit from global networks without losing core human capital.\n\nIn summary, fair compensation and transparent opportunities for growth remain the strongest magnets for keeping bright minds at home."
+    },
+    "vocabulary": [
+      {
+        "word": "brain drain",
+        "level": "B2",
+        "meaningVi": "tình trạng chảy máu chất xám"
+      },
+      {
+        "word": "meritocratic hiring",
+        "level": "B2",
+        "meaningVi": "tuyển dụng công bằng dựa trên năng lực"
+      },
+      {
+        "word": "career ladder",
+        "level": "B2",
+        "meaningVi": "lộ trình thăng tiến nghề nghiệp"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Youth Crime",
+    "titleVi": "Đề 21: Tội phạm vị thành niên — Nguyên nhân & Giải pháp",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "In many cities, crime rates among young people have increased. What are the causes of youth crime, and what measures can reduce it?",
+    "requirementVi": "Phân tích nguyên nhân (thiếu quan tâm gia đình, bạn bè xấu, bạo lực trên mạng, thất nghiệp) và giải pháp (giáo dục sớm, hỗ trợ hướng nghiệp, câu lạc bộ cộng đồng).",
+    "outlineVi": [
+      "Mở bài: Tình trạng thanh thiếu niên phạm pháp gây lo ngại xã hội.",
+      "Thân bài 1 (Nguyên nhân): Thiếu sự kèm cặp của cha mẹ, ảnh hưởng môi trường xấu và thiếu việc làm.",
+      "Thân bài 2 (Giải pháp): Gia đình quan tâm tâm lý trẻ; trường học và xã hội tạo sân chơi thể thao, dạy nghề.",
+      "Kết bài: Giáo dục và cơ hội việc làm hiệu quả hơn trừng phạt đơn thuần."
+    ],
+    "replacementPhrases": [
+      "youth crime = juvenile delinquency = offenses committed by young people",
+      "lack of parental supervision = weak family guidance",
+      "vocational support = job training programs"
+    ],
+    "samples": {
+      "b1": "Youth crime is becoming a worrying issue in many large cities today. Understanding the root causes of this problem helps communities choose effective ways to protect young people.\n\nThere are two main causes behind juvenile crime. First, many teenagers grow up without enough love or guidance from parents who are too busy working or arguing at home. Feeling lonely, these youths easily join bad peer groups or copy violent behavior from movies and social media. Second, dropping out of school early leaves teenagers without job skills, so some turn to stealing or fighting out of boredom and poverty.\n\nTo reduce youth crime, prevention is better than harsh punishment. Parents should spend more quality time listening to their children and monitoring their friendships. Meanwhile, local authorities and schools should build free sports centers and offer practical job training so struggling youths can earn an honest living and feel proud of themselves.\n\nIn conclusion, supportive families and constructive community programs are the strongest tools to keep young citizens away from crime.",
+      "b2": "Rising rates of juvenile delinquency in urban centers pose serious challenges to community safety and social cohesion. Rather than stemming from innate character flaws, youth crime typically reflects family instability and limited economic prospects—issues best tackled through early intervention.\n\nTwo interconnected factors fuel offending among adolescents. In fractured or economically stressed households, lack of consistent parental supervision often leaves teenagers vulnerable to negative peer pressure and online content glorifying violence. Compounding this vulnerability, school dropouts face bleak employment prospects; trapped in boredom and financial frustration, disadvantaged youths become easy targets for street gangs.\n\nAddressing this crisis demands constructive prevention alongside fair accountability. Expanding school counseling services helps identify troubled students before minor misbehavior escalates into serious offenses. Equally vital are community youth clubs, mentorship initiatives, and accessible vocational apprenticeships that channel restless energy into employable skills and self-respect.\n\nIn conclusion, investing in family support, mentorship, and realistic career pathways reduces youth crime far more sustainably than punitive measures alone."
+    },
+    "vocabulary": [
+      {
+        "word": "juvenile delinquency",
+        "level": "B2",
+        "meaningVi": "tội phạm vị thành niên"
+      },
+      {
+        "word": "parental supervision",
+        "level": "B2",
+        "meaningVi": "sự giám sát của phụ huynh"
+      },
+      {
+        "word": "early intervention",
+        "level": "B2",
+        "meaningVi": "can thiệp kịp thời từ sớm"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Traffic Congestion & Air Pollution",
+    "titleVi": "Đề 22: Ùn tắc giao thông & Ô nhiễm không khí đô thị",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Traffic congestion and air pollution are major problems in large cities. What are the causes, and what solutions should be taken?",
+    "requirementVi": "Chỉ ra nguyên nhân (quá nhiều xe cá nhân, hạ tầng chật hẹp, quy hoạch tập trung) và giải pháp (xe buýt điện/metro, giãn dân, khuyến khích xe đạp/đi chung xe).",
+    "outlineVi": [
+      "Mở bài: Kẹt xe và khói bụi là bài toán nan giải tại các siêu đô thị.",
+      "Thân bài 1 (Nguyên nhân): Bùng nổ xe cá nhân chạy xăng, đường nhỏ và tập trung trường học/công sở ở nội đô.",
+      "Thân bài 2 (Giải pháp): Phát triển tàu điện/xe buýt sạch, xây thêm làn đi bộ/xe đạp và áp dụng giờ làm linh hoạt.",
+      "Kết bài: Kết hợp hạ tầng xanh và thay đổi thói quen di chuyển của người dân."
+    ],
+    "replacementPhrases": [
+      "traffic congestion = urban gridlock",
+      "air pollution = toxic exhaust fumes",
+      "eco-friendly transport = green mobility options"
+    ],
+    "samples": {
+      "b1": "Almost every major city today suffers from severe traffic jams and dirty air. Because this issue harms both human health and business productivity, governments and citizens must act quickly.\n\nThe biggest cause of these twin problems is the rapid increase in private cars and motorbikes. Since public buses are often slow or crowded, most commuters prefer driving their own vehicles, which fill narrow streets and release huge amounts of exhaust smoke every morning. In addition, locating most offices, hospitals, and universities in the city center forces everyone to travel in the same direction at the same hour.\n\nTo solve this, authorities should build modern underground trains and clean electric buses so citizens have fast, comfortable alternatives. Encouraging companies to offer flexible working hours or remote workdays can also reduce rush-hour crowds. Finally, planting more roadside trees helps clean urban air naturally.\n\nIn conclusion, cleaner public transit and smarter city planning are essential to clear both our roads and our skies.",
+      "b2": "Chronic traffic gridlock and deteriorating air quality have become defining crises of modern metropolises. Rooted in car-centric commuting and concentrated urban zoning, these intertwined problems require decisive investment in green infrastructure and smarter planning.\n\nTwo structural factors explain why urban roads choke daily. Firstly, rapid income growth combined with inadequate mass transit has fueled an explosion of fossil-fuel vehicles, clogging streets while emitting high levels of fine particulate matter. Secondly, traditional city planning clusters universities, corporate towers, and government offices into narrow central districts, funneling millions of commuters into identical bottlenecks every morning.\n\nSustainable progress relies on both upgrading transit and dispersing demand. Expanding electric bus fleets, metro lines, and protected cycling lanes offers commuters dependable alternatives to private vehicles. Simultaneously, relocating major campuses to satellite towns and promoting hybrid work schedules flatten peak-hour traffic volumes. Introducing stricter emission standards and low-emission zones in city centers further accelerates cleaner air.\n\nIn sum, combining clean public mobility with decentralized urban design offers the clearest path toward breathable, navigable cities."
+    },
+    "vocabulary": [
+      {
+        "word": "urban gridlock",
+        "level": "B2",
+        "meaningVi": "tình trạng tê liệt giao thông đô thị"
+      },
+      {
+        "word": "exhaust fumes",
+        "level": "B1",
+        "meaningVi": "khí thải từ xe cộ"
+      },
+      {
+        "word": "satellite towns",
+        "level": "B2",
+        "meaningVi": "các đô thị vệ tinh"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Internet Addiction",
+    "titleVi": "Đề 23: Nghiện Internet ở thanh thiếu niên",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Many teenagers spend excessive amounts of time browsing the Internet every day. What problems does Internet addiction cause, and how can this issue be addressed?",
+    "requirementVi": "Phân tích hệ lụy của nghiện Internet (mất ngủ, sa sút học tập, cô lập xã hội) và giải pháp cân bằng kỹ thuật số (ứng dụng giới hạn giờ, thể thao, kết nối gia đình).",
+    "outlineVi": [
+      "Mở bài: Nghiện Internet trở thành vấn đề phổ biến trong giới trẻ.",
+      "Thân bài 1 (Hậu quả): Thức khuya ảnh hưởng học tập, ngại giao tiếp trực tiếp, dễ tiếp xúc nội dung độc hại.",
+      "Thân bài 2 (Giải pháp): Thiết lập khung giờ không thiết bị số, tham gia hoạt động ngoài trời và rèn kỹ năng tự kiểm soát.",
+      "Kết bài: Internet là công cụ hữu ích nếu biết kiểm soát thời lượng hợp lý."
+    ],
+    "replacementPhrases": [
+      "Internet addiction = compulsive online browsing",
+      "digital detox = screen-free periods",
+      "academic performance = school results"
+    ],
+    "samples": {
+      "b1": "Today, the Internet is essential for studying and entertainment, yet many teenagers spend nearly all their free time glued to smartphones. This addiction damages their health and school performance, so practical solutions are urgently needed.\n\nSpending excessive hours online causes clear problems. First, teenagers who scroll through videos until midnight fail to get enough sleep, making them tired and unable to concentrate in class the next morning. Second, online addiction reduces face-to-face time with parents and friends, sometimes causing anxiety or poor communication skills. Sitting still for hours also hurts posture and vision.\n\nFortunately, families and schools can improve the situation. Parents should set clear rules such as keeping phones out of bedrooms at night and creating screen-free family dinners. Schools can organize attractive sports clubs, music bands, and volunteer trips so students enjoy active offline hobbies.\n\nIn conclusion, healthy boundaries and exciting real-world activities help teenagers use the Internet wisely without letting it control their lives.",
+      "b2": "While the Internet provides unmatched access to information, compulsive browsing among teenagers has emerged as a widespread behavioral concern. Left unchecked, Internet addiction undermines sleep, academic focus, and mental resilience, requiring deliberate habits to restore balance.\n\nThe negative fallout is readily visible in classrooms and homes. Endless autoplay feeds are engineered to capture attention, keeping adolescents awake late into the night and impairing memory retention and morning alertness. Beyond academic decline, retreating into virtual worlds often replaces real-world emotional support, heightening feelings of loneliness and mood swings when disconnected.\n\nCombating digital dependency demands practical environmental changes rather than empty lectures. Families can adopt device-free zones during meals and establish charging stations outside bedrooms after ten p.m. At the same time, schools should teach digital self-regulation while expanding engaging extracurriculars—from team sports to community projects—that offer genuine fulfillment offline.\n\nIn short, pairing clear technological boundaries with rewarding real-life experiences enables youths to harness the Internet without surrendering their well-being."
+    },
+    "vocabulary": [
+      {
+        "word": "compulsive browsing",
+        "level": "B2",
+        "meaningVi": "lướt mạng mất kiểm soát"
+      },
+      {
+        "word": "screen-free zone",
+        "level": "B2",
+        "meaningVi": "khu vực/khung giờ không dùng màn hình"
+      },
+      {
+        "word": "concentrate in class",
+        "level": "B1",
+        "meaningVi": "tập trung nghe giảng trên lớp"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Stress in Modern Life",
+    "titleVi": "Đề 24: Áp lực cuộc sống hiện đại & Cách cân bằng",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "People today seem to suffer from more stress than previous generations. What are the main causes of modern stress, and what can individuals do to reduce it?",
+    "requirementVi": "Giải thích nguyên nhân gây căng thẳng hiện đại (công việc cạnh tranh, tin tức liên tục, áp lực tài chính) và giải pháp tự chăm sóc (thể thao, ngủ đủ, quản lý thời gian).",
+    "outlineVi": [
+      "Mở bài: Cuộc sống tiện nghi hơn nhưng mức độ căng thẳng tâm lý lại tăng cao.",
+      "Thân bài 1 (Nguyên nhân): Nhịp sống gấp gáp, kết nối công việc 24/7 qua điện thoại và áp lực chi tiêu.",
+      "Thân bài 2 (Giải pháp): Tập thể dục đều đặn, ngắt kết nối mạng buổi tối, sắp xếp ưu tiên công việc.",
+      "Kết bài: Chủ động bảo vệ sức khỏe tinh thần là chìa khóa sống chất lượng."
+    ],
+    "replacementPhrases": [
+      "modern stress = contemporary mental pressure",
+      "always connected = 24/7 digital availability",
+      "unwind = relax and recharge"
+    ],
+    "samples": {
+      "b1": "Even though modern technology makes chores easier, people today often feel more stressed than their grandparents did. Intense work competition and constant digital noise are key causes, yet simple daily habits can lower stress effectively.\n\nOne major source of pressure is demanding jobs and rising living costs. Workers worry about meeting strict deadlines, keeping up with fast changes, and earning enough money for housing and education. Moreover, smartphones allow bosses and clients to send messages at night and on weekends, so people rarely enjoy real rest.\n\nTo manage stress better, individuals should build healthy daily routines. Regular exercise such as jogging, swimming, or yoga releases tension and improves sleep quality. Equally important is turning off work notifications after dinner and spending time talking with loved ones or enjoying calm hobbies like gardening and reading.\n\nIn conclusion, setting clear rest boundaries and staying physically active allow modern workers to protect their peace of mind.",
+      "b2": "Despite remarkable gains in material comfort, contemporary adults report unprecedented levels of chronic stress. Driven by hyper-competitive workplaces and nonstop digital connectivity, modern pressure requires intentional lifestyle habits to prevent burnout.\n\nA central culprit is the erosion of natural rest. Unlike earlier generations whose workday ended upon leaving the factory or office, today’s employees remain tethered to work emails late into the evening. Combined with financial anxiety over housing and constant comparison with idealized lives on social media, the brain rarely receives uninterrupted recovery time.\n\nFortunately, individuals can adopt practical strategies to restore emotional equilibrium. Prioritizing regular aerobic exercise and seven to eight hours of consistent sleep directly regulates stress hormones. Just as vital is practicing time blocking—separating urgent tasks from trivial distractions—and enforcing digital downtime before bed. Sharing worries openly with trusted friends or seeking mindfulness habits also strengthens psychological resilience.\n\nIn summary, while external pressures persist, deliberate boundaries and active self-care enable people to navigate modern life calmly."
+    },
+    "vocabulary": [
+      {
+        "word": "chronic stress",
+        "level": "B2",
+        "meaningVi": "căng thẳng kéo dài"
+      },
+      {
+        "word": "digital downtime",
+        "level": "B2",
+        "meaningVi": "thời gian nghỉ ngơi rời xa thiết bị số"
+      },
+      {
+        "word": "peace of mind",
+        "level": "B1",
+        "meaningVi": "sự bình yên trong tâm trí"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Smoking Ban in Public",
+    "titleVi": "Đề 25: Cấm hút thuốc ở nơi công cộng",
+    "genre": "Opinion",
+    "prompt": "Many countries have banned smoking in public places such as restaurants, parks, and offices. To what extent do you agree or disagree with this policy?",
+    "requirementVi": "Nêu quan điểm ủng hộ mạnh mẽ lệnh cấm hút thuốc nơi công cộng nhằm bảo vệ sức khỏe người xung quanh (hút thuốc thụ động) và giữ môi trường sạch đẹp.",
+    "outlineVi": [
+      "Mở bài: Nêu chính sách cấm hút thuốc nơi công cộng; khẳng định hoàn toàn đồng tình.",
+      "Thân bài 1: Bảo vệ người không hút thuốc (trẻ em, người già, phụ nữ mang thai) khỏi khói thuốc thụ động.",
+      "Thân bài 2: Giảm rác thải đầu lọc, nguy cơ cháy nổ và khuyến khích người hút cai thuốc dần.",
+      "Kết bài: Quyền thở không khí sạch quan trọng hơn thói quen cá nhân nơi công cộng."
+    ],
+    "replacementPhrases": [
+      "public places = shared indoor and outdoor spaces",
+      "secondhand smoke = passive smoking",
+      "clean air = smoke-free environment"
+    ],
+    "samples": {
+      "b1": "In recent years, governments around the world have introduced strict laws against smoking in public spaces like offices, restaurants, and bus stops. I strongly agree with this policy because it protects everyone’s health and improves community spaces.\n\nThe strongest reason for banning public smoking is protecting non-smokers from dangerous secondhand smoke. It is unfair when children, pregnant women, and elderly citizens have to breathe toxic smoke while eating at a restaurant or waiting for a bus. Research clearly shows that passive smoking increases the risk of lung disease and heart problems even for people who never touch cigarettes.\n\nAdditionally, smoke-free laws keep streets and parks cleaner by reducing cigarette butts on the ground and lowering fire risks. Strict rules also encourage some smokers to smoke fewer cigarettes each day or even quit completely.\n\nIn conclusion, banning smoking in public places is a fair and necessary step to create healthier, cleaner cities for all citizens.",
+      "b2": "Prohibiting smoking in shared spaces such as restaurants, workplaces, and transit hubs has become standard public policy worldwide. I wholeheartedly support these bans because safeguarding collective health far outweighs the personal convenience of individual smokers.\n\nForemost, smoke-free legislation shields innocent bystanders from the well-documented hazards of passive smoking. In enclosed venues or crowded queues, non-smokers—including infants and asthma sufferers—have no choice but to inhale toxic chemicals unless clear legal boundaries exist. Guaranteeing clean air in public buildings is therefore a basic matter of public health justice.\n\nBeyond health protection, these bans yield broader benefits. Removing smoking from social venues gradually de-normalizes tobacco use among teenagers and motivates regular smokers to cut back or seek cessation programs. Moreover, public parks and sidewalks remain noticeably cleaner without discarded cigarette butts polluting drains and soil.\n\nIn conclusion, public smoking bans do not deny adults private choices at home; rather, they uphold everyone’s fundamental right to breathe safe, smoke-free air in community spaces."
+    },
+    "vocabulary": [
+      {
+        "word": "secondhand smoke",
+        "level": "B2",
+        "meaningVi": "khói thuốc thụ động"
+      },
+      {
+        "word": "smoke-free environment",
+        "level": "B2",
+        "meaningVi": "môi trường không khói thuốc"
+      },
+      {
+        "word": "quit smoking",
+        "level": "B1",
+        "meaningVi": "bỏ hút thuốc"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Sharing Housework Equally",
+    "titleVi": "Đề 26: Nam và Nữ chia sẻ việc nhà công bằng",
+    "genre": "Opinion",
+    "prompt": "In the past, women usually stayed home to do housework while men earned money. Today, both partners often work full-time. Should men and women share household chores equally? Give your opinion.",
+    "requirementVi": "Khẳng định vợ chồng cần chia sẻ việc nhà công bằng khi cả hai cùng đi làm để giảm gánh nặng cho phụ nữ, giữ hạnh phúc gia đình và làm gương tốt cho con.",
+    "outlineVi": [
+      "Mở bài: Vai trò giới đã thay đổi khi phụ nữ cũng đi làm toàn thời gian; đồng tình việc chia sẻ việc nhà.",
+      "Thân bài 1: Công bằng cho phụ nữ đang đi làm, tránh kiệt sức vì \"ca làm việc thứ hai\" ở nhà.",
+      "Thân bài 2: Gắn kết tình cảm vợ chồng và dạy con cái tinh thần bình đẳng, tự lập.",
+      "Kết bài: Gia đình hạnh phúc được xây từ sự tôn trọng và chung tay của cả hai."
+    ],
+    "replacementPhrases": [
+      "household chores = domestic duties = housework",
+      "share equally = divide fairly",
+      "gender equality = fairness between men and women"
+    ],
+    "samples": {
+      "b1": "In traditional families, men went out to earn money while women stayed home to cook and clean. Nowadays, most women also work full-time jobs, so I strongly believe men and women should share housework equally.\n\nFirst, sharing chores is simply fair. When both husband and wife work eight hours at an office and return home tired, expecting only the wife to wash dishes, cook dinner, and help children with homework is unfair and exhausting. Dividing tasks—for example, one person cooks while the other cleans the kitchen—gives both partners time to rest in the evening.\n\nSecond, working together at home creates a happier family atmosphere and teaches children great lessons. When sons and daughters see their father doing laundry or grocery shopping happily, they learn that caring for a home is everyone’s duty, not just a woman’s job.\n\nIn conclusion, equal sharing of housework protects women’s health, strengthens marriage, and builds a fairer next generation.",
+      "b2": "As dual-income households have become the modern norm, traditional divisions of domestic labor are increasingly outdated. I firmly believe that men and women should share household chores and childcare equally to sustain fairness and family harmony.\n\nPrimarily, equitable chore-sharing prevents working women from carrying an exhausting \"second shift.\" When both partners contribute full-time hours to paid employment, placing domestic upkeep exclusively on mothers breeds chronic fatigue and quiet resentment. Splitting daily routines—from meal preparation to school drop-offs—ensures both spouses enjoy genuine leisure and equal opportunities to advance professionally.\n\nFurthermore, collaborative parenting brings long-term relational and educational rewards. Couples who tackle chores as a team communicate more empathetically and experience lower marital conflict. Just as importantly, fathers who actively cook, clean, and nurture set an inspiring example for children, dismantling outdated gender stereotypes at home.\n\nIn conclusion, sharing domestic responsibilities is not a favor men do for women, but a fundamental partnership essential for thriving modern families."
+    },
+    "vocabulary": [
+      {
+        "word": "dual-income household",
+        "level": "B2",
+        "meaningVi": "gia đình có cả vợ và chồng cùng đi làm"
+      },
+      {
+        "word": "gender stereotypes",
+        "level": "B2",
+        "meaningVi": "định kiến giới"
+      },
+      {
+        "word": "household chores",
+        "level": "B1",
+        "meaningVi": "việc nhà"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Protecting Public Spaces",
+    "titleVi": "Đề 27: Bảo vệ Công viên & Không gian xanh đô thị",
+    "genre": "Opinion",
+    "prompt": "As cities grow, some people argue land should be used for housing and shopping malls rather than parks and green spaces. To what extent do you agree or disagree?",
+    "requirementVi": "Phản đối việc thu hẹp công viên lấy đất xây trung tâm thương mại; bảo vệ vai trò của không gian xanh với sức khỏe thể chất, tinh thần và điều hòa khí hậu đô thị.",
+    "outlineVi": [
+      "Mở bài: Tranh luận giữ công viên xanh hay xây chung cư/trung tâm mua sắm; không đồng tình hy sinh không gian xanh.",
+      "Thân bài 1: Công viên lọc bụi mịn, giảm hiệu ứng đảo nhiệt đô thị và thoát nước mưa.",
+      "Thân bài 2: Nơi người dân đi bộ tập thể dục miễn phí, gắn kết cộng đồng và thư giãn tinh thần.",
+      "Kết bài: Cần quy hoạch đô thị thông minh giữ mảng xanh song song nhà ở cao tầng."
+    ],
+    "replacementPhrases": [
+      "green spaces = public parks and gardens",
+      "urban heat = excessive city temperatures",
+      "community well-being = physical and mental health of citizens"
+    ],
+    "samples": {
+      "b1": "With growing urban populations, city planners often face tough choices about how to use limited land. While some people think building apartments and malls is more urgent than keeping parks, I strongly disagree because green spaces are vital for healthy cities.\n\nFirst of all, parks and trees protect the urban environment. Trees absorb dirty air, produce fresh oxygen, and provide cool shade during hot summers. Without green soil and grass, heavy rain also causes severe street flooding because concrete roads cannot absorb water.\n\nSecond, public parks improve citizens’ physical and mental health every day. Unlike expensive gyms or shopping centers, parks are free for everyone—elderly people walk safely, children play football, and stressed office workers relax among nature after long workdays.\n\nIn conclusion, cities certainly need new housing, yet sacrificing public parks would damage health and nature; building taller eco-friendly buildings while protecting parks is a much wiser path.",
+      "b2": "Escalating demand for urban housing and retail complexes has tempted some planners to convert public parks into commercial developments. I firmly disagree with sacrificing green spaces, as parks perform irreplaceable ecological and social functions that concrete buildings cannot provide.\n\nEnvironmentally, urban greenery serves as a city’s lungs and cooling system. Mature trees filter fine dust, absorb carbon dioxide, and combat the urban heat island effect, lowering summer temperatures by several degrees. Moreover, permeable park soil absorbs heavy storm runoff, helping prevent costly flash floods across densely paved districts.\n\nEqually crucial is the contribution of public spaces to equitable well-being. Unlike commercial malls that cater strictly to paying shoppers, parks offer inclusive spaces where citizens of every income bracket can exercise, socialize, and recover from mental fatigue free of charge.\n\nIn conclusion, housing shortages should be addressed through well-designed vertical buildings and revitalizing abandoned industrial zones—never by erasing the public green spaces that keep cities livable."
+    },
+    "vocabulary": [
+      {
+        "word": "urban heat island effect",
+        "level": "B2",
+        "meaningVi": "hiệu ứng đảo nhiệt đô thị"
+      },
+      {
+        "word": "inclusive spaces",
+        "level": "B2",
+        "meaningVi": "không gian mở dành cho mọi tầng lớp"
+      },
+      {
+        "word": "mental fatigue",
+        "level": "B2",
+        "meaningVi": "sự mệt mỏi tinh thần"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Online Privacy & Data Security",
+    "titleVi": "Đề 28: Bảo mật dữ liệu & Quyền riêng tư trực tuyến",
+    "genre": "Problem - Solution / Cause - Effect",
+    "prompt": "Nowadays, personal information is frequently collected by apps and websites. What risks does this create for users, and how can individuals and governments protect online privacy?",
+    "requirementVi": "Nêu rủi ro rò rỉ dữ liệu cá nhân (lừa đảo tài chính, theo dõi hành vi) và giải pháp (luật bảo vệ dữ liệu của nhà nước, người dùng cài mật khẩu mạnh và hạn chế cấp quyền ứng dụng).",
+    "outlineVi": [
+      "Mở bài: Dữ liệu cá nhân bị thu thập tràn lan trên mạng tạo ra nhiều rủi ro.",
+      "Thân bài 1 (Rủi ro): Lừa đảo ngân hàng, đánh cắp danh tính, làm phiền bởi quảng cáo và cuộc gọi rác.",
+      "Thân bài 2 (Giải pháp): Chính phủ phạt nặng đơn vị bán dữ liệu; người dùng dùng xác thực 2 lớp và kiểm soát quyền riêng tư.",
+      "Kết bài: Bảo vệ quyền riêng tư đòi hỏi cả luật pháp nghiêm minh và ý thức tự phòng vệ."
+    ],
+    "replacementPhrases": [
+      "personal information = private user data",
+      "online scams = cyber fraud",
+      "strict regulations = strong data protection laws"
+    ],
+    "samples": {
+      "b1": "Whenever we download free apps or shop online, websites ask for our phone numbers, locations, and bank details. This widespread collection of personal data brings dangerous risks, though both users and governments can take clear steps to stay safe.\n\nThe main danger of sharing too much data online is cybercrime. If hackers steal personal details from weak websites, they can empty bank accounts, pretend to be someone else, or send clever scam messages to friends and relatives. Even without hackers, companies often sell phone numbers to telemarketers, causing endless spam calls every day.\n\nTo solve this problem, governments must pass strong privacy laws that punish companies for selling user data without clear permission. Meanwhile, individual users should use strong passwords, turn on two-step verification, and stop clicking strange links or giving unnecessary permissions to free mobile games.\n\nIn conclusion, strict legal rules combined with careful personal habits are essential to protect our privacy in the digital age.",
+      "b2": "Every click, location check-in, and online purchase leaves behind a detailed digital trail harvested by commercial platforms. While data collection personalizes services, it exposes citizens to severe privacy and financial threats that require both regulatory oversight and smarter user habits.\n\nThe primary risks range from everyday annoyance to devastating fraud. Aggregated databases make attractive targets for cybercriminals; once leaked, sensitive details such as national ID numbers and banking credentials enable identity theft and sophisticated phishing scams. Furthermore, unchecked tracking allows corporations to manipulate consumer choices silently through hyper-targeted advertising.\n\nSafeguarding online privacy calls for shared accountability. Governments should enact rigorous data-protection legislation requiring explicit user consent, minimal data retention, and heavy fines for negligent companies. Concurrently, individuals must practice basic cyber hygiene—enabling two-factor authentication, reviewing app permissions regularly, and avoiding public Wi-Fi for sensitive transactions.\n\nIn summary, robust legal safeguards paired with cautious digital literacy provide the strongest defense for personal privacy online."
+    },
+    "vocabulary": [
+      {
+        "word": "identity theft",
+        "level": "B2",
+        "meaningVi": "hành vi đánh cắp danh tính"
+      },
+      {
+        "word": "two-factor authentication",
+        "level": "B2",
+        "meaningVi": "xác thực bảo mật hai lớp"
+      },
+      {
+        "word": "cybercrime",
+        "level": "B1",
+        "meaningVi": "tội phạm mạng"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Soft Skills vs Academic Knowledge",
+    "titleVi": "Đề 29: Kỹ năng mềm hay Kiến thức chuyên môn đại học",
+    "genre": "Discussion",
+    "prompt": "Some employers think soft skills like teamwork and communication are more important than academic grades when hiring graduates. Discuss both views and give your opinion.",
+    "requirementVi": "Thảo luận vai trò của bằng cấp/điểm số chuyên môn và kỹ năng mềm (giao tiếp, làm việc nhóm, giải quyết vấn đề) khi tuyển dụng sinh viên mới ra trường.",
+    "outlineVi": [
+      "Mở bài: Nhà tuyển dụng ngày càng chú trọng kỹ năng mềm bên cạnh điểm số.",
+      "Thân bài 1: Giá trị của kiến thức chuyên môn và điểm GPA tốt (nền tảng kỹ thuật, chứng minh sự chăm chỉ).",
+      "Thân bài 2: Tầm quan trọng của kỹ năng mềm (phối hợp đồng đội, thuyết phục khách hàng, thích nghi nhanh).",
+      "Kết bài: Kiến thức chuyên môn mở cánh cửa phỏng vấn, còn kỹ năng mềm giúp tiến xa trong sự nghiệp."
+    ],
+    "replacementPhrases": [
+      "soft skills = interpersonal abilities = communication and teamwork",
+      "academic grades = university GPA = theoretical knowledge",
+      "workplace readiness = employability"
+    ],
+    "samples": {
+      "b1": "When hiring recent university graduates, companies look at both exam scores and personality skills. Some managers argue soft skills matter more than grades, while others still value strong academic knowledge. I believe both are essential for career success.\n\nOn the one hand, good grades prove that a student possesses solid technical knowledge and works hard. For specialized fields like medicine, accounting, or civil engineering, companies cannot hire someone who lacks accurate theoretical understanding. High academic scores also show strong discipline and respect for deadlines.\n\nOn the other hand, modern workplaces rarely let employees work completely alone. Teamwork, clear communication, time management, and problem-solving help new staff adapt quickly, handle difficult clients calmly, and cooperate smoothly with colleagues. A brilliant graduate who cannot listen or work in a team often struggles in real companies.\n\nIn conclusion, academic knowledge helps graduates pass initial job tests, yet soft skills determine how fast they grow and lead within an organization.",
+      "b2": "The debate over whether employers should prioritize interpersonal soft skills or academic grades reflects shifting demands in modern workplaces. Although theoretical competence remains foundational for technical roles, I believe soft skills ultimately distinguish high-performing professionals.\n\nSupporters of prioritizing academic transcripts make a valid case. Strong grades demonstrate intellectual rigor, perseverance, and mastery of specialized subject matter—non-negotiable qualities in professions like pharmacy, structural engineering, or corporate law where errors carry serious consequences.\n\nNonetheless, technical knowledge ages quickly in fast-evolving industries, whereas soft skills remain universally transferable. Today’s projects typically rely on cross-functional teams; employees who communicate clearly, manage conflicts constructively, and adapt under pressure amplify the productivity of everyone around them. Conversely, technically gifted staff who resist feedback or struggle to collaborate often create workplace bottlenecks.\n\nUltimately, academic grades serve as a reliable gateway into a profession, yet well-honed soft skills remain the true engine of long-term leadership and workplace success."
+    },
+    "vocabulary": [
+      {
+        "word": "soft skills",
+        "level": "B1",
+        "meaningVi": "kỹ năng mềm"
+      },
+      {
+        "word": "transferable skills",
+        "level": "B2",
+        "meaningVi": "kỹ năng có thể áp dụng linh hoạt nhiều ngành"
+      },
+      {
+        "word": "intellectual rigor",
+        "level": "B2",
+        "meaningVi": "sự nghiêm túc, chặt chẽ trong tư duy học thuật"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Multitasking at Work and Study",
+    "titleVi": "Đề 30: Làm nhiều việc cùng lúc (Multitasking)",
+    "genre": "Opinion",
+    "prompt": "Many students and workers try to do several tasks at the same time—such as studying while checking messages or attending meetings while answering emails. Do you think multitasking improves productivity or reduces quality?",
+    "requirementVi": "Phân tích thói quen đa nhiệm (multitasking): cảm giác làm được nhiều việc nhanh hơn vs thực tế dễ mất tập trung, mắc lỗi sai và mệt mỏi trí óc; nêu rõ quan điểm.",
+    "outlineVi": [
+      "Mở bài: Giới thiệu thói quen làm nhiều việc cùng lúc trong thời đại số; nêu quan điểm việc này làm giảm chất lượng công việc.",
+      "Thân bài 1: Lý do nhiều người nghĩ đa nhiệm tốt (xử lý việc vặt nhanh, đối phó lịch trình bận rộn).",
+      "Thân bài 2: Tác hại thực tế (chia nhỏ sự chú ý, dễ mắc lỗi, tốn thời gian chuyển mạch não bộ).",
+      "Kết bài: Khuyên tập trung làm dứt điểm từng việc (single-tasking) để đạt hiệu suất cao nhất."
+    ],
+    "replacementPhrases": [
+      "multitasking = juggling several tasks simultaneously",
+      "single-tasking = focused concentration on one task",
+      "reduce quality = lead to careless errors"
+    ],
+    "samples": {
+      "b1": "In today’s fast-moving world, many students and office workers regularly try to do two or three things at once, such as writing an assignment while chatting online. Although multitasking feels busy and productive, I believe it actually lowers work quality and wastes time.\n\nSome people think juggling several tasks saves hours in a tight schedule. For simple, automatic habits—like listening to a podcast while folding laundry or walking—doing two things together works fine and makes boring chores more enjoyable.\n\nHowever, when tasks require serious thinking, switching rapidly between screens harms concentration. Every time a student stops reading a textbook to reply to a text message, their brain needs extra minutes to refocus. As a result, homework takes longer to finish and contains more careless spelling or calculation mistakes. Workers who answer emails during meetings also miss key details from colleagues.\n\nIn conclusion, focusing on one important task at a time—and checking messages later during breaks—produces better results and less mental tiredness.",
+      "b2": "Surrounded by smartphones and multiple browser tabs, modern students and professionals increasingly treat multitasking as a badge of efficiency. Despite its superficial appeal, I firmly believe that attempting to perform demanding cognitive tasks simultaneously undermines both productivity and quality.\n\nAdmittedly, pairing a mindless physical routine with passive audio—such as listening to news while jogging—harmlessly maximizes spare minutes. However, true intellectual multitasking is largely a myth; rather than processing two complex problems concurrently, the human brain rapidly toggles attention back and forth. Each switch incurs a subtle cognitive cost, fragmenting deep concentration and increasing careless errors in writing, analysis, and decision-making.\n\nMoreover, habitual multitasking elevates mental fatigue. Splitting attention across chat alerts, spreadsheets, and live meetings leaves workers feeling perpetually busy yet oddly unproductive by day’s end.\n\nIn conclusion, adopting deliberate single-tasking—silencing notifications during focused blocks of work—delivers noticeably higher quality outcomes in far less time."
+    },
+    "vocabulary": [
+      {
+        "word": "multitasking",
+        "level": "B2",
+        "meaningVi": "làm nhiều việc cùng một lúc"
+      },
+      {
+        "word": "deep concentration",
+        "level": "B2",
+        "meaningVi": "sự tập trung sâu"
+      },
+      {
+        "word": "careless mistakes",
+        "level": "B1",
+        "meaningVi": "những lỗi sai bất cẩn"
+      }
+    ]
+  }
+]

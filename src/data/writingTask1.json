@@ -1,0 +1,290 @@
+[
+  {
+    "id": "wt1-1",
+    "code": "Task 1 · Đề 01",
+    "style": "Informal",
+    "title": "Inviting a Friend to Visit Your Hometown",
+    "titleVi": "Thư thân mật: Mời bạn nước ngoài về thăm quê hương",
+    "prompt": "You received an email from your English friend, Sarah, who is planning to visit Vietnam next month. She wants to know about the best time to visit your hometown, what places she should see, and what kind of food she must try. Write an email responding to Sarah (at least 120 words).",
+    "requirementVi": "Viết email thân mật (tối thiểu 120 từ) trả lời cả 3 câu hỏi của Sarah: thời điểm đẹp nhất, địa điểm tham quan và món ăn nên thử.",
+    "outlineVi": [
+      "Mở thư thân mật, bày tỏ niềm vui khi biết Sarah sắp sang Việt Nam.",
+      "Gợi ý thời gian lý tưởng nhất (thời tiết dễ chịu, ít mưa).",
+      "Đề xuất 2 địa điểm nổi bật và các món ăn đặc sản địa phương.",
+      "Kết thư thân thiện, đề nghị đón ở sân bay và hẹn sớm gặp lại."
+    ],
+    "samples": {
+      "b1": "Dear Sarah,\n\nI was so happy to hear that you are planning to visit Vietnam next month! It will be wonderful to finally show you around my hometown, Da Nang.\n\nThe weather next month is actually ideal because it is sunny and dry, without heavy rain, so you can easily go sightseeing. When you arrive, you should definitely visit Ba Na Hills for the famous Golden Bridge and relax at My Khe Beach in the afternoon. I also recommend taking a short trip to Hoi An Ancient Town in the evening to see the colorful lanterns.\n\nFor food, you must try Mi Quang noodles and fresh grilled seafood near the beach. They are delicious and very affordable.\n\nLet me know your flight details so I can pick you up at the airport.\n\nBest wishes,\nMinh",
+      "b2": "Hi Sarah,\n\nWhat fantastic news! I was thrilled to read your email and learn that you will be visiting Vietnam next month. You are always welcome in my hometown, Da Nang, and I cannot wait to be your local guide.\n\nIn fact, next month happens to be one of the finest seasons to visit because the coastal breeze keeps temperatures pleasant and skies remain mostly clear. During your stay, you simply cannot miss My Khe Beach at sunrise and a half-day excursion to Marble Mountains. I would also love to take you to nearby Hoi An Ancient Town, whose lantern-lit streets feel magical at night.\n\nWhen it comes to local cuisine, make sure you try a steaming bowl of Mi Quang and crispy Vietnamese pancakes, known as Banh Xeo—both bursting with fresh herbs.\n\nPlease send me your flight schedule soon so I can arrange everything for your arrival.\n\nWarmly,\nMinh"
+    },
+    "vocabulary": [
+      {
+        "word": "go sightseeing",
+        "level": "B1",
+        "meaningVi": "đi ngắm cảnh"
+      },
+      {
+        "word": "lantern-lit streets",
+        "level": "B2",
+        "meaningVi": "những con phố rực rỡ đèn lồng"
+      },
+      {
+        "word": "half-day excursion",
+        "level": "B2",
+        "meaningVi": "chuyến tham quan nửa ngày"
+      }
+    ]
+  },
+  {
+    "id": "wt1-2",
+    "code": "Task 1 · Đề 02",
+    "style": "Formal",
+    "title": "Letter of Complaint about a Defective Laptop",
+    "titleVi": "Thư trang trọng: Khiếu nại sản phẩm lỗi kỹ thuật",
+    "prompt": "Last week you bought a laptop from an online electronics store, but after two days the battery stopped charging and the screen started flickering. Write a formal letter to the Customer Service Manager explaining the problem, stating what you have tried, and requesting a replacement or full refund (at least 120 words).",
+    "requirementVi": "Viết thư trang trọng (tối thiểu 120 từ) gửi Trưởng phòng CSKH nêu rõ mã đơn, mô tả lỗi, cách đã tự kiểm tra và yêu cầu đổi mới hoặc hoàn tiền.",
+    "outlineVi": [
+      "Nêu rõ mục đích viết thư, ngày mua và mã đơn hàng.",
+      "Mô tả chi tiết hai lỗi phát sinh chỉ sau 2 ngày sử dụng.",
+      "Nêu các bước đã kiểm tra (đổi ổ cắm, cập nhật phần mềm) nhưng không khắc phục được.",
+      "Đề xuất hướng giải quyết rõ ràng (đổi máy mới trong 7 ngày hoặc hoàn tiền đầy đủ)."
+    ],
+    "samples": {
+      "b1": "Dear Sir or Madam,\n\nI am writing to complain about a laptop (Order #VN4821) that I purchased from your online store last Monday, May 12.\n\nUnfortunately, only two days after delivery, the device developed two serious problems. First, the battery completely stopped charging even when plugged in for several hours. Second, the screen started flickering constantly, making it impossible for me to work.\n\nI checked the power cable, tried different wall sockets, and restarted the laptop several times, yet the issues remained. Because the laptop is still under your 14-day return policy, I would like to request either a brand-new replacement or a full refund as soon as possible.\n\nI have attached my receipt and warranty card. Please contact me at 0905-123-456 to arrange the return.\n\nYours faithfully,\nNguyen Hoang Nam",
+      "b2": "Dear Customer Service Manager,\n\nI am writing to formally express my dissatisfaction regarding a laptop (Order #VN4821) purchased through your online store on May 12.\n\nAlthough the parcel arrived promptly, the product became unusable within forty-eight hours. Specifically, the battery fails to hold any charge regardless of the outlet used, while the display flickers continuously during operation. Before reaching out, I verified that the adapter was securely connected and updated the system drivers; however, neither step resolved these defects.\n\nGiven that the laptop is brand new and covered under your fourteen-day guarantee, I kindly request a full replacement unit or, failing that, a complete refund to my original payment method within five working days.\n\nPlease find the invoice and warranty certificate attached. I look forward to your prompt reply.\n\nYours sincerely,\nNguyen Hoang Nam"
+    },
+    "vocabulary": [
+      {
+        "word": "express dissatisfaction",
+        "level": "B2",
+        "meaningVi": "bày tỏ sự không hài lòng"
+      },
+      {
+        "word": "full refund",
+        "level": "B1",
+        "meaningVi": "hoàn tiền toàn bộ"
+      },
+      {
+        "word": "prompt reply",
+        "level": "B2",
+        "meaningVi": "phản hồi nhanh chóng"
+      }
+    ]
+  },
+  {
+    "id": "wt1-3",
+    "code": "Task 1 · Đề 03",
+    "style": "Formal",
+    "title": "Applying for a Part-Time Library Assistant Position",
+    "titleVi": "Thư trang trọng: Ứng tuyển vị trí trợ lý thư viện bán thời gian",
+    "prompt": "Your university library is looking for a part-time student assistant for the upcoming semester. Write a formal application letter to the Head Librarian stating why you are interested, describing your relevant skills and experience, and mentioning your available working hours (at least 120 words).",
+    "requirementVi": "Viết thư xin việc trang trọng (tối thiểu 120 từ) trình bày lý do ứng tuyển, kỹ năng phù hợp và khung giờ có thể làm việc.",
+    "outlineVi": [
+      "Nêu rõ vị trí ứng tuyển và nguồn biết tin tuyển dụng.",
+      "Trình bày sự yêu thích môi trường sách vở, kỹ năng tin học và hỗ trợ sinh viên.",
+      "Nêu rõ lịch học linh hoạt, sẵn sàng làm ca chiều và sáng cuối tuần.",
+      "Đính kèm CV và bày tỏ mong muốn được phỏng vấn."
+    ],
+    "samples": {
+      "b1": "Dear Head Librarian,\n\nI am writing to apply for the part-time Student Library Assistant position advertised on our university notice board for the upcoming semester.\n\nI am a second-year student majoring in English, and I spend a lot of time studying in the library every week. Because I enjoy reading and keeping things well organized, I would love to help keep our library clean and helpful for all students. Last year, I volunteered at my high school library, where I sorted books and helped younger students find study materials. I also have good computer skills and can use Excel and library search tools easily.\n\nI am free every afternoon from Monday to Friday and all day on Saturdays. Thank you for considering my application, and I hope to attend an interview soon.\n\nYours sincerely,\nTran Thu Ha",
+      "b2": "Dear Head Librarian,\n\nI am writing to express my keen interest in the part-time Student Library Assistant role recently announced on the university portal for the upcoming academic term.\n\nAs a sophomore majoring in Business English, I am deeply familiar with the library’s layout and digital catalog. During high school, I served for twelve months as a volunteer library helper, gaining hands-on experience in shelving returned volumes, assisting peers with database searches, and maintaining a quiet study atmosphere. In addition, I am detail-oriented, proficient in Microsoft Office, and comfortable communicating politely with both students and faculty members.\n\nSince my classes take place exclusively in the mornings, I am available to work weekday afternoons as well as Saturday shifts. I have attached my CV for your review and would welcome the opportunity to discuss my suitability in an interview.\n\nYours sincerely,\nTran Thu Ha"
+    },
+    "vocabulary": [
+      {
+        "word": "detail-oriented",
+        "level": "B2",
+        "meaningVi": "tỉ mỉ, chú trọng chi tiết"
+      },
+      {
+        "word": "hands-on experience",
+        "level": "B2",
+        "meaningVi": "kinh nghiệm thực tế"
+      },
+      {
+        "word": "volunteer",
+        "level": "B1",
+        "meaningVi": "làm tình nguyện viên"
+      }
+    ]
+  },
+  {
+    "id": "wt1-4",
+    "code": "Task 1 · Đề 04",
+    "style": "Informal",
+    "title": "Apologizing for Missing a Friend’s Birthday Party",
+    "titleVi": "Thư thân mật: Xin lỗi bạn vì không thể dự tiệc sinh nhật",
+    "prompt": "You could not attend your close friend Lan’s birthday party last weekend because of an unexpected family matter. Write an email to Lan to apologize, explain what happened, and suggest meeting up this weekend to celebrate together (at least 120 words).",
+    "requirementVi": "Viết email thân mật (tối thiểu 120 từ) xin lỗi chân thành, giải thích lý do gia đình đột xuất và hẹn gặp bù cuối tuần này.",
+    "outlineVi": [
+      "Gửi lời chúc mừng sinh nhật muộn và xin lỗi vì vắng mặt.",
+      "Giải thích lý do bất khả kháng (người thân nhập viện/chuyện gia đình gấp).",
+      "Hỏi thăm buổi tiệc hôm trước có vui không.",
+      "Mời bạn đi cà phê hoặc ăn tối cuối tuần này để tặng quà."
+    ],
+    "samples": {
+      "b1": "Dear Lan,\n\nHappy belated birthday! I am truly sorry that I could not come to your birthday party last Saturday evening.\n\nEverything happened so suddenly. On Saturday afternoon, my grandmother fell in the kitchen and had to go to the hospital for a check-up. My parents were away on a business trip, so I had to stay with her until late at night. Fortunately, she is feeling much better now and has already returned home.\n\nI heard from Mai that your party was really fun and everyone loved the karaoke! I feel bad that I missed it. Are you free this Sunday afternoon? I would love to treat you to coffee and cake at our favorite cafe and give you your birthday gift in person.\n\nPlease text me when you are available!\n\nLove,\nLinh",
+      "b2": "Hi Lan,\n\nFirst of all, happy belated birthday! I am writing to apologize sincerely for missing your birthday celebration last Saturday.\n\nI had been looking forward to your party all week, so it was really frustrating when an unexpected family emergency came up. Right before I got ready to leave, my younger brother came down with a high fever, and since my parents were out of town, I had to take him to the clinic and look after him all evening. Thankfully, it was just a mild viral infection and he has fully recovered now.\n\nI saw the photos on social media—everyone looked amazing! To make it up to you, could I take you out for brunch or coffee this Sunday? I also have a small present waiting for you.\n\nLet me know what time suits you best!\n\nWarmly,\nLinh"
+    },
+    "vocabulary": [
+      {
+        "word": "family emergency",
+        "level": "B2",
+        "meaningVi": "việc gia đình khẩn cấp"
+      },
+      {
+        "word": "make it up to someone",
+        "level": "B2",
+        "meaningVi": "bù đắp cho ai đó"
+      },
+      {
+        "word": "in person",
+        "level": "B1",
+        "meaningVi": "trực tiếp gặp mặt"
+      }
+    ]
+  },
+  {
+    "id": "wt1-5",
+    "code": "Task 1 · Đề 05",
+    "style": "Formal",
+    "title": "Requesting Information about an English Course",
+    "titleVi": "Thư trang trọng: Hỏi thông tin về khóa học tiếng Anh",
+    "prompt": "You are planning to take an intensive VSTEP preparation course at an English center next month. Write a formal email to the Course Coordinator asking about class schedules, tuition fees and discounts, and whether placement tests are included (at least 120 words).",
+    "requirementVi": "Viết email trang trọng (tối thiểu 120 từ) hỏi rõ lịch học buổi tối/cuối tuần, học phí/ưu đãi sinh viên và bài kiểm tra xếp lớp.",
+    "outlineVi": [
+      "Nêu mục đích email và mục tiêu thi chứng chỉ VSTEP B2.",
+      "Hỏi thông tin cụ thể về lịch khai giảng và ca học ngoài giờ hành chính.",
+      "Hỏi mức học phí trọn khóa và ưu đãi cho sinh viên đăng ký sớm.",
+      "Hỏi quy trình làm bài kiểm tra đầu vào miễn phí."
+    ],
+    "samples": {
+      "b1": "Dear Course Coordinator,\n\nI am writing to ask for some information about your VSTEP B2 preparation course starting next month. I am currently a final-year university student, and I need to get a B2 certificate before graduation.\n\nFirst, could you please tell me the class schedule? Because I have university classes during the day, I am looking for an evening class or a weekend course. Second, I would like to know the total tuition fee for the whole course and whether you offer any discounts for university students. Finally, is there a placement test before joining the class so I know my current level?\n\nThank you very much for your time and help. I look forward to hearing from you soon.\n\nYours faithfully,\nLe Minh Quan",
+      "b2": "Dear Course Coordinator,\n\nI am writing to inquire about the intensive VSTEP B2 preparation program scheduled to open next month at your language center. As a senior undergraduate preparing for graduation requirements, I am eager to enroll in a structured course that targets both academic writing and speaking fluency.\n\nCould you kindly provide details regarding the available timetables? Due to my daytime internship, I would prefer evening sessions or weekend classes. Furthermore, I would appreciate information about the full tuition fee, study material costs, and any early-bird or student discounts currently offered. Lastly, please let me know whether prospective learners are required to take a diagnostic placement test prior to registration, and how I can book a slot.\n\nThank you for your assistance. I look forward to your reply.\n\nYours sincerely,\nLe Minh Quan"
+    },
+    "vocabulary": [
+      {
+        "word": "tuition fee",
+        "level": "B1",
+        "meaningVi": "học phí"
+      },
+      {
+        "word": "placement test",
+        "level": "B2",
+        "meaningVi": "bài kiểm tra xếp lớp đầu vào"
+      },
+      {
+        "word": "inquire about",
+        "level": "B2",
+        "meaningVi": "hỏi thăm thông tin về"
+      }
+    ]
+  },
+  {
+    "id": "wt1-6",
+    "code": "Task 1 · Đề 06",
+    "style": "Informal",
+    "title": "Giving Advice to a Friend Moving to a New City",
+    "titleVi": "Thư thân mật: Khuyên bạn chuyển đến thành phố mới học tập",
+    "prompt": "Your friend Tom has just been accepted into a university in Ho Chi Minh City and feels nervous about moving there alone. Write an email to congratulate him, share tips on finding accommodation and getting around, and suggest ways to make new friends (at least 120 words).",
+    "requirementVi": "Viết email thân mật (tối thiểu 120 từ) chúc mừng bạn đỗ đại học, chia sẻ kinh nghiệm thuê trọ, đi lại và kết bạn mới.",
+    "outlineVi": [
+      "Chúc mừng bạn đỗ đại học và động viên đừng quá lo lắng.",
+      "Khuyên cách tìm phòng trọ an toàn gần trường/tuyến xe buýt.",
+      "Gợi ý phương tiện đi lại tiết kiệm (xe buýt, ứng dụng đặt xe).",
+      "Khuyên tham gia câu lạc bộ sinh viên để nhanh chóng có bạn mới."
+    ],
+    "samples": {
+      "b1": "Dear Tom,\n\nCongratulations on passing the entrance exam to your university in Ho Chi Minh City! I am so proud of you. It is totally normal to feel a bit nervous about living far from home, so let me share a few simple tips with you.\n\nFirst, for accommodation, you should try to stay in the university dormitory for your first semester because it is safe, cheap, and close to classrooms. If you rent a room outside, pick a place near a bus stop. Second, the city traffic is very busy, so using public buses or motorbike taxis through apps is much easier at first. Finally, do not stay in your room all day! Join an English club or a sports team at school so you can meet friendly people quickly.\n\nCall me whenever you arrive—I will take you out for pho!\n\nBest,\nHuy",
+      "b2": "Hi Tom,\n\nHuge congratulations on getting accepted into your dream university in Ho Chi Minh City! Moving to a bustling metropolis on your own can definitely feel intimidating at first, yet I know you will settle in faster than you expect.\n\nRegarding accommodation, I strongly recommend applying for a spot in the campus dormitory or sharing a flat with fellow freshmen nearby, as both options keep living expenses reasonable and eliminate long commutes. When it comes to getting around, downloading a ride-hailing app and learning the main bus routes will save you plenty of stress during rush hour. Most importantly, make an effort to join student clubs or volunteer groups during orientation week—that is honestly the easiest way to build a supportive circle of friends.\n\nDrop me a message once you land so we can grab coffee together!\n\nCheers,\nHuy"
+    },
+    "vocabulary": [
+      {
+        "word": "settle in",
+        "level": "B2",
+        "meaningVi": "ổn định cuộc sống ở nơi mới"
+      },
+      {
+        "word": "rush hour",
+        "level": "B1",
+        "meaningVi": "giờ cao điểm"
+      },
+      {
+        "word": "supportive circle of friends",
+        "level": "B2",
+        "meaningVi": "nhóm bạn bè sẵn sàng giúp đỡ"
+      }
+    ]
+  },
+  {
+    "id": "wt1-7",
+    "code": "Task 1 · Đề 07",
+    "style": "Formal",
+    "title": "Giving Feedback and Suggestions to a Hotel Manager",
+    "titleVi": "Thư trang trọng: Góp ý dịch vụ khách sạn sau kỳ nghỉ",
+    "prompt": "You recently stayed at a hotel for three nights. While the staff were helpful, you experienced problems with noisy air-conditioning and slow Wi-Fi. Write a letter to the Hotel Manager praising the good aspects, reporting the issues, and suggesting improvements (at least 120 words).",
+    "requirementVi": "Viết thư trang trọng (tối thiểu 120 từ) khen ngợi thái độ nhân viên, phản ánh tiếng ồn điều hòa và mạng Wi-Fi chậm, đồng thời đề xuất cải thiện.",
+    "outlineVi": [
+      "Nêu thời gian lưu trú và số phòng.",
+      "Khen ngợi sự nhiệt tình của lễ tân và bữa sáng ngon miệng.",
+      "Phản ánh khách quan hai vấn đề: máy lạnh ồn ban đêm và Wi-Fi yếu.",
+      "Đề xuất bảo trì thiết bị định kỳ để phục vụ khách công tác tốt hơn."
+    ],
+    "samples": {
+      "b1": "Dear Hotel Manager,\n\nI am writing to give feedback about my three-night stay in Room 408 at your hotel from June 5 to June 8.\n\nFirst of all, I would like to thank your staff for their friendly and helpful service. The receptionists always smiled and answered my questions politely, and the breakfast buffet was fresh and tasty.\n\nHowever, I had two uncomfortable problems during my stay. The air-conditioner in my room made a loud noise all night, which made it hard for me to sleep well. Also, the Wi-Fi connection in Room 408 was very slow, so I could not join my online work meetings smoothly.\n\nI suggest that your team check and repair old air-conditioners regularly and upgrade the Wi-Fi signal on the fourth floor. I hope my feedback helps your hotel become even better.\n\nYours sincerely,\nPham Anh Tuan",
+      "b2": "Dear Hotel Manager,\n\nI am writing to share constructive feedback regarding my recent three-night stay in Room 408 at your property from June 5 to June 8.\n\nOn a positive note, I was thoroughly impressed by the professionalism and warmth of your front-desk team, as well as the wide variety of dishes offered at the morning buffet. Their hospitality truly made me feel welcome.\n\nNevertheless, two technical issues slightly affected the quality of my stay. Firstly, the air-conditioning unit in my room rattled loudly throughout the night, interrupting my sleep. Secondly, the wireless internet connection was consistently unstable, preventing me from conducting essential video conferences.\n\nTo enhance guest comfort—particularly for business travelers—I kindly recommend scheduling routine maintenance for aging cooling units and installing stronger Wi-Fi repeaters along the fourth-floor corridor. I hope these suggestions prove helpful.\n\nYours faithfully,\nPham Anh Tuan"
+    },
+    "vocabulary": [
+      {
+        "word": "constructive feedback",
+        "level": "B2",
+        "meaningVi": "phản hồi mang tính xây dựng"
+      },
+      {
+        "word": "routine maintenance",
+        "level": "B2",
+        "meaningVi": "bảo trì định kỳ"
+      },
+      {
+        "word": "hospitality",
+        "level": "B2",
+        "meaningVi": "sự hiếu khách, dịch vụ đón tiếp"
+      }
+    ]
+  },
+  {
+    "id": "wt1-8",
+    "code": "Task 1 · Đề 08",
+    "style": "Informal",
+    "title": "Thanking a Friend for Hosting You During a Trip",
+    "titleVi": "Thư thân mật: Cảm ơn bạn đã đón tiếp trong chuyến du lịch",
+    "prompt": "You spent last weekend staying at your friend Anna’s house in Ha Noi. Write an email thanking her for her hospitality, mentioning your favorite memory from the trip, and inviting her to visit your city next holiday (at least 120 words).",
+    "requirementVi": "Viết email thân mật (tối thiểu 120 từ) cảm ơn bạn đã tiếp đón chu đáo, nhắc lại kỷ niệm đáng nhớ nhất và mời bạn ghé thăm quê mình.",
+    "outlineVi": [
+      "Thông báo đã về nhà an toàn và gửi lời cảm ơn chân thành tới Anna và gia đình.",
+      "Kể lại kỷ niệm ấn tượng nhất (dạo hồ Hoàn Kiếm, ăn bún chả/cà phê trứng).",
+      "Gửi kèm ảnh kỷ niệm (hoặc nhắc sẽ gửi ảnh).",
+      "Mời Anna vào thăm thành phố của mình vào kỳ nghỉ sắp tới."
+    ],
+    "samples": {
+      "b1": "Dear Anna,\n\nI arrived home safely last night, and I want to say a big thank you to you and your parents for letting me stay at your house last weekend!\n\nI had an unforgettable time in Ha Noi. My favorite memory was walking around Hoan Kiem Lake on Sunday morning and trying egg coffee together in the Old Quarter. Everything was so peaceful and delicious. Thank you also for cooking such a lovely family dinner on Saturday night—I really felt at home.\n\nI have attached some nice photos we took at the Temple of Literature. Next month there is a long public holiday, so please come and visit me in Hue! I would be so happy to host you and show you around.\n\nTake care and write back soon!\n\nBest,\nThao",
+      "b2": "Hi Anna,\n\nI got back home safely late last night, and I am still smiling over what a wonderful weekend we had! Thank you so much for welcoming me into your home and looking after me so thoughtfully.\n\nI honestly loved every minute in Ha Noi, though my absolute favorite memory was our early-morning stroll around Hoan Kiem Lake followed by authentic egg coffee in a tiny Old Quarter cafe. Please also pass on my warmest thanks to your parents for preparing that delicious home-cooked dinner on Saturday—their kindness made me feel just like part of the family.\n\nI have attached the best photos from our trip! Since the upcoming national holiday gives us four days off, I would love to return the favor and host you in Hue next month.\n\nLet me know if you can make it!\n\nWarmest wishes,\nThao"
+    },
+    "vocabulary": [
+      {
+        "word": "unforgettable time",
+        "level": "B1",
+        "meaningVi": "khoảng thời gian khó quên"
+      },
+      {
+        "word": "return the favor",
+        "level": "B2",
+        "meaningVi": "đáp lại tấm lòng / trả lễ"
+      },
+      {
+        "word": "home-cooked dinner",
+        "level": "B1",
+        "meaningVi": "bữa tối nấu tại nhà"
+      }
+    ]
+  }
+]

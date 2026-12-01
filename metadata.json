@@ -1,0 +1,6 @@
+{
+  "name": "LUYỆN THI VSTEP — B1 & B2",
+  "description": "Website luyện thi chứng chỉ tiếng Anh VSTEP B1, B2 chuẩn format Bộ GD&ĐT với AI chấm điểm Speaking và Writing, 30 đề luận B1-B2, Reading, Listening, Grammar and Vocabulary.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

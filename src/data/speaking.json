@@ -1,0 +1,1890 @@
+[
+  {
+    "id": "sp-topic-1",
+    "code": "Topic 1",
+    "category": "core",
+    "title": "Languages & Travel",
+    "titleVi": "Ngôn ngữ & Giao tiếp ngoại ngữ",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Learning English",
+          "questions": [
+            "How long have you been learning English?",
+            "How do you study English every day?",
+            "Why are you learning foreign languages?"
+          ]
+        },
+        {
+          "topicName": "Daily Free Time",
+          "questions": [
+            "What do you usually do in your free time?",
+            "Do you prefer indoor or outdoor activities at weekends?",
+            "Who do you often spend your leisure time with?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I have been learning English for about five years since high school. I usually spend thirty minutes every evening reviewing grammar and vocabulary.",
+          "b2": "I have been studying English for roughly five years, although I only started focusing seriously on speaking and listening skills about a year ago."
+        },
+        {
+          "b1": "I watch English videos on YouTube and listen to English songs. In addition, I use mobile apps to learn new words.",
+          "b2": "I combine structured online courses with immersive habits like watching documentaries without subtitles and shadowing native speakers to refine my pronunciation."
+        },
+        {
+          "b1": "I learn English because it helps me find a better job with a higher salary and talk with foreigners when travelling.",
+          "b2": "Mastering English significantly improves my career prospects in international companies and allows me to access academic resources directly."
+        },
+        {
+          "b1": "In my free time, I usually play badminton with my friends or watch movies at home to relax.",
+          "b2": "When I have spare time, I normally unwind by playing team sports or catching up on reading, which helps me recharge after work."
+        },
+        {
+          "b1": "I prefer outdoor activities because I like fresh air and meeting my friends outside.",
+          "b2": "I generally lean toward outdoor activities on weekends since sitting in an office all week makes me crave open spaces and sunlight."
+        },
+        {
+          "b1": "I often spend my free time with my close friends from university or my younger sister.",
+          "b2": "I tend to spend weekends with a tight-knit circle of friends, as sharing hobbies together strengthens our bond."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You want to improve your English speaking skills. There are three possible choices: joining an English class at a language center, joining an English club, or talking to foreigners in public places. Which is the best choice for you?",
+      "options": [
+        "Joining an English class at a center",
+        "Joining an English club",
+        "Talking to foreigners in public places"
+      ],
+      "samples": {
+        "b1": "My situation is that I want to improve my English speaking skills. Among the three options—joining an English class at a center, joining an English club, or talking to foreigners in public places—I think joining an English club is the best choice. First of all, it helps me meet new people and practice speaking in a friendly environment. Secondly, it is affordable and usually takes place on weekends, so it fits my schedule. I do not choose a center class because tuition fees are quite high, and talking to strangers in public makes me shy. Therefore, an English club is ideal for me.",
+        "b2": "Considering my goal of enhancing my spoken English, joining an English club stands out as the most practical option. First, clubs offer a relaxed, peer-led atmosphere where learners can express ideas without the pressure of formal grading. Second, regular weekend sessions encourage consistent practice and build confidence alongside like-minded people. While a language center provides structured feedback, it can be costly and overly academic; meanwhile, approaching tourists in public often feels awkward or leads to repetitive small talk. All things considered, an English club offers the optimal blend of affordability, community, and regular speaking exposure."
+      }
+    },
+    "part3": {
+      "topicStatement": "Learning English has many benefits.",
+      "mindmapIdeas": [
+        "Travel the world",
+        "Find a good job with a higher salary",
+        "Make friends with people from all over the world"
+      ],
+      "followUpQuestions": [
+        "What do you find most difficult when learning English?",
+        "Is it important for children to learn foreign languages?",
+        "How did you learn English as a child?"
+      ],
+      "samples": {
+        "b1": "Learning English brings many benefits to our lives. First of all, it helps us find a good job with a higher salary because most companies today need employees who can communicate with international partners. Secondly, knowing English makes travelling the world much easier, from booking hotels to asking locals for directions. Thirdly, English allows us to make friends with people from all over the world and share our culture. Finally, in my own view, learning English also keeps our brain active and gives us access to movies and books in their original language.",
+        "b2": "There is no doubt that learning English opens countless doors in modern society. To begin with, fluency significantly boosts job prospects, as multinational corporations actively reward bilingual staff with competitive salaries and promotion paths. In addition, English serves as a global bridge when travelling abroad, allowing travellers to navigate accommodation, local cuisine, and cultural sites effortlessly. Moreover, it helps us form meaningful international friendships and appreciate diverse perspectives. Beyond these points, acquiring a second language enhances cognitive flexibility and keeps the mind sharp over the long term."
+      },
+      "followUpSamples": [
+        {
+          "b1": "For me, listening and pronunciation are the hardest parts because native speakers talk very fast.",
+          "b2": "The most challenging aspect is mastering natural intonation and idiomatic collocations, which rarely translate directly from Vietnamese."
+        },
+        {
+          "b1": "Yes, it is very important because children learn pronunciation faster and it prepares them for the future.",
+          "b2": "Definitely. Early language exposure capitalizes on children’s natural neural plasticity, making accent acquisition and cultural openness effortless."
+        },
+        {
+          "b1": "When I was a child, I mainly learned vocabulary from school textbooks and sang simple English songs.",
+          "b2": "As a child, my exposure was quite traditional—memorizing grammar rules at school supplemented by cartoon channels at home."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "improve job prospects",
+        "level": "B2",
+        "meaningVi": "cải thiện triển vọng nghề nghiệp"
+      },
+      {
+        "term": "develop lifelong friendships",
+        "level": "B2",
+        "meaningVi": "xây dựng tình bạn bền lâu"
+      },
+      {
+        "term": "cognitive flexibility",
+        "level": "B2",
+        "meaningVi": "sự linh hoạt trong tư duy nhận thức"
+      },
+      {
+        "term": "cross-cultural communication",
+        "level": "B2",
+        "meaningVi": "giao tiếp liên văn hóa"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-2",
+    "code": "Topic 2",
+    "category": "core",
+    "title": "Family & Quality Time",
+    "titleVi": "Gia đình & Thời gian gắn kết",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Your Family",
+          "questions": [
+            "Can you tell me a little bit about your family?",
+            "Do you live in a nuclear family or an extended family?",
+            "What are the benefits of regular family gatherings?"
+          ]
+        },
+        {
+          "topicName": "Household Routines",
+          "questions": [
+            "How do your family members share household chores?",
+            "Who are you closest to in your family? Why?",
+            "What do you usually talk about during dinner?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "There are four people in my family: my parents, my younger brother, and me. We live together in a friendly neighborhood and always support each other.",
+          "b2": "I come from a close-knit family of four. My parents both work in education, while my younger sibling is still in university, and we make time to eat dinner together every night."
+        },
+        {
+          "b1": "I live in a nuclear family with just my parents and brother, though my grandparents live nearby.",
+          "b2": "I live in a nuclear family, which gives us privacy and independence, yet we still visit my extended relatives every weekend."
+        },
+        {
+          "b1": "Family gatherings help us relax, eat delicious traditional food, and feel closer to our relatives.",
+          "b2": "Regular gatherings strengthen family bonds, allow younger generations to seek advice from elders, and create lasting shared memories."
+        },
+        {
+          "b1": "Everyone helps with chores; my mother cooks, and my brother and I wash dishes and clean the living room.",
+          "b2": "We divide household duties fairly according to our schedules so that no single person feels overwhelmed after work or study."
+        },
+        {
+          "b1": "I am closest to my mother because she is very patient and always listens to my problems.",
+          "b2": "I share the strongest bond with my mother; she combines practical wisdom with genuine empathy whenever I face difficult decisions."
+        },
+        {
+          "b1": "At dinner, we usually share funny stories about work and school and plan weekend trips.",
+          "b2": "Dinner conversations range from daily highlights at work or school to current news and upcoming family plans."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "Your child is addicted to playing computer games. Your family is considering a family activity to help him give up computer games. Which is the best choice: playing board games, taking part in outdoor activities regularly, or watching a TV program?",
+      "options": [
+        "Playing board games together",
+        "Taking part in outdoor activities regularly",
+        "Watching a TV program together"
+      ],
+      "samples": {
+        "b1": "My situation is that my child plays computer games too much and my family wants to help him stop. Between playing board games, doing outdoor activities regularly, and watching a TV program, I believe taking part in outdoor activities regularly is the best option. First, playing sports or cycling in the park keeps him away from screens and improves his physical health. Second, outdoor activities help him make real friends instead of staying indoors. I would not choose watching TV because it is still a screen activity, and board games may get boring quickly. So outdoor activities are the best solution.",
+        "b2": "To help a child break free from computer game addiction, organizing regular outdoor activities is clearly the most effective family choice. First of all, physical activities such as hiking, cycling, or badminton release endorphins and improve both physical fitness and sleep quality. Secondly, stepping outside shifts the child’s attention away from digital screens and creates natural opportunities for face-to-face teamwork. While board games encourage family interaction, they still keep the child indoors, and watching TV merely swaps one passive screen for another. Therefore, active outdoor routines offer the healthiest long-term transformation."
+      }
+    },
+    "part3": {
+      "topicStatement": "Family time is important to children.",
+      "mindmapIdeas": [
+        "Strengthen family relationship",
+        "Build confidence",
+        "Learn vital social skills"
+      ],
+      "followUpQuestions": [
+        "What do your family members often do together?",
+        "Do you prefer living in a nuclear family or a multi-generational family?",
+        "What do you often share with your family?"
+      ],
+      "samples": {
+        "b1": "Spending quality time with family is very important for children. First, it strengthens family relationships because parents and children talk, laugh, and understand each other better. Second, when parents encourage children during family activities, kids build confidence and feel loved. Third, children learn vital social skills at home, such as sharing, listening, and resolving small conflicts. Finally, in my opinion, happy family moments also protect children’s mental health and reduce stress from schoolwork.",
+        "b2": "Quality family time plays an irreplaceable role in shaping a child’s emotional and social development. To begin with, shared routines like eating dinner or doing chores together strengthen family bonds and create a sense of security. Furthermore, supportive interactions allow parents to recognize their children’s strengths, gradually building self-esteem and confidence. Equally important, the home acts as a safe training ground where young people learn vital social skills, including empathy and conflict resolution. Beyond these points, consistent family warmth helps buffer children against academic pressure."
+      },
+      "followUpSamples": [
+        {
+          "b1": "We often cook dinner together on weekends, watch movies, and sometimes go on short picnics.",
+          "b2": "Our family enjoys preparing weekend meals together, taking evening walks, and catching up over tea."
+        },
+        {
+          "b1": "I prefer a nuclear family because it is quieter and easier to make decisions, though I love visiting grandparents.",
+          "b2": "I lean toward a nuclear family for daily autonomy and fewer lifestyle clashes, provided we remain geographically close to extended relatives."
+        },
+        {
+          "b1": "I often share my study progress, daily funny stories, and my future plans with my parents.",
+          "b2": "I openly share career challenges, personal milestones, and financial plans with my family to gain balanced perspectives."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "strengthen family bonds",
+        "level": "B2",
+        "meaningVi": "củng cố sự gắn kết gia đình"
+      },
+      {
+        "term": "resolve conflicts amicably",
+        "level": "B2",
+        "meaningVi": "giải quyết xung đột một cách ôn hòa"
+      },
+      {
+        "term": "intergenerational support",
+        "level": "B2",
+        "meaningVi": "sự hỗ trợ giữa các thế hệ"
+      },
+      {
+        "term": "build self-esteem",
+        "level": "B2",
+        "meaningVi": "xây dựng lòng tự trọng và sự tự tin"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-3",
+    "code": "Topic 3",
+    "category": "core",
+    "title": "Houses & Accommodation",
+    "titleVi": "Nhà ở & Lựa chọn nơi sinh sống",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Your Place of Living",
+          "questions": [
+            "Do you live in a house or a flat?",
+            "What do you like most about your place of living?",
+            "Can you tell me something about your neighbourhood?"
+          ]
+        },
+        {
+          "topicName": "Ideal Home",
+          "questions": [
+            "Would you like to change anything about your current home?",
+            "Do you prefer living in a quiet area or a lively downtown area?",
+            "Is having a garden important to you?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I currently live in a two-storey house with my family in a quiet residential street.",
+          "b2": "I live in a bright, modern apartment on the tenth floor, which offers good security and a pleasant city view."
+        },
+        {
+          "b1": "I like my room best because it has a big window, plenty of natural light, and a quiet desk for studying.",
+          "b2": "What I appreciate most is the peaceful atmosphere and the convenient proximity to supermarkets, cafes, and bus stops."
+        },
+        {
+          "b1": "My neighbourhood is very safe and friendly; there is a small park and a local market nearby.",
+          "b2": "My neighbourhood strikes a great balance between convenience and tranquility, with helpful neighbours and tree-lined sidewalks."
+        },
+        {
+          "b1": "I would like to add more plants on the balcony and repaint my bedroom in a warmer colour.",
+          "b2": "If possible, I would expand the kitchen area and install better soundproofing to block street noise."
+        },
+        {
+          "b1": "I prefer a quiet area because I need good sleep and concentration after a busy day.",
+          "b2": "I favour a relatively tranquil residential zone that still lies within a fifteen-minute commute of downtown."
+        },
+        {
+          "b1": "Yes, a small garden is nice because growing flowers and vegetables makes the house feel fresh.",
+          "b2": "Yes, even a compact balcony garden brings greenery into daily life and helps relieve visual fatigue."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "Your family has to move to a new city because you have got a new job there. Which option would you prefer: renting an apartment, buying an apartment near the city center where you work, or buying a house 15 km away from your workplace?",
+      "options": [
+        "Renting an apartment",
+        "Buying an apartment near the city center",
+        "Buying a house 15 km from the workplace"
+      ],
+      "samples": {
+        "b1": "My situation is that my family is moving to a new city for my new job. Among renting an apartment, buying an apartment near the city center, and buying a house 15 km away, I think renting an apartment is the best initial choice. First, it saves us from spending a huge amount of money right away before we know the city well. Second, we can choose a place close to my workplace and my family’s schools. Buying right away is risky, and living 15 km away wastes too much commuting time. So renting is the smartest choice.",
+        "b2": "Relocating to an unfamiliar city for a new position requires flexibility, which makes renting an apartment the wisest choice at first. Foremost, renting avoids locking up family savings in property before we test the local job stability and neighbourhood quality. Additionally, we can rent near the city center to minimize daily commuting stress while exploring different districts. Buying an apartment immediately carries financial pressure, while purchasing a house 15 km away would mean hours stuck in peak-hour traffic. Therefore, renting provides the safest transitional solution."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are several factors to consider when buying your accommodation.",
+      "mindmapIdeas": [
+        "Location",
+        "Neighborhood",
+        "Types of accommodation"
+      ],
+      "followUpQuestions": [
+        "Do you prefer living in a house or an apartment?",
+        "How can young people afford to buy a house or an apartment in the future?",
+        "What do you need to check before signing a housing contract?"
+      ],
+      "samples": {
+        "b1": "When buying accommodation, people need to think carefully about several important factors. First, location is essential because living near work, schools, and hospitals saves time and transport costs. Second, the neighborhood matters a lot—we want friendly neighbors, low crime, and clean streets. Third, we must choose the right type of accommodation, such as a spacious house or a convenient apartment with security and elevators. Finally, in my own view, budget and future maintenance costs are also critical before making a final decision.",
+        "b2": "Purchasing a home is one of life’s largest investments, requiring careful evaluation of several factors. First, location determines daily convenience—proximity to main roads, public transport, and workplaces reduces commuting fatigue. Second, assessing the surrounding neighborhood ensures a safe, peaceful community with reliable amenities like supermarkets and parks. Third, choosing between a private house and a serviced apartment depends on lifestyle preferences, privacy needs, and upkeep costs. Beyond these, buyers must realistically calculate long-term mortgage affordability and legal transparency."
+      },
+      "followUpSamples": [
+        {
+          "b1": "I prefer an apartment because it is modern, safe, and easy to clean, though houses have more space.",
+          "b2": "I lean toward apartments for their 24-hour security and shared gyms, even though standalone houses allow custom renovation."
+        },
+        {
+          "b1": "Young people should save money early, improve their income, and maybe borrow from the bank carefully.",
+          "b2": "Disciplined saving, diversifying income streams, and utilizing low-interest housing loans allow young buyers to enter the market responsibly."
+        },
+        {
+          "b1": "We should check the legal ownership papers, water and electricity systems, and any hidden extra fees.",
+          "b2": "It is vital to verify legal title deeds, inspect structural quality, and clarify monthly management or maintenance obligations."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "residential amenities",
+        "level": "B2",
+        "meaningVi": "tiện ích khu dân cư"
+      },
+      {
+        "term": "commuting fatigue",
+        "level": "B2",
+        "meaningVi": "sự mệt mỏi do di chuyển đi làm xa"
+      },
+      {
+        "term": "maintenance costs",
+        "level": "B2",
+        "meaningVi": "chi phí bảo trì"
+      },
+      {
+        "term": "financial liquidity",
+        "level": "B2",
+        "meaningVi": "tính thanh khoản tài chính"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-4",
+    "code": "Topic 4",
+    "category": "core",
+    "title": "Sport & Hometown",
+    "titleVi": "Thể thao & Quê hương",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Playing Sports",
+          "questions": [
+            "Do you like playing sports? Why or why not?",
+            "How important is playing sports to your daily life?",
+            "Do you prefer team sports or individual sports?"
+          ]
+        },
+        {
+          "topicName": "Hometown",
+          "questions": [
+            "Where is your hometown?",
+            "What do people usually do when visiting your hometown?",
+            "Would you like to live in the countryside or the city in the future?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "Yes, I really enjoy playing sports, especially badminton and jogging, because they help me stay healthy and relieve stress.",
+          "b2": "Definitely. Regular sport is my favourite way to unwind after work, boost my mood, and keep my energy levels high."
+        },
+        {
+          "b1": "Playing sports is very important because it keeps my body fit, helps me sleep better, and prevents illnesses.",
+          "b2": "It plays a huge role in maintaining cardiovascular fitness, burning off calories, and keeping my mind sharp for study."
+        },
+        {
+          "b1": "I prefer team sports like football because I can meet new friends and feel excited playing together.",
+          "b2": "I lean toward team sports since shared goals teach cooperation and foster a genuine sense of belonging."
+        },
+        {
+          "b1": "My hometown is a peaceful coastal province in central Vietnam, famous for its clean beaches and friendly people.",
+          "b2": "I hail from a vibrant yet welcoming town in Vietnam known for its scenic riverfront and rich culinary heritage."
+        },
+        {
+          "b1": "Visitors usually go sightseeing at famous pagodas, take photos, and try delicious local specialties.",
+          "b2": "Tourists typically explore traditional craft villages, sample regional delicacies, and enjoy scenic boat rides at sunset."
+        },
+        {
+          "b1": "I would like to live in the city while I am young for good jobs, then move to the countryside later.",
+          "b2": "In the near term, a city offers better career prospects, though retiring in a peaceful rural area sounds very appealing."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "An English friend asks for your advice on where to do physical exercise in your area. Which one is the most suitable option for him: at the gym, in the park, or in a sports center?",
+      "options": [
+        "At the gym",
+        "In the park",
+        "In a sports center"
+      ],
+      "samples": {
+        "b1": "My English friend wants advice on where to exercise in my area. Between the gym, the park, and a sports center, I recommend exercising in the park. First, it is completely free and surrounded by fresh air and green trees, which makes working out very pleasant. Second, he can jog, stretch, or even meet friendly local people every morning. I do not recommend the gym because memberships are expensive and indoor air feels stuffy, while a sports center can be too crowded. Therefore, the park is the best place.",
+        "b2": "If an English friend asked me where to work out locally, I would wholeheartedly suggest the public park. First of all, exercising outdoors amidst greenery and fresh air lifts one’s mood far better than enclosed rooms. Second, the park is free of charge, flexible at any hour, and offers great opportunities to socialize with local joggers and badminton groups. While gyms have modern weight machines, contracts are pricey for short stays, and sports centers often require advance booking. Hence, the park provides the most welcoming and practical setting."
+      }
+    },
+    "part3": {
+      "topicStatement": "Playing sports is beneficial for young people.",
+      "mindmapIdeas": [
+        "Improve your health",
+        "Meet more people",
+        "Be a good way to relax"
+      ],
+      "followUpQuestions": [
+        "Should schools add more physical education hours for students?",
+        "Why do some young people hesitate to play sports nowadays?",
+        "What sport is most popular among young people in your country?"
+      ],
+      "samples": {
+        "b1": "Playing sports offers tremendous benefits for young people. First, it improves physical health by strengthening muscles, burning calories, and lowering the risk of diseases like obesity. Second, sports help youths meet more people and build teamwork skills when playing together. Third, exercise is a great way to relax and release study stress after long hours in class. Finally, in my view, sports also teach discipline and patience, which help young people succeed in life.",
+        "b2": "Participating in sports brings wide-ranging benefits to young people’s development. To start with, regular aerobic exercise improves cardiovascular health, regulates body weight, and lowers the risk of lifestyle illnesses. Furthermore, sports clubs unite youths from diverse backgrounds, helping them socialize and communicate effectively within a team. Equally important, physical activity stimulates endorphins, serving as an effective outlet to release academic anxiety. Beyond these points, competitive sports instill resilience and time-management habits that carry over into adult careers."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Yes, because students sit too much in class and need more active time to stay healthy.",
+          "b2": "Definitely; integrating varied sports into school schedules boosts concentration and reduces adolescent stress."
+        },
+        {
+          "b1": "Many young people are busy with homework or spend too much time on smartphones and video games.",
+          "b2": "Heavy academic workloads, digital entertainment, and a lack of accessible local facilities often discourage regular participation."
+        },
+        {
+          "b1": "Football is definitely the most popular sport because it is exciting and easy to play with friends.",
+          "b2": "Football and badminton dominate among Vietnamese youth, as both require minimal equipment and build strong camaraderie."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "burn off calories",
+        "level": "B1",
+        "meaningVi": "đốt cháy năng lượng dư thừa"
+      },
+      {
+        "term": "stimulate endorphins",
+        "level": "B2",
+        "meaningVi": "kích thích hormone tạo cảm giác tích cực"
+      },
+      {
+        "term": "sense of camaraderie",
+        "level": "B2",
+        "meaningVi": "tinh thần đồng đội gắn bó"
+      },
+      {
+        "term": "counteract sedentary habits",
+        "level": "B2",
+        "meaningVi": "khắc phục thói quen ít vận động"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-5",
+    "code": "Topic 5",
+    "category": "core",
+    "title": "City vs Countryside",
+    "titleVi": "Cuộc sống Thành thị & Nông thôn",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "City vs Rural Living",
+          "questions": [
+            "Do you currently live in the countryside or in a city?",
+            "What do you enjoy most about life in a big city?",
+            "What are the biggest disadvantages of rural living?"
+          ]
+        },
+        {
+          "topicName": "Weekend Escapes",
+          "questions": [
+            "Do you like visiting the countryside at weekends?",
+            "How has your city or hometown changed over the last five years?",
+            "Where would you like to retire in the future?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I currently live in a busy city because my university and part-time job are located here.",
+          "b2": "I reside in a major metropolitan city, though I frequently return to my rural hometown during holidays."
+        },
+        {
+          "b1": "I enjoy modern conveniences like shopping malls, cinemas, and many good restaurants open late at night.",
+          "b2": "What appeals most is the abundance of career opportunities, reliable public transport, and diverse entertainment venues."
+        },
+        {
+          "b1": "The countryside has fewer high-paying jobs and fewer big hospitals or universities for young people.",
+          "b2": "Rural areas often suffer from limited employment options, slower internet infrastructure, and longer distances to amenities."
+        },
+        {
+          "b1": "Yes, going to the countryside helps me breathe fresh air and escape noisy city traffic.",
+          "b2": "Absolutely; weekend rural escapes allow me to slow down, enjoy greenery, and recharge away from urban hustle."
+        },
+        {
+          "b1": "My city has many new tall buildings, wider roads, and more coffee shops than five years ago.",
+          "b2": "Over the past five years, rapid infrastructure upgrades and new residential towers have made the city much more modern."
+        },
+        {
+          "b1": "I would like to retire in a peaceful coastal town with clean air and friendly neighbours.",
+          "b2": "I envision retiring in a tranquil countryside setting where the pace of life is slower and living costs remain affordable."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "Your younger brother, who is a talented student, lives with your parents in the countryside. Which high school will be best for him: a public school near home, a gifted school in the city, or a school abroad?",
+      "options": [
+        "A public school near home",
+        "A gifted school in the city",
+        "A school abroad"
+      ],
+      "samples": {
+        "b1": "My situation is that my talented younger brother lives in the countryside and needs a suitable high school. Among a local public school, a gifted school in the city, or a school abroad, I think a gifted school in the city is the best choice. First, it offers better teachers, modern labs, and smart classmates who will motivate him. Second, it is not as expensive or far from family as studying abroad. A rural public school may not challenge his talent enough. Therefore, a gifted city school fits him best.",
+        "b2": "Considering my younger brother’s academic talent, enrolling him in a gifted school in the city strikes the ideal balance. Firstly, specialized urban high schools provide rigorous curricula, experienced mentors, and inspiring peers that push talented students to excel. Secondly, staying within the country keeps tuition affordable and allows him to visit our parents regularly on weekends. Conversely, a local rural school might lack advanced resources, while sending a teenager abroad too early brings severe homesickness and steep expenses. Thus, the city gifted school is clearly optimal."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are some benefits of living in the city.",
+      "mindmapIdeas": [
+        "Better education",
+        "More chances for good jobs",
+        "Higher quality of healthcare service"
+      ],
+      "followUpQuestions": [
+        "What problems do big cities often face today?",
+        "Why do many young people move from the countryside to big cities?",
+        "How can the government improve life in rural areas?"
+      ],
+      "samples": {
+        "b1": "Living in a big city brings several clear advantages. First, cities offer more chances for good jobs with higher salaries because many large companies are located there. Second, residents enjoy better education with modern universities, language centers, and international schools. Third, cities provide higher quality healthcare services with well-equipped hospitals and specialist doctors. Finally, in my view, convenient public transport and diverse entertainment options also make urban life exciting.",
+        "b2": "Urban living continues to attract millions thanks to three major advantages. Foremost, big cities concentrate multinational corporations and startups, giving job seekers broader career prospects and faster promotion. In addition, city dwellers enjoy superior educational choices—from specialized high schools to top universities—alongside cutting-edge hospitals that ensure timely medical treatment. Finally, vibrant cultural venues, parks, and efficient transport networks greatly enhance daily convenience."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Big cities often face traffic jams, air pollution, and very high housing prices.",
+          "b2": "Rapid urbanization commonly produces severe traffic congestion, rising living costs, and deteriorating air quality."
+        },
+        {
+          "b1": "They move to cities to study at good universities and find better-paid jobs for their future.",
+          "b2": "Young adults migrate seeking professional growth, higher wages, and richer social and cultural experiences."
+        },
+        {
+          "b1": "The government can build better roads, schools, hospitals, and create more local factories in the countryside.",
+          "b2": "Investing in rural broadband, modern clinics, and decentralized agricultural or tech hubs can narrow the urban-rural gap."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "hustle and bustle",
+        "level": "B2",
+        "meaningVi": "sự hối hả và nhộn nhịp"
+      },
+      {
+        "term": "within walking distance",
+        "level": "B2",
+        "meaningVi": "trong khoảng cách đi bộ được"
+      },
+      {
+        "term": "asymmetric economic opportunity",
+        "level": "B2",
+        "meaningVi": "cơ hội kinh tế chênh lệch giữa các vùng"
+      },
+      {
+        "term": "city dwellers",
+        "level": "B2",
+        "meaningVi": "cư dân thành phố"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-6",
+    "code": "Topic 6",
+    "category": "core",
+    "title": "Health, Diet & Lifestyle",
+    "titleVi": "Sức khỏe, Dinh dưỡng & Lối sống",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Healthy Living",
+          "questions": [
+            "Is it important to eat healthy food?",
+            "What do you do to keep fit and healthy?",
+            "Which is more important: eating a healthy diet or doing exercise?"
+          ]
+        },
+        {
+          "topicName": "Favourite Drinks",
+          "questions": [
+            "What is your favourite drink?",
+            "Do you prefer tea or coffee?",
+            "Do you prefer having a drink at home or at a coffee shop?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "Yes, eating healthy food like vegetables and fruit helps me stay strong, control my weight, and avoid sickness.",
+          "b2": "Absolutely. A nutrient-rich diet fuels daily productivity, stabilizes energy, and reduces long-term risks of heart disease."
+        },
+        {
+          "b1": "To keep fit, I go jogging three times a week, drink plenty of water, and try to sleep eight hours.",
+          "b2": "I maintain fitness by combining regular cardio workouts with home-cooked meals low in salt and refined sugar."
+        },
+        {
+          "b1": "I think both are equally important because healthy food gives good energy while exercise burns calories.",
+          "b2": "Both complement each other: a balanced diet supplies essential nutrients, whereas exercise strengthens muscles and relieves stress."
+        },
+        {
+          "b1": "My favourite drink is fresh orange juice because it is delicious and full of vitamin C.",
+          "b2": "I am particularly fond of unsweetened green tea because it refreshes my mind without excess calories."
+        },
+        {
+          "b1": "I prefer tea because coffee sometimes makes my heart beat too fast, while tea is relaxing.",
+          "b2": "I lean toward coffee in the morning to sharpen focus, though I switch to herbal tea in the afternoon."
+        },
+        {
+          "b1": "I prefer drinking at a coffee shop when meeting friends because the atmosphere is lively and cozy.",
+          "b2": "While brewing at home saves money, studying or chatting in a quiet coffee shop offers inspiring ambiance."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You have been really stressed recently and you are thinking of three ways to relieve stress: talking to a friend or family member, doing physical exercise, or listening to music. Which option would you choose?",
+      "options": [
+        "Talking to a friend or family member",
+        "Doing physical exercise",
+        "Listening to music"
+      ],
+      "samples": {
+        "b1": "Recently I have felt very stressed, and I am considering three ways to relax: talking to a friend or family member, doing physical exercise, or listening to music. For me, doing physical exercise is the best choice. First, running or playing badminton releases tension and helps me sleep much deeper at night. Second, exercise improves my physical health at the same time. Listening to music only helps for a short while, and friends may be busy when I need them. Therefore, physical exercise works best for me.",
+        "b2": "When dealing with prolonged stress, choosing physical exercise is the most reliable remedy among the three options. Foremost, vigorous movement triggers endorphins that naturally lower cortisol levels and clear mental fog. Moreover, regular workouts deliver lasting health benefits and boost self-confidence, unlike listening to music, which offers only temporary distraction. While talking to loved ones brings emotional comfort, they are not always available during stressful moments, and dwelling on problems can sometimes amplify worry. Consequently, exercise offers immediate and sustainable relief."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are several ways to improve your health.",
+      "mindmapIdeas": [
+        "Have a healthy lifestyle",
+        "Reduce stress",
+        "Have a balanced diet"
+      ],
+      "followUpQuestions": [
+        "How often should people have a general health check-up?",
+        "What bad habits harm young people’s health most today?",
+        "Do you think mental health is as important as physical health?"
+      ],
+      "samples": {
+        "b1": "Improving our health requires simple daily habits. First, having a balanced diet with plenty of vegetables, fruit, and two liters of water a day keeps our body strong while limiting salt and sugar. Second, we need a healthy lifestyle by exercising regularly, sleeping enough, and avoiding smoking or alcohol. Third, reducing stress through hobbies or talking to loved ones protects our mental health. Finally, in my view, taking regular health check-ups helps detect illnesses early.",
+        "b2": "Maintaining strong health depends on consistent lifestyle choices rather than quick fixes. To begin with, adopting a balanced diet rich in whole grains, fresh produce, and water lowers the risk of hypertension and obesity. Equally vital is embracing an active lifestyle—aiming for 150 minutes of weekly exercise while avoiding tobacco and excessive alcohol. Moreover, actively reducing chronic stress prevents burnout and depression. Beyond these habits, annual medical check-ups play a crucial role in early disease detection."
+      },
+      "followUpSamples": [
+        {
+          "b1": "People should have a health check-up at least once a year to catch problems early.",
+          "b2": "An annual routine check-up—or twice yearly for older adults—allows doctors to diagnose hidden risks promptly."
+        },
+        {
+          "b1": "Staying up too late, eating fast food, and sitting in front of screens all day harm health a lot.",
+          "b2": "Sleep deprivation, ultra-processed diets, and prolonged sedentary screen time are the primary culprits among young adults."
+        },
+        {
+          "b1": "Yes, mental health is just as important because stress and sadness make the body weak too.",
+          "b2": "Definitely; mental and physical health are deeply intertwined—untreated depression often manifests as physical fatigue or illness."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "control calorie intake",
+        "level": "B2",
+        "meaningVi": "kiểm soát lượng calo nạp vào"
+      },
+      {
+        "term": "preventive screenings",
+        "level": "B2",
+        "meaningVi": "tầm soát phòng bệnh định kỳ"
+      },
+      {
+        "term": "put someone at risk of",
+        "level": "B2",
+        "meaningVi": "đặt ai đó vào nguy cơ mắc bệnh"
+      },
+      {
+        "term": "emotional equilibrium",
+        "level": "B2",
+        "meaningVi": "sự cân bằng cảm xúc"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-7",
+    "code": "Topic 7",
+    "category": "core",
+    "title": "Transport & Commuting",
+    "titleVi": "Giao thông & Phương tiện đi lại",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Daily Transport",
+          "questions": [
+            "How do you usually get to and from work or college? Why?",
+            "What types of public transport do you use?",
+            "Do you have any suggestions to improve travel and transport in your town?"
+          ]
+        },
+        {
+          "topicName": "Traffic Experience",
+          "questions": [
+            "What is the traffic like in your city during rush hour?",
+            "Do you prefer private transport or public transport?",
+            "Have you ever had a memorable trip by train or bus?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I usually go to work by motorbike because it is fast, cheap, and flexible in narrow streets.",
+          "b2": "I commute daily by motorbike since it navigates congested alleys easily, though I take the bus on rainy days."
+        },
+        {
+          "b1": "I sometimes take city buses when going downtown because tickets are cheap and I do not need to park.",
+          "b2": "I mainly use public buses and occasionally the urban metro line, both of which save parking hassle in central districts."
+        },
+        {
+          "b1": "The city should add more buses, widen narrow roads, and build separate lanes for bicycles.",
+          "b2": "Authorities should expand punctual electric bus routes, improve pedestrian sidewalks, and restrict private vehicles in crowded centers."
+        },
+        {
+          "b1": "During rush hour, the streets are very crowded and noisy, and sometimes I wait twenty minutes at traffic lights.",
+          "b2": "Peak-hour traffic is notoriously congested, especially near school gates and major intersections."
+        },
+        {
+          "b1": "I prefer private transport for short trips, but public transport is better for saving money and protecting the air.",
+          "b2": "Private vehicles offer privacy and schedule freedom, yet efficient public transport wins in affordability and eco-friendliness."
+        },
+        {
+          "b1": "Yes, I took an overnight train to Da Nang last summer and loved watching the sea from the window.",
+          "b2": "Last year, a scenic coastal train journey allowed me to admire mountain passes and chat warmly with fellow passengers."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You are choosing a means of transport to go on holiday: motorbike, car, or public transport. Which means of transport do you think is the best choice?",
+      "options": [
+        "Motorbike",
+        "Car",
+        "Public transport"
+      ],
+      "samples": {
+        "b1": "I am planning to choose a means of transport for my holiday among a motorbike, a car, or public transport. I think going by car is the best choice. First, a car protects my family from rain, sun, and dust during a long trip. Second, we can carry plenty of luggage and stop anywhere to rest or take photos. A motorbike is tiring and unsafe for long distances, while public transport follows fixed timetables. Thus, a car is the most comfortable option.",
+        "b2": "When deciding on holiday transport among a motorbike, a car, and public transport, travelling by car stands out as the most convenient choice. First of all, a car offers superior safety, air-conditioning, and generous trunk space for luggage, ensuring everyone arrives refreshed. Second, it gives us total flexibility to set our own departure times and explore hidden attractions along the route. Motorbikes expose riders to harsh weather and fatigue on highways, whereas public buses restrict our itinerary to fixed schedules. Therefore, a car ensures the smoothest holiday."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are many advantages of travelling by public transport.",
+      "mindmapIdeas": [
+        "Save money",
+        "Reduce air pollution",
+        "Reduce traffic jams"
+      ],
+      "followUpQuestions": [
+        "Why do many people still prefer private cars or motorbikes?",
+        "Do you think electric buses will replace petrol vehicles in the future?",
+        "How can commuters be encouraged to use public transport more?"
+      ],
+      "samples": {
+        "b1": "Travelling by public transport brings many clear benefits to both individuals and society. First, it helps passengers save money because bus and train tickets are much cheaper than paying for fuel, parking, and vehicle maintenance. Second, public transport reduces air pollution since one bus can carry dozens of people instead of dozens of motorbikes. Third, fewer private vehicles on the road means fewer traffic jams during rush hours. Finally, in my view, commuters can also read books or rest instead of feeling stressed while driving.",
+        "b2": "Expanding public transport usage creates widespread economic and environmental gains. To begin with, subsidized bus and metro fares allow commuters to save substantially on fuel, insurance, and expensive downtown parking. Furthermore, consolidating dozens of solo drivers into a single electric train or bus dramatically lowers carbon emissions and urban smog. Consequently, streets experience less severe congestion and smoother traffic flow. Beyond these practical points, public transit gives riders productive downtime to read or listen to podcasts."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Because private vehicles are faster from door to door and buses are sometimes late or crowded.",
+          "b2": "People value door-to-door flexibility and privacy, especially where bus networks lack punctuality or extensive coverage."
+        },
+        {
+          "b1": "Yes, electric buses are quieter and cleaner, and more cities are buying them now.",
+          "b2": "Yes, falling battery costs and stricter emission policies are accelerating the shift toward zero-emission electric fleets."
+        },
+        {
+          "b1": "Making tickets cheap, keeping buses clean, and building more bus stops near offices will help.",
+          "b2": "Improving schedule punctuality through dedicated bus lanes, mobile tracking apps, and clean stations will win riders over."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "reduce traffic congestion",
+        "level": "B2",
+        "meaningVi": "giảm ùn tắc giao thông"
+      },
+      {
+        "term": "curtail carbon emissions",
+        "level": "B2",
+        "meaningVi": "cắt giảm lượng khí thải carbon"
+      },
+      {
+        "term": "door-to-door flexibility",
+        "level": "B2",
+        "meaningVi": "sự linh hoạt di chuyển tận nơi"
+      },
+      {
+        "term": "single-occupancy vehicles",
+        "level": "B2",
+        "meaningVi": "phương tiện cá nhân chỉ chở một người"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-8",
+    "code": "Topic 8",
+    "category": "core",
+    "title": "Travel & Festivals",
+    "titleVi": "Du lịch & Lễ hội truyền thống",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Travelling",
+          "questions": [
+            "Do you prefer travelling in your country or abroad?",
+            "Where do you like to travel during the holidays?",
+            "Do you prefer travelling alone or with friends?"
+          ]
+        },
+        {
+          "topicName": "Festivals",
+          "questions": [
+            "What is the most important festival in your country?",
+            "What do people often do during this festival?",
+            "Do you think traditional festivals will remain as important in the future?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I like travelling in my country first because Vietnam has beautiful beaches and mountains and it is affordable.",
+          "b2": "Domestic travel is practical for short breaks, though travelling abroad fascinates me whenever I want deep cultural contrast."
+        },
+        {
+          "b1": "During holidays, I love visiting coastal cities like Da Nang or cool mountain towns like Da Lat.",
+          "b2": "I gravitate toward scenic coastal destinations where I can swim, sample seafood, and unwind away from office deadlines."
+        },
+        {
+          "b1": "I prefer travelling with friends because we can share photos, laugh together, and split hotel costs.",
+          "b2": "Group travel with close friends creates unforgettable shared memories and reduces expenses, though solo trips offer full freedom."
+        },
+        {
+          "b1": "Tet, the Lunar New Year, is the most important festival in Vietnam because families gather together.",
+          "b2": "Tet holds unmatched cultural significance in Vietnam, symbolizing renewal, filial gratitude, and family reunion."
+        },
+        {
+          "b1": "People clean and decorate houses, cook traditional Chung cake, visit relatives, and give lucky money to children.",
+          "b2": "Families prepare traditional dishes, pay respects at ancestral altars, exchange warm wishes, and attend spring flower markets."
+        },
+        {
+          "b1": "Yes, even though modern life is busy, young people still value Tet for family reunions.",
+          "b2": "Yes, though certain customs are simplifying, the emotional core of family reunion will endure strongly."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "Your family is planning to travel on holidays. There are three options: Da Nang, Ha Long Bay, or Ha Noi. Which do you think is the best choice?",
+      "options": [
+        "Da Nang",
+        "Ha Long Bay",
+        "Ha Noi"
+      ],
+      "samples": {
+        "b1": "My family is planning a holiday trip, and we are choosing among Da Nang, Ha Long Bay, and Ha Noi. In my opinion, Da Nang is the best choice. First, it has clean beaches, friendly people, and delicious affordable seafood. Second, both children and grandparents can enjoy sightseeing at Ba Na Hills or nearby Hoi An Ancient Town. Ha Noi can be too crowded and noisy, while Ha Long Bay is mostly boat tours. So Da Nang pleases every family member.",
+        "b2": "For a multi-generational family holiday, Da Nang clearly stands out as the ideal destination. To begin with, Da Nang seamlessly blends relaxing sandy beaches with modern urban comforts, clean streets, and reasonable hotel rates. Furthermore, its proximity to Hoi An and Marble Mountains offers diverse activities suited to both energetic children and elderly relatives. By contrast, Ha Noi’s heavy traffic can feel tiring, and Ha Long Bay offers fewer land-based attractions if weather turns rainy. Overall, Da Nang delivers the most versatile family experience."
+      }
+    },
+    "part3": {
+      "topicStatement": "Visiting a foreign country is a valuable experience for us.",
+      "mindmapIdeas": [
+        "Refreshment",
+        "New experiences",
+        "New friends"
+      ],
+      "followUpQuestions": [
+        "What should tourists prepare before visiting a foreign country?",
+        "How does tourism help the local economy?",
+        "Can tourism also cause negative effects on local destinations?"
+      ],
+      "samples": {
+        "b1": "Visiting a foreign country brings us many wonderful experiences. First, it offers great refreshment because stepping away from daily work helps us relax and feel happier. Second, travellers gain new experiences by tasting local food, seeing famous landmarks, and learning different customs. Third, travelling abroad helps us make new friends from other cultures and practice foreign languages in real life. Finally, in my opinion, facing unfamiliar situations makes us more confident and independent.",
+        "b2": "Travelling abroad is far more than simple sightseeing; it is an invaluable form of real-life education. Foremost, breaking away from everyday routines refreshes the mind and relieves accumulated workplace stress. Secondly, immersing oneself in unfamiliar customs, cuisine, and architecture broadens horizons in ways textbooks never achieve. Thirdly, interacting with locals and fellow travellers fosters international friendships and improves language fluency naturally. Beyond these benefits, navigating new environments cultivates adaptability and problem-solving confidence."
+      },
+      "followUpSamples": [
+        {
+          "b1": "They should check passports, visas, weather, local laws, and learn some basic polite phrases.",
+          "b2": "Preparation should cover valid travel insurance, cultural etiquette research, offline maps, and emergency contact details."
+        },
+        {
+          "b1": "Tourism creates jobs in hotels, restaurants, and shops, helping local families earn more income.",
+          "b2": "Visitor spending stimulates hospitality, transport, and artisan crafts, generating sustainable employment and infrastructure upgrades."
+        },
+        {
+          "b1": "Yes, too many tourists can cause littering, noise, and make prices rise for local people.",
+          "b2": "Over-tourism can strain water resources, generate plastic waste, and price local residents out of housing."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "immerse oneself in",
+        "level": "B2",
+        "meaningVi": "đắm mình vào trải nghiệm mới"
+      },
+      {
+        "term": "real-life education",
+        "level": "B2",
+        "meaningVi": "giáo dục qua trải nghiệm thực tế"
+      },
+      {
+        "term": "cultural commodification",
+        "level": "B2",
+        "meaningVi": "sự thương mại hóa văn hóa địa phương"
+      },
+      {
+        "term": "cultivate self-reliance",
+        "level": "B2",
+        "meaningVi": "rèn luyện tính tự lập"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-9",
+    "code": "Topic 9",
+    "category": "core",
+    "title": "Job & Workplace Happiness",
+    "titleVi": "Công việc & Sự hài lòng nơi làm việc",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Your Job / Studies",
+          "questions": [
+            "What do you do for a living or what are you studying?",
+            "What do you like most about your job or major?",
+            "Is there anything you dislike about your current work or study?"
+          ]
+        },
+        {
+          "topicName": "Work-Life Balance",
+          "questions": [
+            "Do you prefer working alone or in a team?",
+            "How do you manage stress during busy deadlines?",
+            "What makes an ideal boss or manager in your eyes?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I am currently working as an office administrator at a local company, and I also study English in the evenings.",
+          "b2": "I work full-time in customer operations, where I coordinate daily client requests and collaborate closely with sales teams."
+        },
+        {
+          "b1": "I really like my supportive colleagues and the friendly working environment that helps me learn new skills.",
+          "b2": "What motivates me most is working alongside helpful teammates and having clear opportunities for professional growth."
+        },
+        {
+          "b1": "Sometimes I dislike sitting at the computer for too long and dealing with tight deadlines at month-end.",
+          "b2": "Occasionally, peak-season overtime reduces my personal leisure time, which can feel exhausting."
+        },
+        {
+          "b1": "I prefer working in a team because we can share ideas and solve hard tasks faster.",
+          "b2": "I enjoy teamwork for brainstorming creative solutions, though I appreciate quiet solo blocks for detailed analysis."
+        },
+        {
+          "b1": "I make a simple to-do list, drink water, and take short five-minute breaks when I feel tired.",
+          "b2": "I prioritize urgent deliverables systematically and decompress after hours through brisk evening walks."
+        },
+        {
+          "b1": "An ideal boss should be fair, patient, and willing to listen to staff ideas.",
+          "b2": "An inspiring manager combines clear strategic expectations with constructive feedback and genuine empathy."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You want to find a part-time job to support your student life. You are thinking about the following options: a private tutor, a waiter/waitress, or a shop assistant. Which option do you think is the best choice?",
+      "options": [
+        "A private tutor",
+        "A waiter / waitress",
+        "A shop assistant"
+      ],
+      "samples": {
+        "b1": "My situation is that I am a student looking for a part-time job to earn extra income. Between working as a private tutor, a waiter/waitress, or a shop assistant, I think being a private tutor is the best choice. First, tutoring pays a higher hourly wage and takes less time away from my studies. Second, teaching younger students helps me review my own knowledge and improve communication skills. Working as a waiter or shop assistant requires standing for long hours and late shifts. Therefore, tutoring is the smartest option.",
+        "b2": "If I need a part-time job to support university expenses, becoming a private tutor clearly offers the greatest return. Foremost, hourly tutoring rates generally exceed retail or restaurant pay, allowing me to earn enough without sacrificing study hours. Secondly, scheduling lessons directly with students provides flexibility around exam periods while sharpening my presentation and patience. By contrast, waiting tables or assisting in shops often involves exhausting physical shifts and inflexible weekend rosters. Consequently, tutoring aligns best with student life."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are several factors affecting happiness at work.",
+      "mindmapIdeas": [
+        "Salary",
+        "Colleagues",
+        "Work conditions"
+      ],
+      "followUpQuestions": [
+        "Which is more important to you: a high salary or friendly colleagues?",
+        "What are the common causes of stress in modern workplaces?",
+        "How can companies reduce employee burnout?"
+      ],
+      "samples": {
+        "b1": "Happiness at work depends on several key factors. First, a fair salary is important so employees can cover daily bills and feel their effort is valued. Second, supportive colleagues create a warm atmosphere where people enjoy cooperating every day. Third, safe and comfortable work conditions—such as clean offices and flexible hours—help staff stay productive. Finally, in my own view, clear opportunities for promotion and learning also keep employees motivated.",
+        "b2": "Workplace satisfaction stems from a thoughtful blend of financial, social, and environmental elements. To begin with, an adequate salary ensures financial security and signals recognition for employees’ contributions. Equally influential are daily relationships with colleagues; bonding with supportive teammates turns challenging projects into rewarding collaborations. Moreover, healthy work conditions—including reasonable hours and ergonomic spaces—prevent chronic fatigue. Beyond these, continuous professional development opportunities keep staff engaged over the long term."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Friendly colleagues matter a bit more to me once the salary is enough for basic living needs.",
+          "b2": "Provided compensation meets living standards fairly, supportive colleagues weigh heavier on daily happiness."
+        },
+        {
+          "b1": "Heavy workloads, tight deadlines, poor communication, and long working hours cause workplace stress.",
+          "b2": "Unrealistic KPIs, unclear role expectations, and an always-on digital messaging culture drive severe anxiety."
+        },
+        {
+          "b1": "Companies can offer flexible hours, mental health days, and fair workloads for every team.",
+          "b2": "Employers can institute flexible hybrid policies, enforce realistic deadlines, and invest in wellness programs."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "boost job satisfaction",
+        "level": "B2",
+        "meaningVi": "tăng sự hài lòng trong công việc"
+      },
+      {
+        "term": "support work-life balance",
+        "level": "B2",
+        "meaningVi": "hỗ trợ cân bằng công việc - cuộc sống"
+      },
+      {
+        "term": "prevent chronic burnout",
+        "level": "B2",
+        "meaningVi": "ngăn ngừa tình trạng kiệt sức kéo dài"
+      },
+      {
+        "term": "competitive remuneration",
+        "level": "B2",
+        "meaningVi": "mức đãi ngộ cạnh tranh"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-10",
+    "code": "Topic 10",
+    "category": "core",
+    "title": "Communication & Connection",
+    "titleVi": "Giao tiếp & Kết nối xã hội",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Keeping in Touch",
+          "questions": [
+            "How do you usually keep in touch with members of your family and friends?",
+            "How often do you make phone calls?",
+            "How often do you send emails?"
+          ]
+        },
+        {
+          "topicName": "Writing Habits",
+          "questions": [
+            "Do you prefer to write by hand or type on a computer?",
+            "Have text messages replaced face-to-face conversations for young people?",
+            "What makes someone a good communicator?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I usually text my friends on Zalo or Messenger and video-call my parents twice a week.",
+          "b2": "I rely on instant messaging apps for quick daily check-ins, while reserving weekend video calls for longer family talks."
+        },
+        {
+          "b1": "I make phone calls almost every day, mainly for urgent work questions or checking on my parents.",
+          "b2": "I reserve voice calls for nuanced discussions or urgent coordination when texting would take too long."
+        },
+        {
+          "b1": "I send emails every working day to teachers, colleagues, and clients because it is formal and clear.",
+          "b2": "I send several emails daily in professional contexts, appreciating how cleanly they document agreements."
+        },
+        {
+          "b1": "I prefer typing on a computer because it is faster and neater, though I still handwrite notes.",
+          "b2": "Typing wins for speed and editing essays, yet handwriting helps me memorize new English vocabulary much better."
+        },
+        {
+          "b1": "Texting is very common now, but meeting in person is still special and irreplaceable.",
+          "b2": "Messaging has replaced casual updates, yet meaningful relationships still depend heavily on face-to-face meetings."
+        },
+        {
+          "b1": "A good communicator speaks clearly, stays polite, and listens carefully to other people.",
+          "b2": "Active listening, emotional empathy, and adapting one’s tone to the audience define an effective communicator."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You are going to contact your friends to catch up and invite them to a reunion. Which option is the best choice: by email, by phone, or via social networking sites?",
+      "options": [
+        "By email",
+        "By phone",
+        "Social networking sites"
+      ],
+      "samples": {
+        "b1": "I want to contact my friends and invite them to a meetup, choosing between email, phone, or social networking sites. I think using social networking sites is the best choice. First, almost all my friends use Facebook or Zalo daily, so I can create a group chat and message everyone at once. Second, it is free and lets us share photos, locations, and polls easily. Emails often get ignored by friends, and calling everyone individually takes too long. Therefore, social media is the fastest option.",
+        "b2": "When reaching out to friends to organize a catch-up, social networking sites provide the most efficient platform. Foremost, group messaging tools allow instant coordination among multiple friends simultaneously, letting everyone vote on dates and restaurants in real time. Additionally, sharing pinned map links and event updates is free and effortless. By contrast, personal emails feel overly formal and frequently go unread, while calling each friend one by one is time-consuming when coordinating schedules. Thus, social platforms are clearly superior."
+      }
+    },
+    "part3": {
+      "topicStatement": "Face-to-face communication is very important nowadays.",
+      "mindmapIdeas": [
+        "Express your feeling",
+        "Build personal relationship",
+        "Reduce misunderstandings"
+      ],
+      "followUpQuestions": [
+        "Why do misunderstandings happen so easily in text messages or emails?",
+        "How has technology changed the way families communicate at home?",
+        "Do you think video calls can fully replace in-person meetings in business?"
+      ],
+      "samples": {
+        "b1": "Even with smartphones everywhere, face-to-face communication remains extremely important today. First, meeting in person lets us express our feelings clearly through facial expressions, tone of voice, and body language. Second, sharing coffee or meals together helps build strong personal relationships and genuine trust. Third, talking directly reduces misunderstandings that often happen in short text messages. Finally, in my view, direct conversation also improves confidence and social empathy.",
+        "b2": "Despite the convenience of digital tools, face-to-face communication retains irreplaceable value in both personal and professional life. To begin with, non-verbal cues—such as eye contact, gestures, and vocal warmth—help us express feelings far more authentically than emojis. Furthermore, sitting across from someone builds lasting personal relationships and deepens mutual trust. Equally crucial, direct dialogue allows instant clarification, drastically reducing misunderstandings common in terse emails. Beyond these points, genuine physical presence fosters empathy in an increasingly screen-bound society."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Because texts have no voice tone or facial expression, a normal sentence can sound angry or rude.",
+          "b2": "Without vocal intonation or body language, brief messages can easily be misread as cold or sarcastic."
+        },
+        {
+          "b1": "Sometimes family members look at phones during dinner instead of talking, though chat groups help relatives stay connected.",
+          "b2": "While group chats bridge geographic distances, excessive screen habits during family meals can quietly erode meaningful conversation."
+        },
+        {
+          "b1": "Video calls save travel time, but important business deals still benefit from meeting in person.",
+          "b2": "Video conferencing excels for routine updates, yet high-stakes negotiations still depend on in-person rapport."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "non-verbal cues",
+        "level": "B2",
+        "meaningVi": "tín hiệu giao tiếp phi ngôn ngữ"
+      },
+      {
+        "term": "lower the risk of miscommunication",
+        "level": "B2",
+        "meaningVi": "giảm nguy cơ hiểu lầm trong giao tiếp"
+      },
+      {
+        "term": "paralinguistic signals",
+        "level": "B2",
+        "meaningVi": "tín hiệu cận ngôn ngữ (ngữ điệu, ánh mắt)"
+      },
+      {
+        "term": "cultivate mutual trust",
+        "level": "B2",
+        "meaningVi": "xây dựng lòng tin lẫn nhau"
+      }
+    ]
+  },
+  {
+    "id": "sp-topic-11",
+    "code": "Topic 11",
+    "category": "core",
+    "title": "Internet, Food & Digital Life",
+    "titleVi": "Internet, Ẩm thực & Đời sống số",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Internet Usage",
+          "questions": [
+            "Do you use the Internet every day?",
+            "What do you mainly use the Internet for?",
+            "What is your favourite website or online platform? Why?"
+          ]
+        },
+        {
+          "topicName": "Food & Eating Habits",
+          "questions": [
+            "What is your favourite food?",
+            "Do you prefer eating at home or at a restaurant?",
+            "Do you enjoy trying unfamiliar food when travelling?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "Yes, I use the Internet every day for studying, checking emails, and relaxing after work.",
+          "b2": "Definitely; reliable internet access is woven into nearly every part of my academic, work, and leisure routine."
+        },
+        {
+          "b1": "I mainly use it to search study information, watch English lessons, read news, and chat with friends.",
+          "b2": "Beyond work emails, I use the web for academic research, online banking, and streaming educational podcasts."
+        },
+        {
+          "b1": "My favourite platform is YouTube because I can watch English tutorials, cooking videos, and documentaries for free.",
+          "b2": "I frequently visit YouTube and digital news portals, as they blend visual learning with up-to-date global coverage."
+        },
+        {
+          "b1": "My favourite food is Vietnamese Pho because the warm broth and fresh herbs taste amazing.",
+          "b2": "As a fan of traditional dishes, nothing beats a bowl of well-seasoned beef Pho for morning energy."
+        },
+        {
+          "b1": "I prefer eating at home because home-cooked meals are cleaner, healthier, and help my family talk together.",
+          "b2": "Home cooking lets us control fresh ingredients and calorie intake, though dining out is great for special occasions."
+        },
+        {
+          "b1": "Yes, trying local food is one of the most exciting parts of visiting any new place.",
+          "b2": "Absolutely; sampling regional cuisine offers direct insight into local culture, ingredients, and culinary history."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You have to choose a primary source of information for your graduate thesis. Which source of information is the best choice: books in the library, teachers, or online resources?",
+      "options": [
+        "Books in the library",
+        "Teachers / supervisors",
+        "Online resources"
+      ],
+      "samples": {
+        "b1": "My situation is that I need the best source of information for my graduate thesis among library books, teachers, or online resources. I think online resources are the best choice. First, academic websites and digital journals give me the newest research quickly from home at any time. Second, searching by keywords saves hours compared to flipping through thick paper books. Teachers are busy and cannot answer every small question, while library books can be outdated. So online resources are most helpful.",
+        "b2": "When gathering materials for a graduate thesis, online academic resources serve as the most efficient primary source. To begin with, peer-reviewed digital databases provide instant access to the latest global studies anytime, far surpassing the limited hours of physical libraries. Moreover, keyword indexing and citation tools dramatically accelerate literature reviews. Although teachers offer invaluable high-level guidance, their time is limited, and printed library books may lack recent findings. Therefore, verified online databases represent the strongest backbone."
+      }
+    },
+    "part3": {
+      "topicStatement": "The Internet can be harmful to children if used improperly.",
+      "mindmapIdeas": [
+        "Addiction",
+        "Reduced social interaction",
+        "Misleading information"
+      ],
+      "followUpQuestions": [
+        "How can parents protect children from online dangers?",
+        "At what age should a child be allowed to own a smartphone?",
+        "What are the positive educational uses of the Internet for kids?"
+      ],
+      "samples": {
+        "b1": "Although the Internet is useful, excessive use can harm children in several ways. First, colorful games and short videos can easily cause screen addiction, making kids neglect homework and sleep. Second, spending hours online leads to reduced social interaction, so children talk less with family and real friends. Third, young users can easily believe misleading information or unsafe content without realizing it. Finally, in my view, too much screen time also harms eyesight and physical health.",
+        "b2": "Unmonitored internet usage poses serious developmental risks to children. Foremost, algorithm-driven games and social feeds encourage digital addiction, eroding attention spans and academic discipline. Second, substituting online chats for playground play causes reduced real-world social interaction and heightens feelings of loneliness. Third, children lack critical media literacy, making them vulnerable to misleading information and cyberbullying. Beyond these harms, sedentary screen habits compromise posture, eyesight, and sleep quality."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Parents can set daily screen-time limits, put computers in shared rooms, and talk openly with kids.",
+          "b2": "Setting clear screen curfews, using parental filters, and teaching critical thinking about online content are crucial."
+        },
+        {
+          "b1": "Around 12 or 13 years old, when they enter secondary school and understand basic safety rules.",
+          "b2": "Ideally around age 12 to 14 for basic communication, delaying full social-media access until greater emotional maturity."
+        },
+        {
+          "b1": "Kids can watch science animations, practice English vocabulary, and learn coding or drawing online.",
+          "b2": "Interactive language apps, museum virtual tours, and age-appropriate STEM tutorials make learning vivid and engaging."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "misleading information",
+        "level": "B2",
+        "meaningVi": "thông tin sai lệch"
+      },
+      {
+        "term": "social isolation",
+        "level": "B2",
+        "meaningVi": "sự cô lập xã hội"
+      },
+      {
+        "term": "critical media literacy",
+        "level": "B2",
+        "meaningVi": "năng lực đọc hiểu và phản biện truyền thông"
+      },
+      {
+        "term": "persuasive algorithmic feeds",
+        "level": "B2",
+        "meaningVi": "thuật toán gợi ý nội dung gây nghiện"
+      }
+    ]
+  },
+  {
+    "id": "sp-recent-1",
+    "code": "Đề 1 (Gần nhất)",
+    "category": "recent",
+    "title": "Holiday, Restaurant & Study Abroad",
+    "titleVi": "Đề thi gần nhất 1: Kỳ nghỉ, Nhà hàng & Du học",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Holiday",
+          "questions": [
+            "What do you usually do on your holidays?",
+            "Do you prefer to travel to the countryside or the city?",
+            "Who do you usually go on holiday with?"
+          ]
+        },
+        {
+          "topicName": "Restaurant",
+          "questions": [
+            "What is your favorite restaurant?",
+            "What kind of food do you like to eat when you go out?",
+            "Do you prefer fast food or traditional food?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "On holidays, I usually visit my relatives, travel to scenic beaches, and catch up on rest.",
+          "b2": "I normally use holidays to escape work routines—taking short road trips, reading, and dining with family."
+        },
+        {
+          "b1": "I prefer travelling to the countryside because the air is clean and the scenery is peaceful.",
+          "b2": "For holidays, I favour rural or coastal areas over busy cities so I can truly disconnect from traffic."
+        },
+        {
+          "b1": "I usually go on holiday with my family or my closest friends from university.",
+          "b2": "I generally travel with my immediate family or a small group of close friends who share similar interests."
+        },
+        {
+          "b1": "My favourite restaurant is a cozy Vietnamese eatery near my house that serves great grilled pork noodles.",
+          "b2": "I love a quiet family-run bistro downtown famous for fresh regional dishes and attentive service."
+        },
+        {
+          "b1": "When eating out, I like ordering hotpot, seafood, or traditional dishes that are hard to cook at home.",
+          "b2": "I usually opt for grilled seafood or regional specialties that require slow preparation I rarely attempt at home."
+        },
+        {
+          "b1": "I strongly prefer traditional food because it is healthier, fresher, and full of natural flavours.",
+          "b2": "Traditional food easily wins for nutritional balance and rich herbs, whereas fast food feels overly greasy."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You have a holiday. Which would you choose: going to the beach, visiting a big city, or hiking in the mountains? Which option is the best? Explain your choice.",
+      "options": [
+        "Going to the beach",
+        "Visiting a big city",
+        "Hiking in the mountains"
+      ],
+      "samples": {
+        "b1": "I have a holiday and need to choose between going to the beach, visiting a big city, or hiking in the mountains. I think going to the beach is the best choice. First, swimming in cool blue water and walking on the sand helps me release stress immediately. Second, coastal towns offer fresh, delicious seafood and lovely sunset views. Visiting a big city feels noisy like daily life, while hiking can be exhausting. So the beach is ideal.",
+        "b2": "Among the three holiday options, going to the beach stands out as the most rejuvenating choice. Foremost, listening to ocean waves, sunbathing, and trying water sports provide unmatched mental relaxation after months of hard work. Additionally, coastal destinations balance daytime activities with vibrant evening seafood markets. Conversely, touring a crowded metropolis often replicates everyday urban noise, whereas steep mountain treks can feel overly strenuous for a short break. Hence, a beach getaway delivers maximum refreshment."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are several important aspects of studying abroad.",
+      "mindmapIdeas": [
+        "Language skills",
+        "Global perspective",
+        "Culture shock"
+      ],
+      "followUpQuestions": [
+        "Why do many young people choose to study abroad?",
+        "Do you think studying abroad can lead to brain drain?",
+        "How can studying abroad contribute to personal growth?"
+      ],
+      "samples": {
+        "b1": "Studying abroad brings both exciting benefits and real challenges. First, living in another country helps students improve language skills quickly because they speak English every day in class and shops. Second, students gain a global perspective by learning alongside classmates from many nations. Third, they may experience culture shock at first due to different food, weather, and customs. Finally, in my view, overcoming these difficulties makes international students much more independent.",
+        "b2": "Studying abroad is a transformative journey shaped by three major aspects. Foremost, total linguistic immersion accelerates language fluency far beyond domestic classrooms. Second, interacting with diverse peers cultivates a broad global perspective, equipping graduates for international careers. However, students inevitably confront culture shock—ranging from unfamiliar academic styles to homesickness—requiring patience to adapt. Beyond these points, managing finances and living alone fosters remarkable personal maturity."
+      },
+      "followUpSamples": [
+        {
+          "b1": "They go abroad for internationally recognized degrees, modern facilities, and better career opportunities.",
+          "b2": "Students seek cutting-edge research infrastructure, global networking, and competitive credentials valued by multinational employers."
+        },
+        {
+          "b1": "Sometimes yes, if talented graduates stay overseas for high salaries, though many also return to contribute.",
+          "b2": "It can contribute to brain drain when domestic salaries lag behind, yet returning alumni also bring vital expertise home."
+        },
+        {
+          "b1": "Living away from parents teaches budgeting, cooking, problem-solving, and confidence.",
+          "b2": "Self-reliance in banking, housing, and cross-cultural teamwork builds resilience that lasts a lifetime."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "experience culture shock",
+        "level": "B2",
+        "meaningVi": "trải qua cú sốc văn hóa"
+      },
+      {
+        "term": "gain a global perspective",
+        "level": "B2",
+        "meaningVi": "mở rộng góc nhìn toàn cầu"
+      },
+      {
+        "term": "brain circulation",
+        "level": "B2",
+        "meaningVi": "sự luân chuyển nhân tài về đóng góp cho quê hương"
+      },
+      {
+        "term": "total linguistic immersion",
+        "level": "B2",
+        "meaningVi": "môi trường đắm mình hoàn toàn trong ngôn ngữ"
+      }
+    ]
+  },
+  {
+    "id": "sp-recent-2",
+    "code": "Đề 2 (Gần nhất)",
+    "category": "recent",
+    "title": "Weather, Library & Internet Privacy",
+    "titleVi": "Đề thi gần nhất 2: Thời tiết, Thư viện & Bảo mật mạng",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Weather Forecast",
+          "questions": [
+            "Do you watch or check the weather forecast?",
+            "When do you usually check the weather forecast?",
+            "How does checking the weather forecast help us?"
+          ]
+        },
+        {
+          "topicName": "Library",
+          "questions": [
+            "How often do you go to the library?",
+            "What do you usually do in the library?",
+            "Do you prefer reading in a library or reading online?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "Yes, I check the weather forecast on my smartphone almost every day because the weather changes quickly.",
+          "b2": "I do; checking daily forecasts has become automatic since sudden tropical rainstorms frequently disrupt commuting."
+        },
+        {
+          "b1": "I usually check it in the morning before leaving home and before weekend trips.",
+          "b2": "Typically right after waking up while planning my outfit and commute, plus ahead of any weekend travel."
+        },
+        {
+          "b1": "It helps us choose suitable clothes, bring a raincoat, and stay safe during storms.",
+          "b2": "Accurate forecasts prevent getting caught in downpours, help schedule outdoor events, and warn communities of severe weather."
+        },
+        {
+          "b1": "I go to the library about twice a month, especially before final university exams.",
+          "b2": "I visit the library weekly whenever I need silent focus away from noisy home distractions."
+        },
+        {
+          "b1": "I borrow reference books, finish assignments, and revise quietly with my laptop.",
+          "b2": "I mainly use quiet reading zones to write reports, consult printed archives, and maintain deep focus."
+        },
+        {
+          "b1": "I prefer reading online for quick news, but a library is much better for deep studying.",
+          "b2": "Reading online wins for convenience, yet physical libraries foster unmatched concentration free from digital pop-ups."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "There are several forms of punishment for people who smoke in public places: a fine of 500,000 VND, community service, and going to prison. In your opinion, which is the best option?",
+      "options": [
+        "A fine of 500,000 VND",
+        "Community service",
+        "Going to prison"
+      ],
+      "samples": {
+        "b1": "To stop people from smoking in public places, three punishments are considered: a 500,000 VND fine, community service, or prison. In my opinion, a fine of 500,000 VND is the best option. First, paying money immediately makes smokers think twice before lighting a cigarette in hospitals or schools. Second, the collected fines can be used to clean public spaces. Prison is far too harsh for a minor offence, and community service is hard to supervise. Therefore, a financial fine is most practical.",
+        "b2": "Addressing public smoking requires a punishment that is both deterrent and proportionate, making a 500,000 VND fine the most sensible choice. Foremost, an immediate financial penalty is easy for authorities to enforce on the spot and discourages repeat behaviour effectively. Furthermore, fine revenues can fund anti-smoking awareness campaigns. Sending someone to prison would overcrowd jails for a non-violent infraction, while organizing community service requires heavy administrative oversight. Thus, a clear monetary fine strikes the right balance."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are many issues with internet privacy.",
+      "mindmapIdeas": [
+        "Spam",
+        "Hacker",
+        "Internet virus"
+      ],
+      "followUpQuestions": [
+        "How do you improve your account security on the Internet?",
+        "How can computer viruses damage your device or data?",
+        "How important is it to keep your personal information safe online?"
+      ],
+      "samples": {
+        "b1": "Internet privacy has become a serious concern for everyone today. First, users receive lots of annoying spam emails and scam messages that try to steal bank details. Second, skilled hackers can break into weak accounts and steal private photos or money. Third, internet viruses can secretly install on devices and lock or delete important files. Finally, in my opinion, companies also track our browsing habits without clear permission.",
+        "b2": "Poor internet privacy exposes everyday users to three major digital threats. To begin with, relentless spam and phishing emails flood inboxes, tricking careless users into revealing passwords. More dangerously, hackers exploit unencrypted networks to commit identity theft and financial fraud. Simultaneously, internet viruses and malware can silently corrupt operating systems or hold personal data for ransom. Beyond these hazards, unregulated data harvesting by commercial platforms quietly erodes personal autonomy."
+      },
+      "followUpSamples": [
+        {
+          "b1": "I use strong, different passwords for each account and turn on two-step verification on my phone.",
+          "b2": "I enable two-factor authentication, rely on unique passwords via a password manager, and avoid suspicious links."
+        },
+        {
+          "b1": "Viruses can slow down the computer, delete precious family photos, or steal saved passwords.",
+          "b2": "Malware can corrupt system files, secretly log keystrokes, or lock entire hard drives via ransomware."
+        },
+        {
+          "b1": "It is extremely important because leaked phone numbers or bank info can cause serious financial trouble.",
+          "b2": "Protecting personal data is vital to prevent identity theft, financial scams, and reputational harm."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "identity theft",
+        "level": "B2",
+        "meaningVi": "hành vi đánh cắp danh tính"
+      },
+      {
+        "term": "two-factor authentication",
+        "level": "B2",
+        "meaningVi": "xác thực bảo mật hai lớp"
+      },
+      {
+        "term": "phishing schemes",
+        "level": "B2",
+        "meaningVi": "chiêu trò lừa đảo đánh cắp thông tin"
+      },
+      {
+        "term": "proportionate deterrent",
+        "level": "B2",
+        "meaningVi": "biện pháp răn đe tương xứng"
+      }
+    ]
+  },
+  {
+    "id": "sp-recent-3",
+    "code": "Đề 3 (Gần nhất)",
+    "category": "recent",
+    "title": "Game Shows, Green Tea & Zoos",
+    "titleVi": "Đề thi gần nhất 3: Trò chơi truyền hình, Trà xanh & Sở thú",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Game Shows",
+          "questions": [
+            "Do you like watching game shows on TV?",
+            "What is your favorite game show?",
+            "Do you think game shows can be educational?"
+          ]
+        },
+        {
+          "topicName": "Green Tea",
+          "questions": [
+            "Do you like drinking green tea?",
+            "How often do you drink tea?",
+            "How does green tea benefit your health?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "Yes, I enjoy watching quiz and music game shows with my family after dinner because they are fun.",
+          "b2": "I occasionally watch intellectual game shows, especially fast-paced trivia programs that test general knowledge."
+        },
+        {
+          "b1": "My favourite is \"Road to Mount Olympia\" because the high school students are super smart.",
+          "b2": "I really like \"Who Wants to Be a Millionaire\" since viewers at home can test themselves alongside contestants."
+        },
+        {
+          "b1": "Yes, good game shows teach us interesting facts about history, science, and geography in an easy way.",
+          "b2": "Definitely; trivia and debate formats make learning entertaining and spark curiosity among younger viewers."
+        },
+        {
+          "b1": "Yes, I love drinking green tea because it has a fresh, light taste and is very healthy.",
+          "b2": "Yes, lightly brewed green tea is my daily staple—refreshing, soothing, and completely free of added sugar."
+        },
+        {
+          "b1": "I drink a cup almost every morning and sometimes after lunch to feel awake.",
+          "b2": "I usually have two cups a day—one mid-morning for alertness and another after lunch to aid digestion."
+        },
+        {
+          "b1": "Green tea helps us stay awake, improves digestion, and protects the body with natural vitamins.",
+          "b2": "Rich in antioxidants, green tea supports heart health, boosts metabolism, and gently reduces mental fatigue."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You would like to invite a famous person to share life experience for your youth club. There are 3 options: a famous singer, a company president, or an excellent student. Which one is the best option?",
+      "options": [
+        "A famous singer",
+        "A company president",
+        "An excellent student"
+      ],
+      "samples": {
+        "b1": "Our youth club wants to invite a guest speaker to share life experience among a famous singer, a company president, or an excellent student. I believe inviting an excellent student is the best choice. First, their study habits and challenges are very close to what our club members face right now. Second, they are easy to invite and friendly to talk with. A singer or president may be too busy or hard to relate to. So an excellent student is ideal.",
+        "b2": "If our youth club hopes to inspire members with practical life lessons, inviting an outstanding university student or young achiever is the smartest option. Foremost, their recent struggles—balancing coursework, scholarships, and part-time work—resonate directly with our audience. Second, booking them is realistic within a student club budget, and Q&A sessions feel open and approachable. While a famous singer brings entertainment and a corporate president offers high-level advice, their fame or busy schedules make meaningful interaction harder. Hence, an excellent student delivers the most actionable inspiration."
+      }
+    },
+    "part3": {
+      "topicStatement": "There are several disadvantages of keeping animals in zoos.",
+      "mindmapIdeas": [
+        "Lack of freedom",
+        "Lack of space",
+        "Lack of survival skills"
+      ],
+      "followUpQuestions": [
+        "Are there any benefits of zoos for education or endangered species?",
+        "How can modern zoos be improved to treat animals better?",
+        "Should wild animals ever be kept as household pets?"
+      ],
+      "samples": {
+        "b1": "Keeping wild animals in zoos has several clear drawbacks. First, animals suffer from a lack of freedom because they live behind bars or glass instead of roaming freely. Second, small cages mean a severe lack of space, making large animals stressed and bored. Third, zoo animals lose vital survival skills like hunting because keepers feed them every day. Finally, in my view, noisy crowds of visitors can also frighten sensitive animals.",
+        "b2": "Confining wild creatures inside urban zoos raises serious welfare concerns. Foremost, restricted enclosures deprive animals of natural freedom, forcing migratory or territorial species into unnatural stillness. Second, the chronic lack of space often triggers repetitive stress behaviours and physical lethargy. Third, being hand-fed eliminates essential survival skills such as foraging and predator avoidance, making reintroduction to the wild nearly impossible. Beyond these points, commercial zoos frequently prioritize visitor entertainment over animal dignity."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Yes, good zoos teach children to love animals and help protect endangered species from dying out.",
+          "b2": "Accredited wildlife centers contribute to breeding endangered species and sparking conservation awareness among city children."
+        },
+        {
+          "b1": "Zoos should build huge open natural parks instead of small cages and limit noisy visitors.",
+          "b2": "Replacing concrete cages with expansive safari-style habitats and enforcing strict quiet zones dramatically boosts welfare."
+        },
+        {
+          "b1": "No, wild animals belong in nature and can be dangerous or unhappy inside normal houses.",
+          "b2": "Definitely not; exotic pets suffer without specialized habitats and encourage illegal wildlife trafficking."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "spatial deprivation",
+        "level": "B2",
+        "meaningVi": "sự thiếu hụt không gian sống tự nhiên"
+      },
+      {
+        "term": "foraging and survival skills",
+        "level": "B2",
+        "meaningVi": "kỹ năng kiếm ăn và sinh tồn"
+      },
+      {
+        "term": "captive breeding",
+        "level": "B2",
+        "meaningVi": "nhân giống bảo tồn trong môi trường nuôi nhốt"
+      },
+      {
+        "term": "relatability gap",
+        "level": "B2",
+        "meaningVi": "khoảng cách khó đồng cảm"
+      }
+    ]
+  },
+  {
+    "id": "sp-recent-4",
+    "code": "Đề 4 (Gần nhất)",
+    "category": "recent",
+    "title": "Lottery Choice & Tech in Education",
+    "titleVi": "Đề thi gần nhất 4: Tài chính cá nhân & Công nghệ giáo dục",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Holiday Plans",
+          "questions": [
+            "How many days off do you usually get for major holidays?",
+            "Do you prefer planning every detail of a holiday or being spontaneous?",
+            "What souvenirs do you usually buy after a trip?"
+          ]
+        },
+        {
+          "topicName": "Internet & Learning",
+          "questions": [
+            "Have you ever taken an online course?",
+            "What are the biggest advantages of learning via the Internet?",
+            "How do you avoid getting distracted when studying online?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "In Vietnam, we usually get four or five days for national holidays and about a week for Tet.",
+          "b2": "Besides annual leave, national holidays typically grant three to seven consecutive days, which is ideal for short family trips."
+        },
+        {
+          "b1": "I like making a simple plan for hotels and transport, then staying flexible for restaurants.",
+          "b2": "I prefer a balanced itinerary—booking accommodation early while leaving afternoons open for spontaneous local discoveries."
+        },
+        {
+          "b1": "I usually buy local snacks, coffee, or small handmade gifts for my family and colleagues.",
+          "b2": "Rather than plastic keychains, I prefer edible local specialties or artisan crafts that support community makers."
+        },
+        {
+          "b1": "Yes, I took an online English speaking course last year and found it very convenient.",
+          "b2": "Yes, I have completed several self-paced digital courses in both English proficiency and data tools."
+        },
+        {
+          "b1": "It saves travel time, costs less money, and lets me replay difficult lessons anytime.",
+          "b2": "Online learning removes geographic barriers, allows personalized pacing, and offers access to global instructors."
+        },
+        {
+          "b1": "I turn off phone notifications, close social media tabs, and study at a clean desk.",
+          "b2": "I use website blockers during 45-minute focus blocks and keep my smartphone in another room."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You won a lottery prize of 1 billion VND. There are 3 options: buying a house/land, exchanging to gold, or saving in the bank. What is the best choice?",
+      "options": [
+        "Buying a house / land",
+        "Exchanging to gold",
+        "Saving in the bank"
+      ],
+      "samples": {
+        "b1": "If I won 1 billion VND in the lottery and had to choose between buying property, buying gold, or saving in the bank, I would choose saving in the bank. First, bank savings are safe and give steady monthly interest without worrying about theft. Second, 1 billion VND is still quite small to buy a good house in a big city. Gold prices change up and down unpredictably. Therefore, putting the money in a bank gives me peace of mind while planning my future.",
+        "b2": "Receiving a windfall of 1 billion VND requires cautious financial management, making a bank savings deposit the wisest immediate move. Foremost, 1 billion VND rarely covers a decent urban house without heavy debt, whereas bank term deposits generate predictable, risk-free interest every month. Additionally, gold prices fluctuate sharply and carry storage risks at home. Keeping the sum safely in a reputable bank buys valuable time to invest in education or wait for stronger real-estate opportunities."
+      }
+    },
+    "part3": {
+      "topicStatement": "Technology plays a transformative role in modern education.",
+      "mindmapIdeas": [
+        "Personalized learning",
+        "Global access",
+        "Saving time"
+      ],
+      "followUpQuestions": [
+        "Can artificial intelligence ever replace human teachers?",
+        "What challenges do rural schools face when adopting educational technology?",
+        "How should students balance digital devices and traditional textbooks?"
+      ],
+      "samples": {
+        "b1": "Modern technology has made education much better in three clear ways. First, it supports personalized learning because apps can adjust exercises to each student’s level and speed. Second, the Internet provides global access, letting students in small towns watch lectures from top universities worldwide. Third, digital tools save a lot of time in searching documents, submitting homework, and checking grades. Finally, in my opinion, interactive videos also make boring subjects much more exciting.",
+        "b2": "Technology is reshaping modern classrooms by making instruction smarter and more inclusive. To begin with, adaptive learning platforms enable personalized learning—giving struggling learners extra practice while letting fast learners advance independently. Second, cloud libraries and MOOCs offer unprecedented global access to world-class knowledge regardless of geography. Third, automated grading and digital submissions save teachers and students valuable administrative time. Beyond these benefits, multimedia simulations bring abstract scientific concepts vividly to life."
+      },
+      "followUpSamples": [
+        {
+          "b1": "No, technology helps teachers, but students still need human encouragement, care, and real discussions.",
+          "b2": "AI can automate drills and grading, yet human teachers remain irreplaceable for mentorship, empathy, and moral guidance."
+        },
+        {
+          "b1": "Rural schools often lack fast internet, enough laptops, and teacher training in new software.",
+          "b2": "Uneven broadband coverage, tight hardware budgets, and gaps in digital teacher training widen the urban-rural divide."
+        },
+        {
+          "b1": "Students can use laptops for videos and practice tests, but still read paper books to protect their eyes.",
+          "b2": "Blending paper textbooks for deep, distraction-free reading with digital tools for audio and interactive quizzes works best."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "capital liquidity",
+        "level": "B2",
+        "meaningVi": "tính thanh khoản của nguồn vốn"
+      },
+      {
+        "term": "adaptive learning platforms",
+        "level": "B2",
+        "meaningVi": "nền tảng học tập thích ứng theo trình độ"
+      },
+      {
+        "term": "democratize global access",
+        "level": "B2",
+        "meaningVi": "mở rộng cơ hội tiếp cận bình đẳng toàn cầu"
+      },
+      {
+        "term": "passive yield",
+        "level": "B2",
+        "meaningVi": "lợi tức thụ động"
+      }
+    ]
+  },
+  {
+    "id": "sp-recent-5",
+    "code": "Đề 5 (Gần nhất)",
+    "category": "recent",
+    "title": "Traditional Food, Healthcare & Photos",
+    "titleVi": "Đề thi gần nhất 5: Ẩm thực truyền thống, Chăm sóc y tế & Nhiếp ảnh",
+    "part1": {
+      "topics": [
+        {
+          "topicName": "Traditional Food",
+          "questions": [
+            "Do you prefer home-cooked food or eating out at a restaurant?",
+            "What are some popular traditional foods in your country?",
+            "What foods from your country do foreign visitors enjoy most?"
+          ]
+        },
+        {
+          "topicName": "Taking Photos",
+          "questions": [
+            "Do you like taking photos?",
+            "Do you prefer taking selfies or photos of scenery and people?",
+            "Do you want to improve your photography skills?"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "b1": "I prefer home-cooked food because I can choose fresh vegetables, save money, and eat happily with family.",
+          "b2": "Home cooking allows complete control over fresh ingredients and hygiene, while strengthening family connection around the dinner table."
+        },
+        {
+          "b1": "Vietnam has many famous traditional foods such as Pho, Banh Mi, spring rolls, and sticky rice.",
+          "b2": "Every region boasts local specialties—from Hanoi’s aromatic Pho and Bun Cha to Hue’s spicy beef noodle soup."
+        },
+        {
+          "b1": "Foreigners love Pho and Banh Mi because they are tasty, fresh, and not too spicy.",
+          "b2": "International visitors consistently praise Pho and fresh spring rolls for their balanced herbs and welcoming flavours."
+        },
+        {
+          "b1": "Yes, I love taking photos because they remind me of happy memories with my family and friends.",
+          "b2": "Definitely; photography lets me capture scenic landscapes and preserve meaningful milestones while travelling."
+        },
+        {
+          "b1": "I prefer taking photos of beautiful scenery and friends rather than too many selfies.",
+          "b2": "I rarely take selfies, preferring candid portraits of loved ones and coastal landscapes that tell a story."
+        },
+        {
+          "b1": "Yes, I want to learn better camera angles and lighting so my travel photos look nicer.",
+          "b2": "Yes, I have been practising composition rules and natural lighting to elevate my travel storytelling."
+        }
+      ]
+    },
+    "part2": {
+      "situation": "You want to improve your photography skills before an upcoming trip. There are 3 options: taking an offline photography class, watching free tutorials online, or practicing with an experienced friend. Which option is the best choice?",
+      "options": [
+        "Taking an offline photography class",
+        "Watching free tutorials online",
+        "Practicing with an experienced friend"
+      ],
+      "samples": {
+        "b1": "Before my upcoming trip, I want to improve my photography skills and am choosing among an offline class, online tutorials, or practicing with a friend. I think practicing with an experienced friend is the best option. First, my friend can give me direct tips while we walk outside taking real photos together. Second, it is free and very comfortable to ask questions anytime. Offline classes cost money and take fixed hours, while online videos cannot correct my mistakes immediately. So practicing with a friend works best.",
+        "b2": "To sharpen my photography quickly ahead of a trip, practicing outdoors with an experienced friend offers the most practical advantage. Foremost, hands-on field practice lets my friend immediately critique framing, lighting, and camera settings in real time—feedback passive online videos cannot provide. Furthermore, it costs nothing and fits flexibly around my schedule compared to formal classes. Thus, peer mentoring combines personalized feedback with relaxed enjoyment."
+      }
+    },
+    "part3": {
+      "topicStatement": "Regular health check-ups and healthcare access significantly improve quality of life.",
+      "mindmapIdeas": [
+        "Early disease detection",
+        "Mental peace of mind",
+        "Preventive health education"
+      ],
+      "followUpQuestions": [
+        "Why do some people avoid going for regular health check-ups?",
+        "Should employers sponsor annual health check-ups for their staff?",
+        "How does access to clean healthcare change a whole community?"
+      ],
+      "samples": {
+        "b1": "Access to regular health check-ups greatly improves our quality of life. First, routine examinations help doctors detect hidden diseases early, when treatment is simpler and cheaper. Second, knowing that medical care is available brings mental peace of mind and lowers anxiety. Third, check-ups provide preventive health education on diet, exercise, and vaccinations. Finally, in my opinion, healthy citizens can work better and enjoy longer, happier lives.",
+        "b2": "Timely healthcare access and routine screenings profoundly elevate everyday well-being. Foremost, annual check-ups catch silent conditions like hypertension or diabetes at an early stage, markedly improving cure rates and lowering long-term medical costs. Second, reliable access to doctors strengthens mental peace of mind, as families feel secure during emergencies. Third, clinics promote preventive health education—from vaccinations to nutritional counselling—reducing preventable illnesses across society."
+      },
+      "followUpSamples": [
+        {
+          "b1": "Some people fear bad news, feel too busy at work, or worry about high hospital costs.",
+          "b2": "Anxiety over potential diagnoses, tight work schedules, and out-of-pocket costs often deter regular visits."
+        },
+        {
+          "b1": "Yes, because healthy employees take fewer sick days and feel cared for by their company.",
+          "b2": "Definitely; employer-sponsored check-ups lower absenteeism, boost morale, and sustain a productive workforce."
+        },
+        {
+          "b1": "When clinics are clean and accessible, children grow healthier and elderly people live more comfortably.",
+          "b2": "Strong community clinics curb infectious outbreaks, reduce maternal risks, and raise overall life expectancy."
+        }
+      ]
+    },
+    "vocabulary": [
+      {
+        "term": "early disease detection",
+        "level": "B2",
+        "meaningVi": "phát hiện bệnh sớm"
+      },
+      {
+        "term": "preventive healthcare",
+        "level": "B2",
+        "meaningVi": "chăm sóc sức khỏe phòng ngừa"
+      },
+      {
+        "term": "reduce chronic morbidity",
+        "level": "B2",
+        "meaningVi": "giảm tỷ lệ bệnh tật mãn tính"
+      },
+      {
+        "term": "local culinary specialties",
+        "level": "B2",
+        "meaningVi": "đặc sản ẩm thực địa phương"
+      }
+    ]
+  }
+]
